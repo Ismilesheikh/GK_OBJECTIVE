@@ -2,7 +2,7 @@
   "notifications": [
      {
       "title": "New Question has been added to History Section",
-      "body": "Some new question have been added to economics",
+      "body": "Some new question have been added to History",
       "timestamp": "2026-12-18T18:15:00Z",
       "screen": "history"
     }

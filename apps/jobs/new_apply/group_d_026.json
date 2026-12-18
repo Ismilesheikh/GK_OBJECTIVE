@@ -1,64 +1,97 @@
-{
-  "meta": {
-    "read_time": "2 min read",
-    "tags": ["RRB", "Group-D", "CEN 09/2026", "Recruitment 2027"]
+[
+  {
+    "type": "heading",
+    "heading": "RRB Group-D Recruitment 2027",
+    "left": "CEN 09/2026",
+    "right": "Level-1"
   },
-  "content": [
-    {
-      "type": "heading",
-      "heading": "Railway RRB Group-D Recruitment 2027",
-      "subtitle": "Advt. No. CEN 09/2026 • Level-1 Posts (Tentative)",
-      "right": "35,600 Posts",
-      "left": "Indian Railways • RRB"
-    },
-    {
-      "type": "facts",
-      "title": "Overview",
-      "items": [
-        { "value": "35,600", "unit": "posts", "label": "Total tentative vacancies", "icon": "briefcase" },
-        { "value": "18–33", "unit": "yrs", "label": "Age limit as on 01 Jan 2027", "icon": "user" },
-        { "value": "₹500 / ₹250", "unit": "", "label": "Gen/OBC vs SC/ST/EBC/Female/Transgender", "icon": "wallet" },
-        { "value": "CBT-I", "unit": "", "label": "Apply dates: Available soon", "icon": "calendar" }
-      ]
-    },
-    {
-      "type": "bullets",
-      "title": "Eligibility & Selection",
-      "style": "bullet",
-      "items": [
-        "**Qualification:** Class 10 (NCVT/SCVT) or NAC (NCVT).",
-        "**Refunds (on appearing CBT):** ₹400 (Gen/OBC), ₹250 (SC/ST/EBC/Female/Transgender).",
-        "**Stages:** CBT-1, PET, Document Verification, Medical Examination."
-      ]
-    },
-    {
-      "type": "table",
-      "title": "Post-Wise Vacancy (Tentative)",
-      "headers": ["Post Name", "Posts"],
-      "rows": [
-        ["Track Maintainers", "14,000"],
-        ["Pointsman-B", "12,000"],
-        ["Assistant – S & T", "3,000"],
-        ["Assistant C & W", "1,300"],
-        ["Assistant Workshop", "1,300"],
-        ["Assistant TL & AC / Loco Shed (Elect & DSL) / TRD / P-Way", "500 each"],
-        ["Assistant Operations (Elect) / Bridge", "400 each"],
-        ["Assistant Track Machine / General Assistant", "300 each"],
-        ["Office Assistant", "100"]
-      ]
-    },
-    {
-      "type": "note",
-      "variant": "warning",
-      "title": "Verification Note",
-      "data": "Dates, fees, and eligibility are marked tentative in the pasted listing (which also contains a stray 'Exim Bank rules' FAQ typo); verify directly on the official RRB portal."
-    },
-    {
-      "type": "link",
-      "label": "RRB Official Website",
-      "description": "Confirm CEN 09/2026 notice and apply links",
-      "url": "https://rrb.indianrailways.gov.in/",
-      "kind": "web"
-    }
-  ]
-}
+  {
+    "type": "stats",
+    "items": [
+      {
+        "value": "35,600",
+        "label": "Vacancies",
+        "color": "#6C5CE7"
+      },
+      {
+        "value": "18-33",
+        "label": "Age (01 Jan 2027)",
+        "color": "#00B894"
+      },
+      {
+        "value": "₹500/₹250",
+        "label": "Fee (Tentative)",
+        "color": "#E17055"
+      }
+    ]
+  },
+  {
+    "type": "chips",
+    "items": [
+      "10th / NAC",
+      "CBT-1 + PET",
+      "Apply Soon",
+      "Official Site"
+    ],
+    "urls": [
+      "",
+      "",
+      "",
+      "https://rrb.indianrailways.gov.in/"
+    ]
+  },
+  {
+    "type": "note",
+    "style": "warning",
+    "title": "Tentative Notice",
+    "data": "Short notice details are tentative; verify dates, fees, and eligibility on the official RRB site (ignore the 'Exim Bank rules' FAQ typo in the source)."
+  },
+  {
+    "type": "bullets",
+    "title": "Eligibility & Selection",
+    "items": [
+      "Class 10 (NCVT/SCVT) or NAC (NCVT)",
+      "Fee refund on CBT: ₹400 (Gen/OBC), ₹250 (SC/ST/EBC/Female/Transgender)",
+      "Selection: CBT-1, PET, Document Verification, Medical Examination"
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Post-Wise Vacancy (Tentative)",
+    "headers": [
+      "Post",
+      "Posts",
+      "Link"
+    ],
+    "rows": [
+      ["Track Maintainers", "14,000", "---"],
+      ["Pointsman-B", "12,000", "---"],
+      ["Assistant – S & T", "3,000", "---"],
+      ["Assistant C & W", "1,300", "---"],
+      ["Assistant Workshop", "1,300", "---"],
+      ["Assistant TL & AC / Loco Shed (Elect & DSL) / TRD / P-Way", "500 each", "---"],
+      ["Assistant Operations (Elect) / Bridge", "400 each", "---"],
+      ["Assistant Track Machine / General Assistant", "300 each", "---"],
+      ["Office Assistant", "100", "---"]
+    ]
+  },
+  {
+    "type": "faq",
+    "title": "Quick FAQs",
+    "items": [
+      {
+        "title": "When do applications open?",
+        "data": "Available soon; check the official RRB website."
+      },
+      {
+        "title": "What is the age limit?",
+        "data": "18 to 33 years as on 01 January 2027 (relaxation per RRB rules)."
+      }
+    ]
+  },
+  {
+    "type": "button",
+    "label": "RRB Official Website",
+    "url": "https://rrb.indianrailways.gov.in/"
+  }
+]

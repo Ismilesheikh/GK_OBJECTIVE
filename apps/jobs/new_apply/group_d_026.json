@@ -1,26 +1,26 @@
 [
   {
     "type": "heading",
-    "heading": "RRB Group-D Recruitment 2027",
-    "left": "CEN 09/2026",
-    "right": "Level-1"
+    "heading": "RRB Group-D Recruitment 2027\nआरआरबी ग्रुप-डी भर्ती 2027",
+    "left": "CEN 09/2026\nसीईएन 09/2026",
+    "right": "Level-1\nलेवल-1"
   },
   {
     "type": "stats",
     "items": [
       {
         "value": "35,600",
-        "label": "Vacancies",
+        "label": "Vacancies\nरिक्तियां",
         "color": "#6C5CE7"
       },
       {
         "value": "18-33",
-        "label": "Age (01 Jan 2027)",
+        "label": "Age (01 Jan 2027)\nआयु (01 जन 2027)",
         "color": "#00B894"
       },
       {
         "value": "₹500/₹250",
-        "label": "Fee (Tentative)",
+        "label": "Fee (Tentative)\nशुल्क (अनुमानित)",
         "color": "#E17055"
       }
     ]
@@ -28,10 +28,10 @@
   {
     "type": "chips",
     "items": [
-      "10th / NAC",
-      "CBT-1 + PET",
-      "Apply Soon",
-      "Official Site"
+      "10th / NAC\n10वीं / एनएसी",
+      "CBT-1 + PET\nसीबीटी-1 + पीईटी",
+      "Apply Soon\nजल्द आवेदन करें",
+      "Official Site\nआधिकारिक साइट"
     ],
     "urls": [
       "",
@@ -43,25 +43,25 @@
   {
     "type": "note",
     "style": "warning",
-    "title": "Tentative Notice",
-    "data": "Short notice details are tentative; verify dates, fees, and eligibility on the official RRB site (ignore the 'Exim Bank rules' FAQ typo in the source)."
+    "title": "Tentative Notice\nअनुमानित सूचना",
+    "data": "Short notice details are tentative; verify on RRB site (ignore 'Exim Bank rules' typo).\nसंक्षिप्त सूचना अस्थायी है; आरआरबी साइट पर पुष्टि करें ('एक्सिम बैंक नियम' त्रुटि को अनदेखा करें)।"
   },
   {
     "type": "bullets",
-    "title": "Eligibility & Selection",
+    "title": "Eligibility & Selection\nपात्रता और चयन",
     "items": [
-      "Class 10 (NCVT/SCVT) or NAC (NCVT)",
-      "Fee refund on CBT: ₹400 (Gen/OBC), ₹250 (SC/ST/EBC/Female/Transgender)",
-      "Selection: CBT-1, PET, Document Verification, Medical Examination"
+      "Class 10 (NCVT/SCVT) or NAC (NCVT)\nकक्षा 10 (एनसीवीटी/एससीवीटी) या एनएसी (एनसीवीटी)",
+      "Fee refund on CBT: ₹400 (Gen/OBC), ₹250 (SC/ST/EBC/Female/Transgender)\nसीबीटी पर शुल्क वापसी: ₹400 (सामान्य/ओबीसी), ₹250 (एससी/एसटी/ईबीसी/महिला/ट्रांसजेंडर)",
+      "Selection: CBT-1, PET, Document Verification, Medical Examination\nचयन: सीबीटी-1, पीईटी, दस्तावेज़ सत्यापन, मेडिकल परीक्षा"
     ]
   },
   {
     "type": "table",
-    "title": "Post-Wise Vacancy (Tentative)",
+    "title": "Post-Wise Vacancy (Tentative)\nपदवार रिक्तियां (अनुमानित)",
     "headers": [
       "Post",
-      "Posts",
-      "Link"
+      "Posts\nपद",
+      "Link\nलिंक"
     ],
     "rows": [
       ["Track Maintainers", "14,000", "---"],
@@ -69,29 +69,41 @@
       ["Assistant – S & T", "3,000", "---"],
       ["Assistant C & W", "1,300", "---"],
       ["Assistant Workshop", "1,300", "---"],
-      ["Assistant TL & AC \n/ Loco Shed (Elect & DSL) / TRD / P-Way", "500 each", "---"],
-      ["Assistant Operations \n(Elect) / Bridge", "400 each", "---"],
-      ["Assistant Track Machine /\n General Assistant", "300 each", "---"],
+      [
+        "Assistant TL & AC /\nLoco Shed (Elect & DSL) /\nTRD / P-Way",
+        "500 each\nप्रत्येक 500",
+        "---"
+      ],
+      [
+        "Assistant Operations (Elect) /\nBridge",
+        "400 each\nप्रत्येक 400",
+        "---"
+      ],
+      [
+        "Assistant Track Machine /\nGeneral Assistant",
+        "300 each\nप्रत्येक 300",
+        "---"
+      ],
       ["Office Assistant", "100", "---"]
     ]
   },
   {
     "type": "faq",
-    "title": "Quick FAQs",
+    "title": "Quick FAQs\nत्वरित प्रश्न",
     "items": [
       {
-        "title": "When do applications open?",
-        "data": "Available soon; check the official RRB website."
+        "title": "When do applications open?\nआवेदन कब शुरू होंगे?",
+        "data": "Available soon; check the official RRB website.\nजल्द उपलब्ध; आधिकारिक आरआरबी वेबसाइट देखें।"
       },
       {
-        "title": "What is the age limit?",
-        "data": "18 to 33 years as on 01 January 2027 (relaxation per RRB rules)."
+        "title": "What is the age limit?\nआयु सीमा क्या है?",
+        "data": "18 to 33 years as on 01 January 2027.\n01 जनवरी 2027 तक 18 से 33 वर्ष।"
       }
     ]
   },
   {
     "type": "button",
-    "label": "RRB Official Website",
+    "label": "RRB Official Website\nआरआरबी आधिकारिक वेबसाइट",
     "url": "https://rrb.indianrailways.gov.in/"
   }
 ]

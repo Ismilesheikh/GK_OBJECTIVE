@@ -1,4 +1,0 @@
-cloudscraper
-beautifulsoup4
-google-genai
-

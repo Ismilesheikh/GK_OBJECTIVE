@@ -5,40 +5,29 @@ import re
 import time
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup
+import cloudscraper
 from google import genai
 from google.genai import types
-import requests
 
-# 1. Configuration
-BASE_GH_PAGES = "https://github.io"
+BASE_GH_PAGES = "https://ismilesheikh.github.io/GK_OBJECTIVE"
 MASTER_FILE = "jobs_HbUn_H.json"
 JOBS_DIR = "apps/jobs"
-MAX_NEW_PER_TAB = 3  # Keeps nightly AI generation fast and within free-tier rate limits
+HOME_URL = "https://sarkariresult.com"
+MAX_NEW_PER_TAB = 3
 
-TAB_SOURCES = {
-    "New Apply": {
-        "url": "https://sarkariresult.com",
-        "folder": "new_apply",
-    },
-    "Admits": {
-        "url": "https://sarkariresult.com",
-        "folder": "admits",
-    },
-    "Results": {
-        "url": "https://sarkariresult.com",
-        "folder": "results",
-    },
-    "syllabus": {
-        "url": "https://sarkariresult.com",
-        "folder": "syllabus",
-    },
+SECTION_MAP = {
+    "Latest Job": {"tab": "New Apply", "folder": "new_apply"},
+    "Admit Card": {"tab": "Admits", "folder": "admits"},
+    "Result": {"tab": "Results", "folder": "results"},
+    "Syllabus": {"tab": "syllabus", "folder": "syllabus"},
 }
 
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-    )
-}
+scraper = cloudscraper.create_scraper(
+    browser={"browser": "chrome", "platform": "windows", "mobile": False}
+)
+
+client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
+
 SYSTEM_PROMPT = """
 You are an AI agent converting raw Indian government job/exam HTML data into a strict JSON array of Server-Driven UI blocks for a bilingual (English + Hindi) mobile app.
 
@@ -76,14 +65,8 @@ def slugify(text):
 
 def load_master():
   if os.path.exists(MASTER_FILE):
-    try:
-      with open(MASTER_FILE, "r", encoding="utf-8") as f:
-        master_data = json.load(f)
-      if isinstance(master_data, list):
-        return master_data
-    except (json.JSONDecodeError, OSError):
-      pass
-
+    with open(MASTER_FILE, "r", encoding="utf-8") as f:
+      return json.load(f)
   return [
       {
           "years": "2026",
@@ -140,27 +123,54 @@ def clean_parallel_arrays(tab_obj):
       cst.append(statuses[i].strip() if i < len(statuses) else "")
       cl.append(links[i].strip() if i < len(links) else "")
 
-  tab_obj["title"], tab_obj["subtitle"], tab_obj["status"], tab_obj["links"] = (
-      ct,
-      cs,
-      cst,
-      cl,
-  )
+  tab_obj["title"] = ct
+  tab_obj["subtitle"] = cs
+  tab_obj["status"] = cst
+  tab_obj["links"] = cl
 
 
-def extract_page_context(detail_url):
-  """Extracts clean text and all action links from the SarkariResult post."""
-  res = requests.get(detail_url, headers=HEADERS, timeout=20)
+def parse_homepage_sections():
+  res = scraper.get(HOME_URL, timeout=25)
   res.raise_for_status()
   soup = BeautifulSoup(res.text, "html.parser")
 
-  # Grab main content tables
+  grouped = {sec: [] for sec in SECTION_MAP}
+
+  for heading in soup.find_all(["h1", "h2", "h3", "h4", "strong", "b", "div"]):
+    heading_text = heading.get_text(" ", strip=True)
+    if heading_text in SECTION_MAP and not grouped[heading_text]:
+      ul = heading.find_next("ul")
+      if not ul:
+        continue
+      for li in ul.find_all("li", recursive=False):
+        a_tag = li.find("a", href=True)
+        if not a_tag:
+          continue
+        title = a_tag.get_text(" ", strip=True)
+        link = urljoin(HOME_URL, a_tag["href"])
+        if title and link.startswith("http"):
+          grouped[heading_text].append({"title": title, "url": link})
+
+  return grouped
+
+
+def extract_page_context(detail_url):
+  res = scraper.get(detail_url, timeout=25)
+  res.raise_for_status()
+  soup = BeautifulSoup(res.text, "html.parser")
+
   tables_text = []
   for table in soup.select("table"):
     txt = table.get_text(" | ", strip=True)
     if any(
         k in txt
-        for k in ["Important Dates", "Application Fee", "Age Limit", "Vacancy"]
+        for k in [
+            "Important Dates",
+            "Application Fee",
+            "Age Limit",
+            "Vacancy",
+            "Eligibility",
+        ]
     ):
       tables_text.append(txt)
 
@@ -173,29 +183,33 @@ def extract_page_context(detail_url):
       if label and href.startswith("http"):
         extracted_links[label] = href
 
+  if not extracted_links:
+    for a_tag in soup.select(".entry-content a[href], article a[href]"):
+      label = a_tag.get_text(" ", strip=True)
+      href = urljoin(detail_url, a_tag["href"])
+      if label and href.startswith("http") and "sarkariresult.com" not in href:
+        extracted_links[label] = href
+
+  content_root = soup.select_one(".entry-content, article") or soup
   raw_content = (
       "\n".join(tables_text)
       if tables_text
-      else soup.get_text(" ", strip=True)[:6000]
+      else content_root.get_text(" ", strip=True)[:7000]
   )
   return raw_content[:8000], extracted_links
 
 
 def generate_ui_blocks(title, detail_url, raw_text, links_dict):
-  """Uses Gemini 2.5 Flash to convert raw scraped data into your exact SDUI JSON array."""
-  api_key = os.environ.get("GEMINI_API_KEY")
-  if not api_key:
-    raise RuntimeError("GEMINI_API_KEY environment variable is required")
-
-  client = genai.Client(api_key=api_key)
-  user_payload = f"""
-    Post Title: {title}
-    Source Page: {detail_url}
-    Extracted Links: {json.dumps(links_dict, ensure_ascii=False)}
-    
-    Raw Page Content:
-    {raw_text}
-    """
+  user_payload = (
+      "Post Title: "
+      + title
+      + "\nSource Page: "
+      + detail_url
+      + "\nExtracted Links: "
+      + json.dumps(links_dict, ensure_ascii=False)
+      + "\n\nRaw Page Content:\n"
+      + raw_text
+  )
 
   response = client.models.generate_content(
       model="gemini-2.5-flash",
@@ -209,38 +223,16 @@ def generate_ui_blocks(title, detail_url, raw_text, links_dict):
   return json.loads(response.text)
 
 
-def parse_category_links(url):
-  res = requests.get(url, headers=HEADERS, timeout=20)
-  res.raise_for_status()
-  soup = BeautifulSoup(res.text, "html.parser")
-
-  found = []
-  for li in soup.select("#post ul li, .post ul li, table ul li"):
-    a_tag = li.find("a", href=True)
-    if not a_tag:
-      continue
-    title = a_tag.get_text(" ", strip=True)
-    link = urljoin(url, a_tag["href"])
-    full_text = li.get_text(" ", strip=True)
-
-    last_date = ""
-    if "Last Date" in full_text:
-      last_date = "Last Date: " + full_text.split("Last Date")[-1].strip(" :|-")
-
-    if title and link:
-      found.append({"title": title, "url": link, "subtitle": last_date})
-  return found
-
-
 def run():
-  if not os.environ.get("GEMINI_API_KEY"):
-    raise RuntimeError("GEMINI_API_KEY environment variable is required")
-
   master_data = load_master()
   tab_map = {item["tabs"]: item for item in master_data}
   total_added = 0
 
-  for tab_name, config in TAB_SOURCES.items():
+  print("Fetching homepage:", HOME_URL)
+  sections = parse_homepage_sections()
+
+  for sec_name, config in SECTION_MAP.items():
+    tab_name = config["tab"]
     if tab_name not in tab_map:
       continue
 
@@ -251,7 +243,8 @@ def run():
     folder_path = os.path.join(JOBS_DIR, config["folder"])
     os.makedirs(folder_path, exist_ok=True)
 
-    scraped_list = parse_category_links(config["url"])
+    scraped_list = sections.get(sec_name, [])
+    print("Found", len(scraped_list), "links under", sec_name)
     added_for_tab = 0
 
     for entry in scraped_list:
@@ -262,7 +255,7 @@ def run():
         continue
 
       try:
-        print(f"[{tab_name}] AI Processing: {entry['title']}")
+        print("Processing:", entry["title"])
         raw_text, links_dict = extract_page_context(entry["url"])
         ui_blocks = generate_ui_blocks(
             entry["title"], entry["url"], raw_text, links_dict
@@ -271,41 +264,44 @@ def run():
         filename = slugify(entry["title"])
         local_file_path = os.path.join(folder_path, filename)
         public_json_url = (
-            f"{BASE_GH_PAGES}/{JOBS_DIR}/{config['folder']}/{filename}"
+            BASE_GH_PAGES
+            + "/"
+            + JOBS_DIR
+            + "/"
+            + config["folder"]
+            + "/"
+            + filename
         )
 
         with open(local_file_path, "w", encoding="utf-8") as f:
           json.dump(ui_blocks, f, indent=2, ensure_ascii=False)
 
-        # Pull vacancy count from the generated stats block for the master subtitle
-        subtitle_str = entry["subtitle"]
+        sub_parts = []
         for block in ui_blocks:
           if block.get("type") == "stats" and block.get("items"):
-            vac = block["items"][0].get("value", "")
+            items = block["items"]
+            vac = items[0].get("value", "") if len(items) > 0 else ""
+            last_dt = items[2].get("value", "") if len(items) > 2 else ""
             if vac and vac != "N/A":
-              subtitle_str = (
-                  f"Posts: {vac} | {subtitle_str}".strip(" |")
-              )
-            break
-
-        tab_obj["title"].insert(0, entry["title"])
-        tab_obj["subtitle"].insert(0, subtitle_str)
-        tab_obj["status"].insert(0, "focus" if added_for_tab == 0 else "")
-        tab_obj["links"].insert(0, public_json_url)
-
-        existing_titles.add(entry["title"])
-        added_for_tab += 1
-        total_added += 1
-        time.sleep(2)
-
-      except Exception as e:
-        print(f"Failed on {entry['title']}: {e}")
-
-  if total_added > 0:
-    with open(MASTER_FILE, "w", encoding="utf-8") as f:
-      json.dump(master_data, f, indent=2, ensure_ascii=False)
-      f.write("\n")
-
-
-if __name__ == "__main__":
-  run()
+              sub_parts.append("Posts: " + str(vac))
+            if last_dt and last_dt != "N/A":
+              sub_parts.append("Last Date: " + str(last_dt))
+            subtitle_str = " | ".join(sub_parts)
+tab_obj["title"].insert(0, entry["title"])
+tab_obj["subtitle"].insert(0, subtitle_str)
+tab_obj["status"].insert(0, "focus" if added_for_tab == 0 else "")
+tab_obj["links"].insert(0, public_json_url)
+existing_titles.add(entry["title"])
+added_for_tab += 1
+total_added += 1
+time.sleep(2)
+except Exception as e:
+print("Failed on", entry["title"], ":", e)
+if total_added > 0:
+with open(MASTER_FILE, "w", encoding="utf-8") as f:
+json.dump(master_data, f, indent=2, ensure_ascii=False)
+print("Successfully updated", MASTER_FILE, "with", total_added, "posts.")
+else:
+print("No new items found.")
+if name == "main":
+run()

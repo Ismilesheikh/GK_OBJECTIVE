@@ -277,6 +277,7 @@ def run():
           json.dump(ui_blocks, f, indent=2, ensure_ascii=False)
 
         sub_parts = []
+        subtitle_str = ""
         for block in ui_blocks:
           if block.get("type") == "stats" and block.get("items"):
             items = block["items"]
@@ -287,21 +288,24 @@ def run():
             if last_dt and last_dt != "N/A":
               sub_parts.append("Last Date: " + str(last_dt))
             subtitle_str = " | ".join(sub_parts)
-tab_obj["title"].insert(0, entry["title"])
-tab_obj["subtitle"].insert(0, subtitle_str)
-tab_obj["status"].insert(0, "focus" if added_for_tab == 0 else "")
-tab_obj["links"].insert(0, public_json_url)
-existing_titles.add(entry["title"])
-added_for_tab += 1
-total_added += 1
-time.sleep(2)
-except Exception as e:
-print("Failed on", entry["title"], ":", e)
-if total_added > 0:
-with open(MASTER_FILE, "w", encoding="utf-8") as f:
-json.dump(master_data, f, indent=2, ensure_ascii=False)
-print("Successfully updated", MASTER_FILE, "with", total_added, "posts.")
-else:
-print("No new items found.")
-if name == "main":
-run()
+        tab_obj["title"].insert(0, entry["title"])
+        tab_obj["subtitle"].insert(0, subtitle_str)
+        tab_obj["status"].insert(0, "focus" if added_for_tab == 0 else "")
+        tab_obj["links"].insert(0, public_json_url)
+        existing_titles.add(entry["title"])
+        added_for_tab += 1
+        total_added += 1
+        time.sleep(2)
+      except Exception as e:
+        print("Failed on", entry["title"], ":", e)
+
+  if total_added > 0:
+    with open(MASTER_FILE, "w", encoding="utf-8") as f:
+      json.dump(master_data, f, indent=2, ensure_ascii=False)
+    print("Successfully updated", MASTER_FILE, "with", total_added, "posts.")
+  else:
+    print("No new items found.")
+
+
+if __name__ == "__main__":
+  run()

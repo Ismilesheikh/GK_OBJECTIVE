@@ -39,8 +39,6 @@ HEADERS = {
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
     )
 }
-client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
-
 SYSTEM_PROMPT = """
 You are an AI agent converting raw Indian government job/exam HTML data into a strict JSON array of Server-Driven UI blocks for a bilingual (English + Hindi) mobile app.
 
@@ -78,8 +76,14 @@ def slugify(text):
 
 def load_master():
   if os.path.exists(MASTER_FILE):
-    with open(MASTER_FILE, "r", encoding="utf-8") as f:
-      return json.load(f)
+    try:
+      with open(MASTER_FILE, "r", encoding="utf-8") as f:
+        master_data = json.load(f)
+      if isinstance(master_data, list):
+        return master_data
+    except (json.JSONDecodeError, OSError):
+      pass
+
   return [
       {
           "years": "2026",
@@ -179,6 +183,11 @@ def extract_page_context(detail_url):
 
 def generate_ui_blocks(title, detail_url, raw_text, links_dict):
   """Uses Gemini 2.5 Flash to convert raw scraped data into your exact SDUI JSON array."""
+  api_key = os.environ.get("GEMINI_API_KEY")
+  if not api_key:
+    raise RuntimeError("GEMINI_API_KEY environment variable is required")
+
+  client = genai.Client(api_key=api_key)
   user_payload = f"""
     Post Title: {title}
     Source Page: {detail_url}
@@ -224,6 +233,9 @@ def parse_category_links(url):
 
 
 def run():
+  if not os.environ.get("GEMINI_API_KEY"):
+    raise RuntimeError("GEMINI_API_KEY environment variable is required")
+
   master_data = load_master()
   tab_map = {item["tabs"]: item for item in master_data}
   total_added = 0
@@ -291,3 +303,9 @@ def run():
 
   if total_added > 0:
     with open(MASTER_FILE, "w", encoding="utf-8") as f:
+      json.dump(master_data, f, indent=2, ensure_ascii=False)
+      f.write("\n")
+
+
+if __name__ == "__main__":
+  run()

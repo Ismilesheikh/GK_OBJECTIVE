@@ -4,14 +4,19 @@ on:
   schedule:
     # Runs every night at 18:30 UTC (12:00 AM IST)
     - cron: '30 18 * * *'
-  workflow_dispatch: # Allows you to test the run manually from the Actions tab
+  workflow_dispatch: # Allows manual runs from the Actions tab
 
 permissions:
-  contents: write # Required so the workflow can commit changes back to your repo
+  contents: write # Required so the workflow can commit changes back to the repo
+
+concurrency:
+  group: nightly-scrape
+  cancel-in-progress: false
 
 jobs:
   scrape-and-commit:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -21,6 +26,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
 
       - name: Install dependencies
         run: pip install -r requirements.txt
@@ -32,7 +38,14 @@ jobs:
 
       - name: Commit and push updates
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@https://github.com"
-          git add jobs_HbUn_H.json apps/jobs/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: nightly bilingual job feed update" && git push)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs_HbUn_H.json
+          if [ -d apps/jobs ]; then git add apps/jobs/; fi
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: nightly bilingual job feed update"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

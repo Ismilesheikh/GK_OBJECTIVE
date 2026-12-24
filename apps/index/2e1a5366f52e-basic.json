@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "SWFI’s Top 100 Largest Central Bank Rankings",
+      "right": "2024",
+      "left": "SWFI"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "SWFI"
+        ],
+        [
+          "India’s rank",
+          "RBI 12th"
+        ],
+        [
+          "1st rank",
+          "Federal reserve of the united states"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/08/swfis-top-100-largest-central-bank.html"
+    }
+  ]
+}

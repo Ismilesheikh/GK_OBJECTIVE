@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Unicorn Index 2021",
+      "right": "2021",
+      "left": "Hurun Research Institute"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Hurun Research Institute"
+        ],
+        [
+          "India’s rank",
+          "3rd"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/12/global-unicorn-index-2021.html"
+    }
+  ]
+}

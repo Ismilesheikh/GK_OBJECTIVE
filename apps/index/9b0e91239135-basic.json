@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "State Energy and Climate Index 2022",
+      "right": "2022",
+      "left": "NITI Aayog"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "NITI Aayog"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Gujarat"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/04/state-energy-and-climate-index-2022.html"
+    }
+  ]
+}

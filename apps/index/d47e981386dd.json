@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2026"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "CPI Inflation (Dec 2025)",
+      "right": "2026",
+      "left": "Ministry of Statistics and Programme Implementation"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Ministry of Statistics and Programme Implementation"
+        ],
+        [
+          "India’s rank",
+          "1.33% inflation"
+        ],
+        [
+          "1st rank",
+          "Below Reserve Bank of India lower limit (2%)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "• India's retail inflation based on CPI rose to 1.33% in December 2025.\n• Consumer Food Price Index remained negative at -2.71%.\n• Rural CPI inflation was 0.76% and Urban CPI inflation was 2.03%.\n• Kerala recorded the highest state-wise inflation at 9.49%."
+    },
+    {
+      "type": "text",
+      "data": "• दिसंबर 2025 में सीपीआई आधारित भारत की खुदरा मुद्रास्फीति बढ़कर 1.33% हो गई।\n• खाद्य मूल्य सूचकांक -2.71% पर नकारात्मक रहा।\n• ग्रामीण सीपीआई मुद्रास्फीति 0.76% और शहरी सीपीआई मुद्रास्फीति 2.03% थी।\n• केरल में राज्य-वार सबसे अधिक मुद्रास्फीति 9.49% दर्ज की गई।"
+    },
+    {
+      "type": "text",
+      "data": "India's retail inflation in December 2025 stood at:\nA) 2.03%\nB) 1.33%\nC) 0.76%\nD) 4.80%\n\nAnswer: 1.33%"
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2026/01/indias-retail-inflation-increased-to.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "9th edition of the annual ranking report of The US Green Building Council (USGBC)",
+      "right": "2022",
+      "left": "US Green Building Council (USGBC)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "US Green Building Council (USGBC)"
+        ],
+        [
+          "India’s rank",
+          "3rd"
+        ],
+        [
+          "1st rank",
+          "China"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/02/9th-annual-ranking-report-of-usgbc.html"
+    }
+  ]
+}

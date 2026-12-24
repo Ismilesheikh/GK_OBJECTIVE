@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Top 20 Dairy Companies List",
+      "right": "2021",
+      "left": "Rabobank"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Rabobank"
+        ],
+        [
+          "India’s rank",
+          "18th (Amul)"
+        ],
+        [
+          "1st rank",
+          "France"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/09/rabobanks-2021-global-top-20-dairy.html"
+    }
+  ]
+}

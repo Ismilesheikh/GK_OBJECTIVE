@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "15th Global Peace Index 2021",
+      "right": "2021",
+      "left": "Institute for Economics and Peace (IEP)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Institute for Economics and Peace (IEP)"
+        ],
+        [
+          "India’s rank",
+          "135th"
+        ],
+        [
+          "1st rank",
+          "Iceland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/06/15th-global-peace-index-2021.html"
+    }
+  ]
+}

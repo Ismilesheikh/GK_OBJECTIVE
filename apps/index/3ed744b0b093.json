@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Times Higher Education Rankings 2023",
+      "right": "2022",
+      "left": "Times Higher Education (THE)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Times Higher Education (THE)"
+        ],
+        [
+          "India’s rank",
+          "(251-300) The Indian Institute of Science, Bangalore"
+        ],
+        [
+          "1st rank",
+          "University of Oxford"
+        ]
+      ]
+    }
+  ]
+}

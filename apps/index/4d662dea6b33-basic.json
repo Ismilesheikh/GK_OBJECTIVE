@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World’s Most Equal Societies",
+      "right": "2025",
+      "left": "World Bank"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Bank"
+        ],
+        [
+          "India’s rank",
+          "4th"
+        ],
+        [
+          "1st rank",
+          "Slovak Republic"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/07/india-ranked-4th-among-worlds-most.html"
+    }
+  ]
+}

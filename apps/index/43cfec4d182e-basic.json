@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Climate Vulnerability Index 2019",
+      "right": "2019",
+      "left": "IITs , IISc, Bengaluru and the Swiss Development Corporation (SDC)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "IITs , IISc, Bengaluru and the Swiss Development Corporation (SDC)"
+        ],
+        [
+          "India’s rank",
+          "---"
+        ],
+        [
+          "1st rank",
+          "Assam"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/07/climate-vulnerability-index-2019-key.html"
+    }
+  ]
+}

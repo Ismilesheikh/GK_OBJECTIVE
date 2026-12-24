@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Inclusive Internet Index 2021",
+      "right": "2021",
+      "left": "EIU (Economist Intelligence Unit)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "EIU (Economist Intelligence Unit)"
+        ],
+        [
+          "India’s rank",
+          "49 th"
+        ],
+        [
+          "1st rank",
+          "Sweden"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/04/inclusive-internet-index-2021.html"
+    }
+  ]
+}

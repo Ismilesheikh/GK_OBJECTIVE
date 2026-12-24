@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Climate Risk Index 2021",
+      "right": "2021",
+      "left": "German watch"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "German watch"
+        ],
+        [
+          "India’s rank",
+          "7th"
+        ],
+        [
+          "1st rank",
+          "–"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/01/16th-global-climate-risk-index-2021.html"
+    }
+  ]
+}

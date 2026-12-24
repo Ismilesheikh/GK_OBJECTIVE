@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "The hurun global unicorn index 2024,",
+      "right": "2024",
+      "left": "Hurun research institute"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Hurun research institute"
+        ],
+        [
+          "India’s rank",
+          "3rd with 67 unicorns"
+        ],
+        [
+          "1st rank",
+          "United states with 703 unicorns"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/04/india-ranks-3rd-in-huruns-global.html"
+    }
+  ]
+}

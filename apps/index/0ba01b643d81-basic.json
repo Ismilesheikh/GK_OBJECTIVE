@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Nature Index 2020 Artificial Intelligence",
+      "right": "2020",
+      "left": "International Scientific Publishing Company"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International Scientific Publishing Company"
+        ],
+        [
+          "India’s rank",
+          "3rd"
+        ],
+        [
+          "1st rank",
+          "China"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/12/nature-index-2020-artificial.html"
+    }
+  ]
+}

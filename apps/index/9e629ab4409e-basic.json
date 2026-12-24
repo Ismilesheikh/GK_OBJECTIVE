@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "SDG Index",
+      "right": "2025",
+      "left": "UN Sustainable Development Solutions Network"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "UN Sustainable Development Solutions Network"
+        ],
+        [
+          "India’s rank",
+          "99th"
+        ],
+        [
+          "1st rank",
+          "Finland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/06/sustainable-development-report-2025.html"
+    }
+  ]
+}

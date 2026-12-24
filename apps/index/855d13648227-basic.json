@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "MaxVal Global 6G Patent Filings Ranking",
+      "right": "2024",
+      "left": "MaxVal"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "MaxVal"
+        ],
+        [
+          "India’s rank",
+          "6th"
+        ],
+        [
+          "1st rank",
+          "China"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/10/india-advances-in-6g-race-ranks-among.html"
+    }
+  ]
+}

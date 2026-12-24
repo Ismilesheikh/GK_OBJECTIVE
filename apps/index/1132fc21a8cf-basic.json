@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Top 100 Most Profitable Companies",
+      "right": "2025",
+      "left": "Bloomberg"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Bloomberg"
+        ],
+        [
+          "India’s rank",
+          "SBI – 98th"
+        ],
+        [
+          "1st rank",
+          "Alphabet (Google’s parent company)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/05/sbi-joins-global-top-100-in-net-profit.html"
+    }
+  ]
+}

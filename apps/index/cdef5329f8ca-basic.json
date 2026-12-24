@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Oxford Economics Global Cities Index 2024",
+      "right": "2024",
+      "left": "Oxford Economics"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Oxford Economics"
+        ],
+        [
+          "India’s rank",
+          "350th position, New Delhi"
+        ],
+        [
+          "1st rank",
+          "New York City"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/05/delhi-ranks-350-in-oxford-global-cities.html"
+    }
+  ]
+}

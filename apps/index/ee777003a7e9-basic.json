@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "State Energy Efficiency Index",
+      "right": "2025",
+      "left": "Ministry of Power"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Ministry of Power"
+        ],
+        [
+          "India’s rank",
+          "Maharashtra, Andhra Pradesh, Assam, Tripura"
+        ],
+        [
+          "1st rank",
+          "Maharashtra"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/08/the-ministry-of-power-has-released-2024.html"
+    }
+  ]
+}

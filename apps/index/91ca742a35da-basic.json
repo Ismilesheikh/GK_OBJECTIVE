@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Hunger Index 2024",
+      "right": "2024",
+      "left": "Concern Worldwide (an Irish humanitarian organization) and Welthungerhilfe (a German aid agency)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Concern Worldwide (an Irish humanitarian organization) and Welthungerhilfe (a German aid agency)"
+        ],
+        [
+          "India’s rank",
+          "105th"
+        ],
+        [
+          "1st rank",
+          "Somalia"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/10/india-placed-in-serious-category-in.html"
+    }
+  ]
+}

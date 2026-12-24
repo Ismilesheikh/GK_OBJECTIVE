@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "3rd Edition of CRI Index 2020",
+      "right": "2020",
+      "left": "Oxfam International and Development Finance International"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Oxfam International and Development Finance International"
+        ],
+        [
+          "India’s rank",
+          "129th"
+        ],
+        [
+          "1st rank",
+          "Norway"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/10/3rd-edition-of-cri-index-2020.html"
+    }
+  ]
+}

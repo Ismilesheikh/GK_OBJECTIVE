@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Crypto Adoption Index 2021",
+      "right": "2021",
+      "left": "Chainalysis"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Chainalysis"
+        ],
+        [
+          "India’s rank",
+          "2nd"
+        ],
+        [
+          "1st rank",
+          "Vietnam"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/08/2021-global-crypto-adoption-index.html"
+    }
+  ]
+}

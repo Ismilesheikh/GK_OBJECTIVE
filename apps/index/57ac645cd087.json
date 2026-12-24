@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2026"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Terrorism Index (GTI) 2026",
+      "right": "2026",
+      "left": "Institute for Economics and Peace (IEP)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Institute for Economics and Peace (IEP)"
+        ],
+        [
+          "India’s rank",
+          "13th"
+        ],
+        [
+          "1st rank",
+          "Pakistan"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2026/03/current-affairs-one-liner-24th-march.html"
+    }
+  ]
+}

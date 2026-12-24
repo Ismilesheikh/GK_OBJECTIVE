@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World’s Best Hospitals Ranking",
+      "right": "2025",
+      "left": "Newsweek and Statista"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Newsweek and Statista"
+        ],
+        [
+          "India’s rank",
+          "Gurgaon ranked 146th, and PGIMER, Chandigarh ranked 228th"
+        ],
+        [
+          "1st rank",
+          "Mayo Clinic, USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/04/aiims-has-secured-97th-position-in-2024.html"
+    }
+  ]
+}

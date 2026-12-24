@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Gender Gap Index",
+      "right": "2023",
+      "left": "World Economic Forum"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Economic Forum"
+        ],
+        [
+          "India’s rank",
+          "127th"
+        ],
+        [
+          "1st rank",
+          "Iceland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/06/global-gender-gap-index-2023.html"
+    }
+  ]
+}

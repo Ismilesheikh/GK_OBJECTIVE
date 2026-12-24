@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "FIFA Men’s World Ranking",
+      "right": "2025",
+      "left": "FIFA"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "FIFA"
+        ],
+        [
+          "India’s rank",
+          "133rd"
+        ],
+        [
+          "1st rank",
+          "Argentina"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/07/current-affairs-one-liner-11th-july-2025.html"
+    }
+  ]
+}

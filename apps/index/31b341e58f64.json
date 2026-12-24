@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Mercer Global Pension Index 2022",
+      "right": "2022",
+      "left": "Mercer Consulting"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Mercer Consulting"
+        ],
+        [
+          "India’s rank",
+          "41"
+        ],
+        [
+          "1st rank",
+          "Iceland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/10/current-affairs-one-liner-18th-october.html"
+    }
+  ]
+}

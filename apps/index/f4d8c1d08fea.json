@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Unicorn Index",
+      "right": "2025",
+      "left": "Hurun Research Institute"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Hurun Research Institute"
+        ],
+        [
+          "India’s rank",
+          "3rd"
+        ],
+        [
+          "1st rank",
+          "USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/06/current-affairs-one-liner-29th-30th.html"
+    }
+  ]
+}

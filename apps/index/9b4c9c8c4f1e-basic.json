@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Travel and Tourism Development Index",
+      "right": "2024",
+      "left": "World Economic Forum"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Economic Forum"
+        ],
+        [
+          "India’s rank",
+          "39th"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/12/india-ranks-39th-in-travel-and-tourism.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Travel & Tourism Development Index (TTDI) 2024",
+      "right": "2024",
+      "left": "World Economic Forum"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Economic Forum"
+        ],
+        [
+          "India’s rank",
+          "39th"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/05/the-world-economic-forums-travel.html"
+    }
+  ]
+}

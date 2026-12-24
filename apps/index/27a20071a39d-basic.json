@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "2021 Ranking of Global Retail Power Houses",
+      "right": "2021",
+      "left": "Deloitte"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Deloitte"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Walmart Inc"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/05/2021-ranking-of-global-retail-power.html"
+    }
+  ]
+}

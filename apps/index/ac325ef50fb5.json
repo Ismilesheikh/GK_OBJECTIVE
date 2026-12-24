@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Urban Governance Index (UGI) 2024",
+      "right": "2024",
+      "left": "Praja Foundation"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Praja Foundation"
+        ],
+        [
+          "India’s rank",
+          "Kerala"
+        ],
+        [
+          "1st rank",
+          "–"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/10/current-affairs-one-liner-4th-october.html"
+    }
+  ]
+}

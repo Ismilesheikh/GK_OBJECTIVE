@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World University Rankings by Subject for 2024.",
+      "right": "2024",
+      "left": "Quacquarelli Symonds (QS)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Quacquarelli Symonds (QS)"
+        ],
+        [
+          "India’s rank",
+          "The Indian Institute of Technology (IIT) Bombay has secured the 45th rank"
+        ],
+        [
+          "1st rank",
+          "1st place in this category is the Massachusetts Institute of Technology (MIT), United States of America"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/04/qs-world-university-rankings-by-subject.html"
+    }
+  ]
+}

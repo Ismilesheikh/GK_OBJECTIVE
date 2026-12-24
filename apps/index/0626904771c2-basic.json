@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Gender Gap Index",
+      "right": "2025",
+      "left": "World Economic Forum"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Economic Forum"
+        ],
+        [
+          "India’s rank",
+          "131st"
+        ],
+        [
+          "1st rank",
+          "Iceland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/06/wefs-global-gender-gap-report-2025.html"
+    }
+  ]
+}

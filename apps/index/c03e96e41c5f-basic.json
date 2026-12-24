@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "UI GreenMetric World University Rankings 2022",
+      "right": "2022",
+      "left": "Universitas of Indonesia (UI)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Universitas of Indonesia (UI)"
+        ],
+        [
+          "India’s rank",
+          "121th"
+        ],
+        [
+          "1st rank",
+          "Manipal Academy of Higher Education (MAHE)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/12/ui-greenmetric-world-university.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Services Trade Restrictiveness",
+      "right": "2023",
+      "left": "Organization for Economic Cooperation and Development"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Organization for Economic Cooperation and Development"
+        ],
+        [
+          "India’s rank",
+          "47th"
+        ],
+        [
+          "1st rank",
+          "Japan"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/02/oecd-releases-services-trade.html"
+    }
+  ]
+}

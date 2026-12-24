@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Electricity Market Report 2023",
+      "right": "2023",
+      "left": "International Energy Agency's (IEA)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International Energy Agency's (IEA)"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "China"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/02/current-affairs-one-liner-16th-february.html"
+    }
+  ]
+}

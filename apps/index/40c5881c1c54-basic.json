@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "12th Edition of QS World University Subject Rankings 2022",
+      "right": "2022",
+      "left": "QS Quacquarelli Symonds"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "QS Quacquarelli Symonds"
+        ],
+        [
+          "India’s rank",
+          "Indian Institute of Technology(IIT)-Bombay ranked 65th and Indian Institute of Technology (IIT)- Delhi ranked 72nd"
+        ],
+        [
+          "1st rank",
+          "Arts and Humanities of University of Oxford(UK)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/04/12th-edition-of-qs-world-university.html"
+    }
+  ]
+}

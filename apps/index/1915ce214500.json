@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Logistics Performance Index 2022",
+      "right": "2022",
+      "left": "Commerce and Industry Minister Piyush Goyal"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Commerce and Industry Minister Piyush Goyal"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Andhra Pradesh, Assam, and Gujarat"
+        ]
+      ]
+    }
+  ]
+}

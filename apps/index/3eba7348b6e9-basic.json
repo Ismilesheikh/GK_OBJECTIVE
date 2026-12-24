@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "QS India University Rankings 2020",
+      "right": "2019",
+      "left": "Quacquarelli Symonds (QS)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Quacquarelli Symonds (QS)"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Indian Institute of Technology Bombay (IITB)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/12/qs-india-university-rankings-2020.html"
+    }
+  ]
+}

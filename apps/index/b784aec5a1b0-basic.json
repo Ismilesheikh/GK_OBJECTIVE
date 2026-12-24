@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World University Ranking",
+      "right": "2024",
+      "left": "Ben Sowter, QS Senior Vice President."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Ben Sowter, QS Senior Vice President."
+        ],
+        [
+          "India’s rank",
+          "44th"
+        ],
+        [
+          "1st rank",
+          "(Peking University) China"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/11/quacquarelli-symonds-qs-has-released.html"
+    }
+  ]
+}

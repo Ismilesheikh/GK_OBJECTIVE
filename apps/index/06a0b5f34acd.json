@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Firepower Index",
+      "right": "2025",
+      "left": "Global Firepower"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Global Firepower"
+        ],
+        [
+          "India’s rank",
+          "4th"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/01/current-affairs-one-liner-24th-january.html"
+    }
+  ]
+}

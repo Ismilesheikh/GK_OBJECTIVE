@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Punctuality League 2023",
+      "right": "2023",
+      "left": "Official Airline Guide's Database (OAG)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Official Airline Guide's Database (OAG)"
+        ],
+        [
+          "India’s rank",
+          "15th"
+        ],
+        [
+          "1st rank",
+          "Garuda Indonesia"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/01/current-affairs-one-liner-14th-15th.html"
+    }
+  ]
+}

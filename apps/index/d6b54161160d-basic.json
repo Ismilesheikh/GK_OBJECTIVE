@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "SDG Gender Equality Index 2019",
+      "right": "2019",
+      "left": "Equal Measures 2030"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Equal Measures 2030"
+        ],
+        [
+          "India’s rank",
+          "95th"
+        ],
+        [
+          "1st rank",
+          "Denmark"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/07/sdg-gender-equality-index-2019.html"
+    }
+  ]
+}

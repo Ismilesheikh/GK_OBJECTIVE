@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "QS Executive MBA Rankings 2021",
+      "right": "2021",
+      "left": "Quacquarelli Symonds (QS)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Quacquarelli Symonds (QS)"
+        ],
+        [
+          "India’s rank",
+          "39th"
+        ],
+        [
+          "1st rank",
+          "France's HEC Paris"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/06/qs-executive-mba-rankings-2021.html"
+    }
+  ]
+}

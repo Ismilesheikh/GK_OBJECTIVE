@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Food Security (GFS) Index 2022",
+      "right": "2022",
+      "left": "British weekly The Economist"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "British weekly The Economist"
+        ],
+        [
+          "India’s rank",
+          "68th"
+        ],
+        [
+          "1st rank",
+          "Finland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/12/current-affairs-one-liner-18th-december.html"
+    }
+  ]
+}

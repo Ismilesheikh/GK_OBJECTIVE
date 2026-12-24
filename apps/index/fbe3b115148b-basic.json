@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Digital Competitiveness Ranking",
+      "right": "2023",
+      "left": "IMD World Competitiveness Center"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "IMD World Competitiveness Center"
+        ],
+        [
+          "India’s rank",
+          "49th"
+        ],
+        [
+          "1st rank",
+          "U.S.A"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/12/india-has-been-ranked-49th-in-2023.html"
+    }
+  ]
+}

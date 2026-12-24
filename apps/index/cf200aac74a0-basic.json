@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "EASE Banking Reforms Index 2.0",
+      "right": "2020",
+      "left": "Indian Banking Association"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Indian Banking Association"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Bank of Baroda"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/09/ease-banking-reforms-index-20.html"
+    }
+  ]
+}

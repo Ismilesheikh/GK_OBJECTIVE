@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Climate Change Performance Index",
+      "right": "2025",
+      "left": "Germanwatch & partners"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Germanwatch & partners"
+        ],
+        [
+          "India’s rank",
+          "10th"
+        ],
+        [
+          "1st rank",
+          "–"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/04/current-affairs-one-liner-3rd-april-2025.html"
+    }
+  ]
+}

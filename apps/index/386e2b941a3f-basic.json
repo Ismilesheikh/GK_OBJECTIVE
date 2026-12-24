@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Henley Passport Index 2023",
+      "right": "2023",
+      "left": "Henley and Partners"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Henley and Partners"
+        ],
+        [
+          "India’s rank",
+          "85th"
+        ],
+        [
+          "1st rank",
+          "Japan"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/01/henley-passport-index-2023.html"
+    }
+  ]
+}

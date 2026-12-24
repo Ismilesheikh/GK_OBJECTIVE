@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Composite Water Management Index 2.0",
+      "right": "2019",
+      "left": "NITI Aayog"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "NITI Aayog"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Gujarat"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/08/composite-water-management-index-20.html"
+    }
+  ]
+}

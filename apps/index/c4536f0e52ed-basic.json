@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Business Investment Confidence Index",
+      "right": "2025",
+      "left": "Dun & Bradstreet"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Dun & Bradstreet"
+        ],
+        [
+          "India’s rank",
+          "1st"
+        ],
+        [
+          "1st rank",
+          "India"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/07/india-tops-global-investment-confidence.html"
+    }
+  ]
+}

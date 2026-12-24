@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2026"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Corruption Perceptions Index 2025",
+      "right": "2026",
+      "left": "Transparency International"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Transparency International"
+        ],
+        [
+          "India’s rank",
+          "91st"
+        ],
+        [
+          "1st rank",
+          "Denmark"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2026/02/current-affairs-one-liner-12th-february.html"
+    }
+  ]
+}

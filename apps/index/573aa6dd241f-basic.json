@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Competitive Ranking 2019",
+      "right": "2019",
+      "left": "International Institute for Management Development (IMD)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International Institute for Management Development (IMD)"
+        ],
+        [
+          "India’s rank",
+          "43rd"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/08/world-competitive-ranking-2019.html"
+    }
+  ]
+}

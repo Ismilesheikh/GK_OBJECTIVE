@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "GDPR Readiness Index",
+      "right": "2019",
+      "left": "CISCO"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "CISCO"
+        ],
+        [
+          "India’s rank",
+          "6th"
+        ],
+        [
+          "1st rank",
+          "--"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/02/gdpr-readiness-index-highlights.html"
+    }
+  ]
+}

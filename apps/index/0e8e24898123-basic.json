@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Bloomberg Billionaires Index 2021",
+      "right": "2021",
+      "left": "Bloomberg News"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Bloomberg News"
+        ],
+        [
+          "India’s rank",
+          "12th"
+        ],
+        [
+          "1st rank",
+          "Jeff Bezos"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/01/bloomberg-billionaires-index-2021.html"
+    }
+  ]
+}

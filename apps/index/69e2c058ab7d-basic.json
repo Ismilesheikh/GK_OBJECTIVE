@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "24th edition of the Annual Global CEO Survey",
+      "right": "2021",
+      "left": "PricewaterhouseCoopers (PwC)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "PricewaterhouseCoopers (PwC)"
+        ],
+        [
+          "India’s rank",
+          "5th"
+        ],
+        [
+          "1st rank",
+          "USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/03/pwcs-24th-annual-global-ceo-survey.html"
+    }
+  ]
+}

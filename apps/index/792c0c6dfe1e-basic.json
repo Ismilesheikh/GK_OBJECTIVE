@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "QS World University Rankings: Sustainability 2026",
+      "right": "2025",
+      "left": "Quacquarelli Symonds (QS)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Quacquarelli Symonds (QS)"
+        ],
+        [
+          "India’s rank",
+          "IIT Delhi – 205"
+        ],
+        [
+          "1st rank",
+          "Lund University"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/11/qs-world-university-rankings.html"
+    }
+  ]
+}

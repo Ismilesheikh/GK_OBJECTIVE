@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Speedtest Global Index 2022",
+      "right": "2022",
+      "left": "Network intelligence and connectivity insights"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Network intelligence and connectivity insights"
+        ],
+        [
+          "India’s rank",
+          "115th"
+        ],
+        [
+          "1st rank",
+          "Norway and Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2022/09/speedtest-global-index-2022-key-facts.html"
+    }
+  ]
+}

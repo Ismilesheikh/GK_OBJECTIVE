@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Swachh Survekshan 2025",
+      "right": "2025",
+      "left": "MoHUA"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "MoHUA"
+        ],
+        [
+          "India’s rank",
+          "Madurai – Dirtiest"
+        ],
+        [
+          "1st rank",
+          "Ahmedabad – Cleanest"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/11/swachh-survekshan-2025-madurai-tops.html"
+    }
+  ]
+}

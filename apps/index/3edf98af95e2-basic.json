@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Annual Best Countries Ranking 2024",
+      "right": "2024",
+      "left": "U.S. News & World Report’s"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "U.S. News & World Report’s"
+        ],
+        [
+          "India’s rank",
+          "33"
+        ],
+        [
+          "1st rank",
+          "Switzerland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/09/us-news-world-reports-annual-best.html"
+    }
+  ]
+}

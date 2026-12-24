@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World’s Fastest-Growing Airlines by Seat Capacity (2024)",
+      "right": "2025",
+      "left": "Official Airline Guide"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Official Airline Guide"
+        ],
+        [
+          "India’s rank",
+          "2nd"
+        ],
+        [
+          "1st rank",
+          "Qatar Airways"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/03/indigo-airlines-ranked-worlds-second.html"
+    }
+  ]
+}

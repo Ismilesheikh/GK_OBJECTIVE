@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Inequality Index 2019",
+      "right": "2019",
+      "left": "Oxfam"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Oxfam"
+        ],
+        [
+          "India’s rank",
+          "147th"
+        ],
+        [
+          "1st rank",
+          "Denmark"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/02/oxfam-ineqality-report-2019-highlights.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Dow Jones Sustainability Index 2025",
+      "right": "2025",
+      "left": "S&P Global"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "S&P Global"
+        ],
+        [
+          "India’s rank",
+          "Top 5% (Jindal Stainless)"
+        ],
+        [
+          "1st rank",
+          "Not specified"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/12/current-affairs-one-liner-6th-december.html"
+    }
+  ]
+}

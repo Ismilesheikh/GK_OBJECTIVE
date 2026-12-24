@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Fortune Global 500",
+      "right": "2025",
+      "left": "Fortune Media USA"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Fortune Media USA"
+        ],
+        [
+          "India’s rank",
+          "9 companies"
+        ],
+        [
+          "1st rank",
+          "Walmart (#1)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/08/fortune-global-500-list-for-2025.html"
+    }
+  ]
+}

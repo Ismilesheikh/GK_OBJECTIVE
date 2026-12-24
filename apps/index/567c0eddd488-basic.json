@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "4th Business Reform Action Plan (BRAP) Ranking",
+      "right": "2020",
+      "left": "Union Minister of Finance and Corporate Affairs"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Union Minister of Finance and Corporate Affairs"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Andhra Pradesh"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/09/4th-business-reform-action-plan-brap.html"
+    }
+  ]
+}

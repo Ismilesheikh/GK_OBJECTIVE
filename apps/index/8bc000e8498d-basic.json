@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Smart City Index 2020",
+      "right": "2020",
+      "left": "Institute for Management Development"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Institute for Management Development"
+        ],
+        [
+          "India’s rank",
+          "Hyderabad, 85th Position"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/09/smart-city-index-2020.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Liveability Index",
+      "right": "2025",
+      "left": "Economist Intelligence Unit"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Economist Intelligence Unit"
+        ],
+        [
+          "India’s rank",
+          "New Delhi – 120th, Mumbai – 121st"
+        ],
+        [
+          "1st rank",
+          "Copenhagen"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/06/current-affairs-one-liner-19th-june-2025.html"
+    }
+  ]
+}

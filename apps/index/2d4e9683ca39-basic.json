@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Digital Skills Index 2022",
+      "right": "2022",
+      "left": "Salesforce"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Salesforce"
+        ],
+        [
+          "India’s rank",
+          "63rd"
+        ],
+        [
+          "1st rank",
+          "--"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/02/2022-global-digital-skills-index.html"
+    }
+  ]
+}

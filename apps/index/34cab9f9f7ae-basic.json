@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Slavery Index",
+      "right": "2023",
+      "left": "Walk Free Foundation,"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Walk Free Foundation,"
+        ],
+        [
+          "India’s rank",
+          "1st"
+        ],
+        [
+          "1st rank",
+          "North Korea"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/06/global-slavery-index-2023-with-11.html"
+    }
+  ]
+}

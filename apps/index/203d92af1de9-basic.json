@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Risk Index 2020",
+      "right": "2020",
+      "left": "United Nations University Institute for Environment and Human Security (UNU-EHS) and Bundnis Entwicklung Hilft and University of Stuttgart, Germany"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "United Nations University Institute for Environment and Human Security (UNU-EHS) and Bundnis Entwicklung Hilft and University of Stuttgart, Germany"
+        ],
+        [
+          "India’s rank",
+          "89th Position"
+        ],
+        [
+          "1st rank",
+          "Vanuatu"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/09/world-risk-index-2020.html"
+    }
+  ]
+}

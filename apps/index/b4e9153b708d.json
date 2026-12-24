@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "NIRF Rankings 2024",
+      "right": "2024",
+      "left": "Ministry of education, government of india"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Ministry of education, government of india"
+        ],
+        [
+          "India’s rank",
+          "IIT Madras"
+        ],
+        [
+          "1st rank",
+          "–"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/08/current-affairs-one-liner-13th-august.html"
+    }
+  ]
+}

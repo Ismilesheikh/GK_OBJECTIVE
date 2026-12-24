@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Sustainability & Child Flourishing Index",
+      "right": "2020",
+      "left": "40 child and adolescent health experts from around the world"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "40 child and adolescent health experts from around the world"
+        ],
+        [
+          "India’s rank",
+          "77th"
+        ],
+        [
+          "1st rank",
+          "--"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/02/sustainability-child-flourishing-index.html"
+    }
+  ]
+}

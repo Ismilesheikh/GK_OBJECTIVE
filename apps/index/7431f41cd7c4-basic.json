@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global airports in terms of operational performance",
+      "right": "2024",
+      "left": "Aviation analytics firm Cirium"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Aviation analytics firm Cirium"
+        ],
+        [
+          "India’s rank",
+          "3 rd Bengaluru"
+        ],
+        [
+          "1st rank",
+          "US"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/01/hyderabad-bengaluru-airports-ranked-2nd.html"
+    }
+  ]
+}

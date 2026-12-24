@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Innovation Index",
+      "right": "2023",
+      "left": "World Intellectual Property Organization"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Intellectual Property Organization"
+        ],
+        [
+          "India’s rank",
+          "40th"
+        ],
+        [
+          "1st rank",
+          "Switzerland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/10/global-innovation-index-2023.html"
+    }
+  ]
+}

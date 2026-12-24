@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Brand Finance Global 500",
+      "right": "2025",
+      "left": "Brand Finance"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Brand Finance"
+        ],
+        [
+          "India’s rank",
+          "TATA - 60th"
+        ],
+        [
+          "1st rank",
+          "Apple"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/01/brand-finance-global-500-2025-apple.html"
+    }
+  ]
+}

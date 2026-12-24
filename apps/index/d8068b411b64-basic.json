@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Women, Business, and the Law (WBL) 2024",
+      "right": "2024",
+      "left": "World Bank Group"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Bank Group"
+        ],
+        [
+          "India’s rank",
+          "113 th"
+        ],
+        [
+          "1st rank",
+          "Belgium"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/03/india-ranks-113-in-world-banks-women.html"
+    }
+  ]
+}

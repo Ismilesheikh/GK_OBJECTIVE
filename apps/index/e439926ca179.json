@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Glass-Ceiling Index",
+      "right": "2025",
+      "left": "The Economist"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "The Economist"
+        ],
+        [
+          "India’s rank",
+          "–"
+        ],
+        [
+          "1st rank",
+          "Sweden"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/03/current-affairs-one-liner-11th-march.html"
+    }
+  ]
+}

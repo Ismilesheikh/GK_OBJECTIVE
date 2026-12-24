@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Hunger Index (GHI) 2022",
+      "right": "2022",
+      "left": "Welt Hunger Hilfe (WHH) (Germany) and Concern Worldwide (Ireland)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Welt Hunger Hilfe (WHH) (Germany) and Concern Worldwide (Ireland)"
+        ],
+        [
+          "India’s rank",
+          "107th"
+        ],
+        [
+          "1st rank",
+          "Belarus"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/10/global-hunger-index-2022-released.html"
+    }
+  ]
+}

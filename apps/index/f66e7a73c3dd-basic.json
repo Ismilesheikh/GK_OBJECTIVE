@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Social Progress Index 2022",
+      "right": "2022",
+      "left": "Social Progress Imperative"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Social Progress Imperative"
+        ],
+        [
+          "India’s rank",
+          "110th"
+        ],
+        [
+          "1st rank",
+          "Norway"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/12/social-progress-index-2022-was-released.html"
+    }
+  ]
+}

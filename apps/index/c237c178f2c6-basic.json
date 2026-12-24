@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "FIFA World Rankings",
+      "right": "2024",
+      "left": "Fédération Internationale de Football Association (FIFA)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Fédération Internationale de Football Association (FIFA)"
+        ],
+        [
+          "India’s rank",
+          "125th"
+        ],
+        [
+          "1st rank",
+          "Argentina"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/10/indian-football-team-climbs-to-125th-in.html"
+    }
+  ]
+}

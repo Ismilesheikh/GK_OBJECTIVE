@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Top performing global airport of 2022",
+      "right": "2023",
+      "left": "Cirium Aviation Analytics"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Cirium Aviation Analytics"
+        ],
+        [
+          "India’s rank",
+          "2nd and 7th"
+        ],
+        [
+          "1st rank",
+          "Haneda Airport (Tokyo, Japan)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/01/top-performing-global-airports-of-2022.html"
+    }
+  ]
+}

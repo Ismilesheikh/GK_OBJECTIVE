@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "WDMMA Global Air Powers Ranking 2025",
+      "right": "2025",
+      "left": "WDMMA"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "WDMMA"
+        ],
+        [
+          "India’s rank",
+          "3 (IAF)"
+        ],
+        [
+          "1st rank",
+          "USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/10/iaf-becomes-worlds-3rd-most-powerful.html"
+    }
+  ]
+}

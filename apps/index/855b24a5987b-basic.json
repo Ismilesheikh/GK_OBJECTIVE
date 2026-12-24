@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Top 10 Richest Women in the World",
+      "right": "2025",
+      "left": "Forbes"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Forbes"
+        ],
+        [
+          "India’s rank",
+          "Savitri Jindal (7th)"
+        ],
+        [
+          "1st rank",
+          "Alice Walton"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/02/forbes-top-10-richest-women-in-world-in.html"
+    }
+  ]
+}

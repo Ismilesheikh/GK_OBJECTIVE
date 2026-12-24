@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Prime Global Cities Index Q2 2024",
+      "right": "2024",
+      "left": "Knight Frank"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Knight Frank"
+        ],
+        [
+          "India’s rank",
+          "Mumbai 2nd position"
+        ],
+        [
+          "1st rank",
+          "Manila"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/08/mumbai-ranks-2nd-new-delhi-3rd-in-pgci.html"
+    }
+  ]
+}

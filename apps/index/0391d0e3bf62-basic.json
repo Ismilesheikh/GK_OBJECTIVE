@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Air Quality Index Global Ranking 2025",
+      "right": "2025",
+      "left": "IQAir"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "IQAir"
+        ],
+        [
+          "India’s rank",
+          "Delhi – 2"
+        ],
+        [
+          "1st rank",
+          "Lahore, Pakistan"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/10/pakistans-lahore-city-remains-most.html"
+    }
+  ]
+}

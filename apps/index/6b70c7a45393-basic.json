@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Innovation Index",
+      "right": "2025",
+      "left": "WIPO"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "WIPO"
+        ],
+        [
+          "India’s rank",
+          "38th"
+        ],
+        [
+          "1st rank",
+          "Switzerland, Sweden, USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/09/india-rises-to-38th-in-global.html"
+    }
+  ]
+}

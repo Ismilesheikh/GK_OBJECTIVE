@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Climate Change Performance Index",
+      "right": "2024",
+      "left": "Germanwatch, New Climate Institute, and Climate Action Network International"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Germanwatch, New Climate Institute, and Climate Action Network International"
+        ],
+        [
+          "India’s rank",
+          "10th"
+        ],
+        [
+          "1st rank",
+          "Denmark"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/11/ccpi-2025-india-ranks-at-10th-position.html"
+    }
+  ]
+}

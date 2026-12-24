@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Multidimensional Poverty Index 2019",
+      "right": "2019",
+      "left": "United Nations Development Programme (UNDP) and the Oxford Poverty and Human Development Initiative (OPHI)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "United Nations Development Programme (UNDP) and the Oxford Poverty and Human Development Initiative (OPHI)"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "--"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/07/multidimensional-poverty-index-2019.html"
+    }
+  ]
+}

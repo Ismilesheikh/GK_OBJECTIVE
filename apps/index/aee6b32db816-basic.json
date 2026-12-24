@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Prosperity Index 2019",
+      "right": "2019",
+      "left": "Basque institutions"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Basque institutions"
+        ],
+        [
+          "India’s rank",
+          "Bengaluru - 83rd, Delhi-101st and Mumbai - 107th"
+        ],
+        [
+          "1st rank",
+          "Zu rich (Switzerland)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2019/11/global-prosperity-index-2019.html"
+    }
+  ]
+}

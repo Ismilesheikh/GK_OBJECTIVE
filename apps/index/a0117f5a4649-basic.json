@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "QS World University Rankings",
+      "right": "2023",
+      "left": "Quacquarelli Symonds"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Quacquarelli Symonds"
+        ],
+        [
+          "India’s rank",
+          "220th in the world"
+        ],
+        [
+          "1st rank",
+          "Toronto"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/12/university-of-delhi-ranked-220th-on-qs.html"
+    }
+  ]
+}

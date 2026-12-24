@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Health Security Index 2019",
+      "right": "2019",
+      "left": "Nuclear Threat Initiative (NTI) and Economist Intelligence Unit (EIU)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Nuclear Threat Initiative (NTI) and Economist Intelligence Unit (EIU)"
+        ],
+        [
+          "India’s rank",
+          "57th"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/11/global-health-security-index-2019.html"
+    }
+  ]
+}

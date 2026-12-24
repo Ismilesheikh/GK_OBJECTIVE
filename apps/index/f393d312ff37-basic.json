@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2018"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Talent Competitiveness Index 2020",
+      "right": "2018",
+      "left": "Adecco Group, INSEAD and Tata Communications"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Adecco Group, INSEAD and Tata Communications"
+        ],
+        [
+          "India’s rank",
+          "72"
+        ],
+        [
+          "1st rank",
+          "Switzerland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2018/01/2018-global-talent-competitiveness.html"
+    }
+  ]
+}

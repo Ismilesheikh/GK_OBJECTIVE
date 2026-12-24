@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "S&P’s Ranking",
+      "right": "2023",
+      "left": "S&P Global Market Intelligence"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "S&P Global Market Intelligence"
+        ],
+        [
+          "India’s rank",
+          "4th largest insurer"
+        ],
+        [
+          "1st rank",
+          "Allianz SE from Germany."
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/12/s-ranking-2023-lic-becomes-worlds-4th.html"
+    }
+  ]
+}

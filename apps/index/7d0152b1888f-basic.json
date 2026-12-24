@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "100 Most Powerful People",
+      "right": "2025",
+      "left": "Fortune"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Fortune"
+        ],
+        [
+          "India’s rank",
+          "Mukesh Ambani 56th"
+        ],
+        [
+          "1st rank",
+          "Jensen Huang"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/08/fortune-100-most-powerful-people-in.html"
+    }
+  ]
+}

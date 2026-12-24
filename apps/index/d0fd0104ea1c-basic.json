@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "LinkedIn Global MBA Ranking 2024",
+      "right": "2024",
+      "left": "LinkedIn"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "LinkedIn"
+        ],
+        [
+          "India’s rank",
+          "IIFT 51st"
+        ],
+        [
+          "1st rank",
+          "IIFT in Networking"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/09/iift-tops-worldwide-in-linkedin-global.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Indian Institutional Ranking Framework",
+      "right": "2024",
+      "left": "Education Post, a monthly magazine"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Education Post, a monthly magazine"
+        ],
+        [
+          "India’s rank",
+          "Indian Institute of Management, Ahmedabad"
+        ],
+        [
+          "1st rank",
+          "–"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/02/iirfs-top-mba-colleges-in-india-2024.html"
+    }
+  ]
+}

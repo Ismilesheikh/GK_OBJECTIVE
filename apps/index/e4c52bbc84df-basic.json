@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "EIU’s Safe Cities Index 2021",
+      "right": "2021",
+      "left": "Economist Intelligence Unit (EIU)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Economist Intelligence Unit (EIU)"
+        ],
+        [
+          "India’s rank",
+          "48th(New Delhi)"
+        ],
+        [
+          "1st rank",
+          "Copenhagen"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/08/eius-safe-cities-index-2021.html"
+    }
+  ]
+}

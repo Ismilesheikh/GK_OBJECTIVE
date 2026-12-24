@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Press Freedom Index",
+      "right": "2023",
+      "left": "Reporters Without Borders"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Reporters Without Borders"
+        ],
+        [
+          "India’s rank",
+          "161"
+        ],
+        [
+          "1st rank",
+          "Norway"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/05/india-slips-in-2023-world-press-freedom.html"
+    }
+  ]
+}

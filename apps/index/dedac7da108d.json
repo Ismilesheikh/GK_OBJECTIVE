@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Climate Risk Index",
+      "right": "2025",
+      "left": "Germanwatch"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Germanwatch"
+        ],
+        [
+          "India’s rank",
+          "6th"
+        ],
+        [
+          "1st rank",
+          "Dominica"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/02/current-affairs-one-liner-15th-february.html"
+    }
+  ]
+}

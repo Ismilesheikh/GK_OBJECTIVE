@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "MSCI Emerging Markets (EM) index",
+      "right": "2024",
+      "left": "Morgan Stanley Capital International"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Morgan Stanley Capital International"
+        ],
+        [
+          "India’s rank",
+          "2 nd"
+        ],
+        [
+          "1st rank",
+          "China"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/01/india-ranks-2nd-in-msci-em-index-china.html"
+    }
+  ]
+}

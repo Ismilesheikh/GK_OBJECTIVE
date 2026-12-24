@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "‘World cybercrime index’",
+      "right": "2024",
+      "left": "International team of researchers"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International team of researchers"
+        ],
+        [
+          "India’s rank",
+          "10th"
+        ],
+        [
+          "1st rank",
+          "Russia"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/04/india-has-been-ranked-10th-in-cyber.html"
+    }
+  ]
+}

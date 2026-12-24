@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Liveability Index 2022",
+      "right": "2019",
+      "left": "Economist Intelligence Unit"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Economist Intelligence Unit"
+        ],
+        [
+          "India’s rank",
+          "New Delhi – 112th"
+        ],
+        [
+          "1st rank",
+          "Vienna, Austria"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/09/global-liveability-index-2019-key-facts.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Commitment to Development Index 2025",
+      "right": "2025",
+      "left": "Centre for Global Development"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Centre for Global Development"
+        ],
+        [
+          "India’s rank",
+          "36"
+        ],
+        [
+          "1st rank",
+          "Sweden"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/11/global-commitment-to-development-index.html"
+    }
+  ]
+}

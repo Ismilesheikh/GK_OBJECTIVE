@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Quality Index Infrastructure",
+      "right": "2023",
+      "left": "Mesopartner and Analytics"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Mesopartner and Analytics"
+        ],
+        [
+          "India’s rank",
+          "5th"
+        ],
+        [
+          "1st rank",
+          "Germany"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/02/the-global-quality-index-infrastructure.html"
+    }
+  ]
+}

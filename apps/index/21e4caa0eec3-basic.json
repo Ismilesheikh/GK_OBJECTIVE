@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "State Energy Efficiency Index 2020",
+      "right": "2021",
+      "left": "Bureau of Energy Efficiency (BEE) and the Alliance for an Energy-Efficient Economy (AEEE)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Bureau of Energy Efficiency (BEE) and the Alliance for an Energy-Efficient Economy (AEEE)"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Karnataka"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/10/state-energy-efficiency-index-2020.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2017"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Ease of doing business 2019",
+      "right": "2017",
+      "left": "World bank"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World bank"
+        ],
+        [
+          "India’s rank",
+          "63rd"
+        ],
+        [
+          "1st rank",
+          "Newzealand"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2017/11/ease-of-doing-business.html"
+    }
+  ]
+}

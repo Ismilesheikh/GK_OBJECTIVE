@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World's Busiest Airports 2024 Ranking",
+      "right": "2025",
+      "left": "Airports Council International"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Airports Council International"
+        ],
+        [
+          "India’s rank",
+          "9th"
+        ],
+        [
+          "1st rank",
+          "Hartsfield-Jackson Atlanta International Airport (USA)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/04/delhis-igi-airport-ranked-9th-busiest.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "ICAO’s Aviation Safety Oversight",
+      "right": "2023",
+      "left": "Regulator DGCA"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Regulator DGCA"
+        ],
+        [
+          "India’s rank",
+          "55th"
+        ],
+        [
+          "1st rank",
+          "--"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/02/india-improves-its-rank-to-55th-rank-in.html"
+    }
+  ]
+}

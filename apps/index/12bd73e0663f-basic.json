@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Henley Passport Index 2024",
+      "right": "2024",
+      "left": "International Air Transport Association & Henley & Partners"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International Air Transport Association & Henley & Partners"
+        ],
+        [
+          "India’s rank",
+          "80 th"
+        ],
+        [
+          "1st rank",
+          "France"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/01/indian-passport-ranked-80th-in-henley.html"
+    }
+  ]
+}

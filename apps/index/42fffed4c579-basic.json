@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Central Banker Globally",
+      "right": "2024",
+      "left": "US-based Global Finance magazine"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "US-based Global Finance magazine"
+        ],
+        [
+          "India’s rank",
+          "1 st (RBI Governor Shaktikanta Das)"
+        ],
+        [
+          "1st rank",
+          "India"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/10/rbi-governor-shaktikanta-das-ranked-top.html"
+    }
+  ]
+}

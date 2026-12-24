@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Aviation Market",
+      "right": "2025",
+      "left": "IATA"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "IATA"
+        ],
+        [
+          "India’s rank",
+          "5th largest"
+        ],
+        [
+          "1st rank",
+          "US, China, UK, Spain"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/08/iata-indian-emerged-as-worlds-5th.html"
+    }
+  ]
+}

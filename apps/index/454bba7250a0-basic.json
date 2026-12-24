@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ]
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Cybersecurity Index (GCI) 2024",
+      "right": "2024",
+      "left": "International Telecommunication Union (ITU)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International Telecommunication Union (ITU)"
+        ],
+        [
+          "India’s rank",
+          "98.49"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/09/india-jumps-to-tier-1-in-global.html"
+    }
+  ]
+}

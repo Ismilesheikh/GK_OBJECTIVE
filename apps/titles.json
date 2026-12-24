@@ -1,0 +1,29 @@
+{
+  "title": "Current Affairs",
+  "items": [
+    {
+      "title": "24 December 2026",
+      "type": "daily",
+      "date": "2026-12-24",
+      "count": 11,
+      "preview": "President of India's Greetings on Christmas Eve 2026",
+      "link": "2026/12/24-12-2026.json"
+    },
+    {
+      "title": "December 2026",
+      "type": "monthly",
+      "date": "2026-12",
+      "count": 16,
+      "preview": "India-Sri Lanka Proposed Road Bridge",
+      "link": "2026/12-2026.json"
+    },
+    {
+      "title": "November 2026",
+      "type": "monthly",
+      "date": "2026-11",
+      "count": 14,
+      "preview": "India's Q2 FY 2026-27 GDP Growth",
+      "link": "2026/11-2026.json"
+    }
+  ]
+}

@@ -1,61 +1,2126 @@
 [
-  {"years":"2026",
-      "months": "January",
-      "link":"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/current_affairs/2025/january.json",
-      "content_link":"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/current_affairs/2025/content/jan.json",
-      "massageLink":"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/massage1.json",
-      "title" :[  
-"",
-"",
-"",
-"",
-"","","","","",
-""
-],
-"subtitle":[
-"19/07/2024",
-"4","","","","","","","",""
-],
-
-   "content": [[{"type":"heading","heading":"","left":"","right":""},{"type":"text","data":""},{"type":"image","url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK4wtc4kvcLUgZPm2Htp0OIflafhL0prueanE-mFlth2P1MiQznTZFyjjN&s=10"}],[],[],[],[],[],[],[],[],[]]
-
-    },
-
-  {"years":"2026",
-      "months": "July",
-      "link":"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/current_affairs/2025/july.json",
-      "massageLink":"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/massage1.json",
-      "title" :[
-" भारत और सिंगापुर के बीच 32 वे सिन्बेक्स अभ्यास",
-""
-],
-"subtitle":[
-"19/07/2024",
-""
-
-],
-
-   "content": [[{"type":"heading","heading":"भारत और सिंगापुर के बीच 32 वे सिन्बेक्स अभ्यास","left":"","right":"19/07/2025"},{"type":"text","data":"भारतीय नेवी सिंगापूर मे आयोजित 32 वे समूद्री द्विपक्षीय अभ्यास  सिनबेक्स मे हिस्सा लेगा। "},{"type":"image","url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK4wtc4kvcLUgZPm2Htp0OIflafhL0prueanE-mFlth2P1MiQznTZFyjjN&s=10"}],[]]
-
-    },
-    
-     {"years":"2026",
-      "months": "Important",
-      "massageLink":"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/massage1.json",
-      "link":"https://script.google.com/macros/s/AKfycbye2qyDB-bzdd3iK0K08MwRX-g8TtW3vQ6Ms-ADqaVIpcuwudkL3pS3MLslSf8auNGw/exec",
-      "title" :[
-"kitna Aakele hai ",
-""
-],
-"subtitle":["sub1",
-"sub2"],
-  "content": [[ {"type":"text","data":"this is test2 text"}]]
-
-    }
-
-
-  
-    
-   
-   
-  ]
+  {
+    "years": "2026",
+    "months": "December",
+    "link": "",
+    "content_link": "",
+    "massageLink": "",
+    "title": [
+      "President of India's Greetings on Christmas Eve 2026",
+      "India Launches BRICS Artists Registry Pilot Initiative",
+      "Measures to Ensure Seamless Domestic LPG Supply in India",
+      "National PESA Day 2026 Marks 30 Years of the PESA Act",
+      "Department of Fertilizers Promotes Official Language Hindi",
+      "Union Home Minister Amit Shah Lays Foundation Stone for India's First Telecom Manufacturing Zone (TMZ) in Gwalior",
+      "Implementation of Reservation in State Government Recruitments",
+      "UPSC Static Quiz on Geography and Environment",
+      "Digital Governance and Financial Inclusion in India",
+      "Kenya Declares End to Ebola Outbreak and Key Geographical Facts",
+      "Scheme to Promote Manufacturing of Electric Passenger Cars in India",
+      "India-Sri Lanka Proposed Road Bridge",
+      "Lok Sabha Passes Three GST Amendment Bills 2026",
+      "Banking Corporate Governance Reforms Bill, 2026",
+      "RBI New Rules Effective from January 2027",
+      "EPFO Amnesty Scheme 2026 Extended till June 2027",
+      "Government Defers Proposed UPI MDR Charges",
+      "Union Minister Mansukh Mandaviya Launches Yogasana Documentary and Book",
+      "Ministry of Corporate Affairs notifies Ind AS 118",
+      "Satellite-Tagged Olive Ridley Turtle Returns to Odisha Coast",
+      "Revised FDI Norms for Land-Bordering Countries",
+      "National Anti-Doping (Amendment) Bill, 2026",
+      "Fiscal Consolidation and Economic Outlook for India",
+      "India's Digital Governance Transformation",
+      "InsightsIAS Introduces QUED Initiative for UPSC Preparation"
+    ],
+    "subtitle": [
+      "National • PIB India",
+      "International • PIB India",
+      "Economy • PIB India",
+      "National • PIB India",
+      "National • PIB India",
+      "National • PIB India",
+      "National • PIB India",
+      "National • Insights IAS",
+      "National • Insights IAS",
+      "International • Insights IAS",
+      "Economy • Insights IAS",
+      "International • Adda247 Current Affairs",
+      "Economy • Adda247 Current Affairs",
+      "Economy • Adda247 Current Affairs",
+      "Economy • Adda247 Current Affairs",
+      "Economy • Adda247 Current Affairs",
+      "Economy • Adda247 Current Affairs",
+      "Sports • Adda247 Current Affairs",
+      "Economy • Insights IAS",
+      "Science • Insights IAS",
+      "Economy • Insights IAS",
+      "National • Insights IAS",
+      "Economy • Insights IAS",
+      "National • Insights IAS",
+      "National • Insights IAS"
+    ],
+    "content": [
+      [
+        {
+          "type": "heading",
+          "heading": "President of India's Greetings on Christmas Eve 2026",
+          "right": "2026-12-24",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "President Droupadi Murmu extended her greetings to citizens in India and abroad on the eve of Christmas.",
+            "She highlighted that Jesus Christ's teachings inspire people to follow the path of truth, humility, and benevolence.",
+            "The President urged citizens to embrace the spirit of serving humanity to build an inclusive and prosperous India."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत की राष्ट्रपति की क्रिसमस की पूर्व संध्या 2026 पर शुभकामनाएं"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "राष्ट्रपति द्रौपदी मुर्मु ने क्रिसमस की पूर्व संध्या पर देश और विदेश के नागरिकों को शुभकामनाएं दीं।",
+            "उन्होंने इस बात पर प्रकाश डाला कि ईसा मसीह की शिक्षाएं सत्य, विनम्रता और परोपकार के मार्ग पर चलने की प्रेरणा देती हैं।",
+            "राष्ट्रपति ने नागरिकों से एक समावेशी और समृद्ध भारत के निर्माण के लिए मानवता की सेवा की भावना को अपनाने का आग्रह किया।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Who is the President of India that extended greetings on the eve of Christmas 2026?",
+              "options": [
+                "Narendra Modi",
+                "Droupadi Murmu",
+                "Jagdeep Dhankhar",
+                "Ram Nath Kovind"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: PIB India",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354958"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "India Launches BRICS Artists Registry Pilot Initiative",
+          "right": "2026-12-24",
+          "left": "International"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Ministry of Culture, Government of India launched the pilot initiative for the BRICS Artists Registry under India's 2026 BRICS Presidency.",
+            "The digital platform aims to showcase artists and cultural organizations from BRICS nations, facilitating cross-border artistic collaboration.",
+            "The initiative is based on the Bhopal Declaration (August 2026) and the New Delhi Declaration (September 2026).",
+            "Participation in the registry is voluntary and covers fields like music, dance, handicrafts, literature, theater, and visual arts."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत ने ब्रिक्स कलाकारों की اندراجی فہرست (रजिस्ट्री) के آزمائشی (पायलट) اقدام کا آغاز کیا"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "संस्कृति मंत्रालय, भारत सरकार ने भारत की 2026 की ब्रिक्स अध्यक्षता के तहत ब्रिक्स कलाकारों की रजिस्ट्री के पायलट पहल का शुभारंभ किया।",
+            "यह डिजिटल प्लेटफॉर्म ब्रिक्स देशों के कलाकारों और सांस्कृतिक संगठनों को प्रदर्शित करने और सीमा पार कलात्मक सहयोग को बढ़ावा देने के लिए है।",
+            "यह पहल भोपाल घोषणा (अगस्त 2026) और नई दिल्ली घोषणा (सितंबर 2026) पर आधारित है।",
+            "इस रजिस्ट्री में भागीदारी स्वैच्छिक है और इसमें संगीत, नृत्य, हस्तशिल्प, साहित्य, थिएटर और दृश्य कला जैसे क्षेत्र शामिल हैं।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Under which country's BRICS Presidency was the pilot initiative of the BRICS Artists Registry launched in December 2026?",
+              "options": [
+                "Brazil",
+                "Russia",
+                "India",
+                "South Africa"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: PIB India",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354970"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Measures to Ensure Seamless Domestic LPG Supply in India",
+          "right": "2026-12-24",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "India diversified its LPG import sources from 10 to 15 countries following the Middle East conflict in February 2026.",
+            "During November 2026, three Oil Marketing Companies (OMCs) supplied approximately 14.99 crore LPG cylinders across India.",
+            "The effective price of a 14.2 kg domestic LPG cylinder for PMUY beneficiaries in Delhi is Rs 642, while for non-PMUY consumers it is Rs 942.",
+            "As of 30 November 2026, the cumulative under-recovery of PSU OMCs on domestic LPG exceeded Rs 74,000 crore."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत में घरेलू एलपीजी की निर्बाध आपूर्ति सुनिश्चित करने के लिए उपाय"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "फरवरी 2026 के मध्य पूर्व संघर्ष के बाद भारत ने अपने एलपीजी आयात स्रोतों को 10 से बढ़ाकर 15 देशों तक पहुँचा दिया है।",
+            "नवंबर 2026 के दौरान, तीन तेल विपणन कंपनियों (ओएमसी) ने पूरे भारत में लगभग 14.99 करोड़ एलपीजी सिलेंडरों की आपूर्ति की।",
+            "दिल्ली में पीएमयूवाई लाभार्थियों के लिए 14.2 किलोग्राम के घरेलू एलपीजी सिलेंडर की प्रभावी कीमत 642 रुपये है, जबकि गैर-पीएमयूवाई उपभोक्ताओं के लिए यह 942 रुपये है।",
+            "30 नवंबर 2026 तक, घरेलू एलपीजी पर पीएसयू ओएमसी की संचित अंडर-रिकवरी 74,000 करोड़ रुपये से अधिक हो गई है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Following the disruption in the Middle East, India increased its LPG import sources from how many countries to how many countries?",
+              "options": [
+                "5 to 10",
+                "10 to 15",
+                "8 to 12",
+                "12 to 20"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: PIB India",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354963"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "National PESA Day 2026 Marks 30 Years of the PESA Act",
+          "right": "2026-12-24",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Ministry of Panchayati Raj celebrated National PESA Day 2026 in New Delhi, marking 30 years of the Provisions of the Panchayats (Extension to the Scheduled Areas) Act, 1996.",
+            "A commemorative postage stamp titled '30 Years of PESA – Empowering Tribal Self-Governance' and the PESA App were launched during the event.",
+            "Out of 10 PESA states, 9 have notified their PESA rules, while Odisha is in the process of finalizing its rules.",
+            "The PESA App was launched to facilitate reporting and monitoring of activities by PESA mobilizers and coordinators in tribal areas."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "राष्ट्रीय पेसा दिवस 2026 ने पेसा अधिनियम के 30 वर्ष पूरे होने का जश्न मनाया"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "पंचायती राज मंत्रालय ने नई दिल्ली में राष्ट्रीय पेसा दिवस 2026 मनाया, जो पंचायत उपबंध (अनुसूचित क्षेत्रों पर विस्तार) अधिनियम, 1996 (पेसा) के 30 वर्ष पूरे होने का प्रतीक है.",
+            "कार्यक्रम के दौरान 'पेसा के 30 वर्ष – जनजातीय स्वशासन का सशक्तिकरण' विषय पर एक स्मारक डाक टिकट और पेसा ऐप लॉन्च किया गया.",
+            "10 पेसा राज्यों में से 9 ने अपने पेसा नियमों को अधिसूचित कर दिया है, जबकि ओडिशा अपने नियमों को अंतिम रूप दे रहा है.",
+            "जनजातीय क्षेत्रों में पेसा मोबिलाइजरों और समन्वयकों की गतिविधियों की रिपोर्टिंग और निगरानी को सुगम बनाने के लिए पेसा ऐप लॉन्च किया गया."
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "The PESA Act (Provisions of the Panchayats Extension to the Scheduled Areas Act) was enacted in which year?",
+              "options": [
+                "1992",
+                "1996",
+                "2000",
+                "2005"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: PIB India",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354993"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Department of Fertilizers Promotes Official Language Hindi",
+          "right": "2026-12-24",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Department of Fertilizers organized Hindi Pakhwada from September 1 to September 15, 2026, hosting various competitions.",
+            "A meeting of the Hindi Consultative Committee was held on October 26, 2026, chaired by Union Minister for Chemicals and Fertilizers, Shri J.P. Nadda.",
+            "Workshops were conducted focusing on the role of Hindi e-tools and Artificial Intelligence in administrative work.",
+            "Unicode-enabled bilingual facilities have been made available on all departmental computers to promote official work in Hindi."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "उर्वरक विभाग द्वारा राजभाषा हिंदी को प्रोत्साहन"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "उर्वरक विभाग द्वारा 1 से 15 सितंबर 2026 तक हिंदी पखवाड़ा-2026 का आयोजन किया गया जिसमें विभिन्न प्रतियोगिताएं हुईं।",
+            "26 अक्टूबर 2026 को केंद्रीय रसायन और उर्वरक मंत्री श्री जेपी नड्डा की अध्यक्षता में हिंदी सलाहकार समिति की बैठक आयोजित की गई।",
+            "प्रशासनिक कार्यों में हिंदी ई-टूल्स और आर्टिफिशियल इंटेलिजेंस की भूमिका पर विशेष कार्यशालाएं आयोजित की गईं।",
+            "हिंदी में कार्यालयी कामकाज को बढ़ावा देने के लिए विभाग के सभी कंप्यूटरों में यूनिकोड समर्थित द्विभाषी सुविधा उपलब्ध कराई गई है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Who chaired the Hindi Consultative Committee meeting of the Department of Fertilizers held on October 26, 2026?",
+              "options": [
+                "Shri Amit Shah",
+                "Shri J.P. Nadda",
+                "Smt. Anupriya Patel",
+                "Shri Anurag Rohatgi"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: PIB India",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354914"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Union Home Minister Amit Shah Lays Foundation Stone for India's First Telecom Manufacturing Zone (TMZ) in Gwalior",
+          "right": "2026-12-24",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Union Home and Cooperation Minister Amit Shah laid the foundation stone for India's first Telecom Manufacturing Zone (TMZ) in Gwalior, Madhya Pradesh.",
+            "The TMZ project has initially attracted 29 companies with investment proposals worth ₹5,000 crores, aiming to generate direct employment for thousands.",
+            "India currently accounts for 49 percent of the world's real-time digital payments, showcasing a massive telecom and digital revolution.",
+            "Telecom connections in India have risen from 93 crores in 2014 to 135 crores, while per GB data cost has dropped from ₹270 to just ₹7."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "केंद्रीय गृह मंत्री अमित शाह ने ग्वालियर में देश के पहले टेलीकॉम मैन्युफैक्चरिंग जोन (TMZ) का भूमिपूजन किया"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "केंद्रीय गृह एवं सहकारिता मंत्री अमित शाह ने मध्य प्रदेश के ग्वालियर में देश के पहले टेलीकॉम मैन्युफैक्चरिंग जोन (TMZ) का भूमिपूजन किया।",
+            "TMZ परियोजना में शुरुआती दौर में 29 कंपनियों ने 5,000 करोड़ रुपये के निवेश प्रस्ताव दिए हैं जिससे हजारों लोगों को रोजगार मिलेगा।",
+            "भारत आज दुनिया के कुल रियल टाइम डिजिटल भुगतान का 49 प्रतिशत हिस्सा अकेले कर रहा है।",
+            "देश में टेलीकॉम कनेक्शन 2014 के 93 करोड़ से बढ़कर 135 करोड़ हो गए हैं और प्रति जीबी डेटा की कीमत 270 रुपये से घटकर 7 रुपये रह गई है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Where has India's first Telecom Manufacturing Zone (TMZ) been established?",
+              "options": [
+                "Bhopal, Madhya Pradesh",
+                "Gwalior, Madhya Pradesh",
+                "Indore, Madhya Pradesh",
+                "New Delhi"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: PIB India",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354891"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Implementation of Reservation in State Government Recruitments",
+          "right": "2026-12-24",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Ministry of Social Justice and Empowerment clarified that implementing reservation provisions in state recruitments is the responsibility of respective state governments.",
+            "This matter falls under the State List (List II) of the Seventh Schedule of the Constitution of India.",
+            "The central government does not maintain any records of reservation details applied in recruitments by states and union territories."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "राज्य सरकार की भर्तियों में आरक्षण का क्रियान्वयन"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "सामाजिक न्याय और अधिकारिता मंत्रालय ने स्पष्ट किया कि राज्य की भर्तियों में आरक्षण के प्रावधानों को लागू करना संबंधित राज्य सरकारों की जिम्मेदारी है।",
+            "यह मामला भारत के संविधान की सातवीं अनुसूची की राज्य सूची (सूची-दो) के अंतर्गत आता है।",
+            "केंद्र सरकार राज्यों और केंद्र शासित प्रदेशों की भर्तियों में लागू आरक्षण विवरण का कोई केंद्रीय रिकॉर्ड नहीं रखती है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Under which schedule of the Constitution of India does the implementation of reservation provisions in state government recruitments fall?",
+              "options": [
+                "Fifth Schedule",
+                "Sixth Schedule",
+                "Seventh Schedule",
+                "Eighth Schedule"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: PIB India",
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354913"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "UPSC Static Quiz on Geography and Environment",
+          "right": "2026-12-24",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Daily static quizzes are posted for the UPSC Civil Services Preliminary Examination.",
+            "The current focus of the weekly quiz is on Indian and World Geography.",
+            "Daily practice helps in reinforcing knowledge, enhancing recall abilities, and boosting exam confidence."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भूगोल और पर्यावरण पर यूपीएससी स्थैतिक क्विज"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा के लिए दैनिक स्थैतिक क्विज पोस्ट किए जाते हैं।",
+            "साप्ताहिक क्विज का वर्तमान फोकस भारतीय और विश्व भूगोल पर है।",
+            "दैनिक अभ्यास ज्ञान को सुदृढ़ करने, स्मरण शक्ति को बढ़ाने और परीक्षा के आत्मविश्वास को बढ़ावा देने में मदद करता है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the primary focus topic of the weekly UPSC Static Quiz mentioned in the text?",
+              "options": [
+                "Indian Economy",
+                "Indian and World Geography",
+                "Ancient History",
+                "International Relations"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/upsc-static-quiz-environment-24-december-2026/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Digital Governance and Financial Inclusion in India",
+          "right": "2026-12-24",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "India's digital governance has transformed public administration using Digital Public Infrastructure (DPI) and the JAM Trinity over the past 25 years.",
+            "Adult financial account ownership significantly increased from 35% to 89%, with women's ownership also rising to 89%.",
+            "Direct Benefit Transfer (DBT) and the Public Financial Management System (PFMS) have successfully reduced welfare leakages and improved fund utilization.",
+            "Challenges like the digital divide, technological exclusion, and biometric authentication failures continue to impact vulnerable communities."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत में डिजिटल शासन और वित्तीय समावेशन"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "पिछले 25 वर्षों में भारत के डिजिटल शासन ने डिजिटल पब्लिक इन्फ्रास्ट्रक्चर (DPI) और JAM ट्रिनिटी का उपयोग करके लोक प्रशासन को बदल दिया है।",
+            "वयस्क वित्तीय खाता स्वामित्व 35% से बढ़कर 89% हो गया है, जिसमें महिलाओं का स्वामित्व भी 89% तक पहुंच गया है।",
+            "प्रत्यक्ष लाभ हस्तांतरण (DBT) और सार्वजनिक वित्तीय प्रबंधन प्रणाली (PFMS) ने कल्याणकारी रिसाव को सफलतापूर्वक कम किया है।",
+            "डिजिटल विभाजन, तकनीकी बहिष्करण और बायोमेट्रिक प्रमाणीकरण विफलताएं जैसी चुनौतियां अभी भी कमजोर समुदायों को प्रभावित कर रही हैं।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "According to the recent case study highlights, adult financial account ownership in India increased from 35% to what percentage?",
+              "options": [
+                "75%",
+                "80%",
+                "85%",
+                "89%"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/upsc-current-affairs-24-december-2026/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Kenya Declares End to Ebola Outbreak and Key Geographical Facts",
+          "right": "2026-12-24",
+          "left": "International"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Kenya officially declared the end of its Ebola outbreak after 42 days of no new infections, following WHO guidelines.",
+            "Mount Kenya (5,199 m) is Africa’s second-highest mountain.",
+            "Lake Turkana is the world’s largest permanent desert lake.",
+            "Nairobi hosts the headquarters of the United Nations Environment Programme (UNEP) and UN-Habitat."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "कीन्या ने इबोला प्रकोप के अंत की घोषणा की और प्रमुख भौगोलिक तथ्य"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "डब्ल्यूएचओ के दिशानिर्देशों के अनुसार 42 दिनों तक कोई नया संक्रमण न मिलने के बाद कीन्या ने आधिकारिक तौर पर अपने इबोला प्रकोप के अंत की घोषणा की।",
+            "माउंट कीन्या (5,199 मीटर) अफ्रीका का दूसरा सबसे ऊंचा पर्वत है।",
+            "झील तुर्काना दुनिया की सबसे बड़ी स्थायी रेगिस्तानी झील है।",
+            "नैरोबी संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) और UN-Habitat के मुख्यालय की मेजबानी करता है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which lake is recognized as the world's largest permanent desert lake and extends into Ethiopia?",
+              "options": [
+                "Lake Victoria",
+                "Lake Turkana",
+                "Lake Tanganyika",
+                "Lake Malawi"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/kenya-7/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Scheme to Promote Manufacturing of Electric Passenger Cars in India",
+          "right": "2026-12-24",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "No applications were received under the Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI) during its application window.",
+            "SPMEPCI was notified on March 15, 2024, by the Ministry of Heavy Industries to attract global EV manufacturers with a minimum investment of Rs 4,150 crore.",
+            "In contrast, the PLI Scheme for the Automobile and Auto Component Industry has generated significant investments and employment."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत में इलेक्ट्रिक यात्री कारों के निर्माण को बढ़ावा देने की योजना"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "भारत में इलेक्ट्रिक यात्री कारों के निर्माण को बढ़ावा देने की योजना (SPMEPCI) के तहत इसके आवेदन विंडो के दौरान कोई आवेदन प्राप्त नहीं हुआ।",
+            "SPMEPCI को भारी उद्योग मंत्रालय द्वारा 15 मार्च 2024 को न्यूनतम 4,150 करोड़ रुपये के निवेश के साथ वैश्विक ईवी निर्माताओं को आकर्षित करने के लिए अधिसूचित किया गया था।",
+            "इसके विपरीत, ऑटोमोबाइल और ऑटो घटक उद्योग के लिए पीएलआई योजना ने महत्वपूर्ण निवेश और रोजगार उत्पन्न किया है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the minimum investment required within three years under the Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI)?",
+              "options": [
+                "Rs 1,000 crore",
+                "Rs 2,500 crore",
+                "Rs 4,150 crore",
+                "Rs 10,000 crore"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/scheme-to-promote-manufacturing-of-electric-passenger-cars-in-india-spmepci/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "India-Sri Lanka Proposed Road Bridge",
+          "right": "2026-12",
+          "left": "International"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "India's Parliamentary Standing Committee on External Affairs has backed a proposed 30-km road bridge between Dhanushkodi (Tamil Nadu) and Talaimannar (Sri Lanka).",
+            "The proposed bridge across the Palk Strait aims to improve trade, tourism, and transport, though it is currently only at the study and discussion stage.",
+            "The report titled 'India-Sri Lanka Relations and the Way Ahead' was presented to the Lok Sabha by committee chairperson Shashi Tharoor on December 21, 2026.",
+            "Bilateral trade between India and Sri Lanka stood at about US$7.18 billion in FY 2025-26, and Indians made up 22.5% of Sri Lanka's international tourist arrivals in 2025."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत-श्रीलंका प्रस्तावित सड़क पुल"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "भारत की विदेश मामलों की संसदीय स्थायी समिति ने धनुषकोडी (तमिलनाडु) और तलाईमन्नार (श्रीलंका) के बीच 30 किलोमीटर लंबे प्रस्तावित सड़क पुल का समर्थन किया है।",
+            "पाक जलडमरूमध्य पर बने इस प्रस्तावित पुल का उद्देश्य व्यापार, पर्यटन और परिवहन में सुधार करना है, हालांकि यह वर्तमान में केवल अध्ययन और चर्चा के चरण में है।",
+            "समिति के अध्यक्ष शशि थरूर द्वारा 21 दिसंबर 2026 को लोकसभा में 'भारत-श्रीलंका संबंध और आगे की राह' शीर्षक से रिपोर्ट प्रस्तुत की गई थी।",
+            "वित्त वर्ष 2025-26 में भारत और श्रीलंका के बीच द्विपक्षीय व्यापार लगभग 7.18 बिलियन अमेरिकी डॉलर था, और 2025 में श्रीलंका के अंतरराष्ट्रीय पर्यटकों में भारतीयों की हिस्सेदारी 22.5% थी।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which two locations are proposed to be connected by the newly backed India-Sri Lanka road bridge across the Palk Strait?",
+              "options": [
+                "Kochi and Colombo",
+                "Dhanushkodi and Talaimannar",
+                "Rameswaram and Jaffna",
+                "Tuticorin and Trincomalee"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/india-sri-lanka-bridge-parliamentary-panel-backs-30-km-palk-strait-link/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Lok Sabha Passes Three GST Amendment Bills 2026",
+          "right": "2026-12",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Lok Sabha passed three GST amendment bills proposing major changes to tax enforcement and compliance.",
+            "The bills remove the arrest powers of GST officers and raise the prosecution threshold from 1 crore rupees to 5 crore rupees.",
+            "The maximum general penalty has been cut from 25,000 rupees to 10,000 rupees to reduce litigation.",
+            "No notice will be issued for tax amounts below 10,000 rupees under specified sections."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "लोकसभा ने तीन जीएसटी संशोधन विधेयक 2026 पारित किए"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "लोकसभा ने कर प्रवर्तन और अनुपालन में बड़े बदलाव का प्रस्ताव करते हुए तीन जीएसटी संशोधन विधेयक पारित किए।",
+            "ये विधेयक जीएसटी अधिकारियों की गिरफ्तारी की शक्तियों को हटाते हैं और अभियोजन सीमा को 1 करोड़ रुपये से बढ़ाकर 5 करोड़ रुपये करते हैं।",
+            "मुकदमेबाजी को कम करने के लिए अधिकतम सामान्य जुर्माना 25,000 रुपये से घटाकर 10,000 रुपये कर दिया गया है।",
+            "निर्दिष्ट धाराओं के तहत 10,000 रुपये से कम कर राशि के लिए कोई नोटिस जारी नहीं किया जाएगा।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the new proposed threshold for criminal prosecution under the CGST Amendment Bill, 2026?",
+              "options": [
+                "1 crore rupees",
+                "2 crore rupees",
+                "5 crore rupees",
+                "10 crore rupees"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/gst-amendment-bills-2026-lok-sabha-passes-bills-to-end-arrest-powers/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Banking Corporate Governance Reforms Bill, 2026",
+          "right": "2026-12",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Finance Minister Nirmala Sitharaman introduced the Banking Corporate Governance Reforms Bill, 2026 in the Lok Sabha.",
+            "The Bill proposes to raise the foreign direct investment (FDI) limit in public sector banks (PSBs) from 20% to 49%.",
+            "It mandates at least one woman independent director on every PSB board and introduces professional expertise requirements like IT and FinTech.",
+            "Managing Directors and SBI Chairperson can now serve an initial term of up to five years, with a maximum tenure of ten years.",
+            "The Bill seeks to amend the SBI Act, 1955 and the Banking Companies Acts of 1970 and 1980, and has been referred to the Parliamentary Standing Committee on Finance."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "बैंकिंग कॉरपोरेट गवर्नेंस रिफॉर्म्स बिल, 2026"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "वित्त मंत्री निर्मला सीतारमण ने लोकसभा में बैंकिंग कॉरपोरेट गवर्नेंस रिफॉर्म्स बिल, 2026 पेश किया।",
+            "यह विधेयक सार्वजनिक क्षेत्र के बैंकों (PSBs) में प्रत्यक्ष विदेशी निवेश (FDI) की सीमा को 20% से बढ़ाकर 49% करने का प्रस्ताव करता है।",
+            "इसमें प्रत्येक PSB बोर्ड में कम से कम एक महिला स्वतंत्र निदेशक और आईटी तथा फिनटेक जैसी पेशेवर विशेषज्ञता की अनिवार्य शर्त रखी गई है।",
+            "प्रबंध निदेशकों और एसबीआई के अध्यक्ष का प्रारंभिक कार्यकाल पांच साल तक हो सकता है, और कुल कार्यकाल अधिकतम दस साल तक हो सकता है।",
+            "यह विधेयक एसबीआई अधिनियम, 1955 और बैंकिंग कंपनियां अधिनियम 1970 और 1980 में संशोधन करना चाहता है, और इसे वित्त संबंधी संसदीय स्थायी समिति को भेज दिया गया है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Under the Banking Corporate Governance Reforms Bill, 2026, what is the proposed new maximum limit for Foreign Direct Investment (FDI) in public sector banks?",
+              "options": [
+                "26%",
+                "49%",
+                "51%",
+                "74%"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/banking-corporate-governance-reforms-bill-2026-49-fdi-proposed-in-psbs/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "RBI New Rules Effective from January 2027",
+          "right": "2026-12",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "RBI introduced new rules starting January 1, 2027, covering digital fraud compensation, loan recovery agents, and mis-selling curbs.",
+            "Victims of small digital frauds can receive 85% of the net loss or up to ₹25,000, whichever is lower, available once in a lifetime.",
+            "Frauds must be reported to the bank and cybercrime portal within 5 calendar days to qualify for compensation.",
+            "Loan recovery agents are restricted to calling and visiting borrowers only between 8 am and 7 pm with strict anti-harassment norms.",
+            "Compulsory bundling and deceptive sales practices or dark patterns for financial products have been banned."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "जनवरी 2027 से प्रभावी होने वाले आरबीआई के नए नियम"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "आरबीआई ने 1 जनवरी 2027 से डिजिटल धोखाधड़ी मुआवजे, ऋण वसूली एजेंटों और गलत बिक्री पर अंकुश से जुड़े नए नियम पेश किए हैं।",
+            "छोटी डिजिटल धोखाधड़ी के शिकार लोगों को शुद्ध नुकसान का 85% या ₹25,000 तक (जो भी कम हो) मिल सकता है, जो जीवन में एक बार उपलब्ध है।",
+            "मुआवजे के लिए पात्र होने के लिए धोखाधड़ी की सूचना 5 दिन के भीतर बैंक और साइबर क्राइम पोर्टल को देनी होगी।",
+            "ऋण वसूली एजेंटों को सुबह 8 बजे से शाम 7 बजे के बीच ही कॉल या विजिट करने की अनुमति है और कड़े नियम लागू किए गए हैं।",
+            "वित्तीय उत्पादों की जबरन बंडलिंग और भ्रामक बिक्री प्रथाओं पर प्रतिबंध लगा दिया गया है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the maximum compensation limit set by the RBI for small digital fraud victims starting January 2027?",
+              "options": [
+                "₹10,000",
+                "₹25,000",
+                "₹50,000",
+                "₹1,00,000"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/rbi-new-rules-from-1-january-2027-key-banking-changes/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "EPFO Amnesty Scheme 2026 Extended till June 2027",
+          "right": "2026-12",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Ministry of Labour and Employment extended the EPFO Amnesty Scheme, 2026 by six months until 28 June 2027.",
+            "The scheme provides a one-time opportunity for private PF trusts to get their exemption status regularised retrospectively.",
+            "As of December 2026, EPFO has received 15 applications involving a corpus of ₹6,470 crore under this scheme."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "ईपीएफओ माफी योजना 2026 जून 2027 तक बढ़ाई गई"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "श्रम और रोजगार मंत्रालय ने ईपीएफओ माफी योजना 2026 को छह महीने के लिए 28 जून 2027 तक बढ़ा दिया है।",
+            "यह योजना निजी पीएफ ट्रस्टों को अपनी छूट की स्थिति को पूर्वव्यापी रूप से नियमित कराने का एक बार का अवसर प्रदान करती है।",
+            "दिसंबर 2026 तक, ईपीएफओ को इस योजना के तहत ₹6,470 करोड़ के कॉर्पस वाले 15 आवेदन प्राप्त हुए हैं।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the newly extended deadline for the EPFO Amnesty Scheme 2026?",
+              "options": [
+                "28 June 2027",
+                "28 December 2026",
+                "29 June 2027",
+                "31 March 2027"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/epfo-amnesty-scheme-2026-extended-by-six-months-new-deadline-june-28-2027/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Government Defers Proposed UPI MDR Charges",
+          "right": "2026-12",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Centre has put the proposed Merchant Discount Rate (MDR) on select UPI transactions on hold with no new rollout date.",
+            "Minister of State for Finance Pankaj Chaudhary confirmed the deferment in a written reply to the Rajya Sabha on 22 December 2026.",
+            "The proposed framework suggested a processing charge of 0.4% on eligible merchant payments above ₹2,000, while P2P transfers and small merchants remain exempt.",
+            "MDR is a processing fee paid by merchants for accepting digital payments and is not a tax collected by the government."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "सरकार ने प्रस्तावित यूपीआई एमडीआर शुल्क को टाला"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "केंद्र सरकार ने कुछ चुनिंदा यूपीआई लेनदेन पर प्रस्तावित मर्चेंट डिस्काउंट रेट (एमडीआर) को बिना किसी नई तारीख के रोक दिया है।",
+            "वित्त राज्य मंत्री पंकज चौधरी ने 22 दिसंबर 2026 को राज्यसभा में एक लिखित जवाब में इस स्थगन की पुष्टि की।",
+            "प्रस्तावित ढांचे में ₹2,000 से अधिक के पात्र मर्चेंट भुगतान पर 0.4% का प्रोसेसिंग शुल्क सुझाया गया था, जबकि P2P ट्रांसफर और छोटे व्यापारी छूट के दायरे में रहेंगे।",
+            "एमडीआर डिजिटल भुगतान स्वीकार करने के लिए व्यापारियों द्वारा भुगतान किया जाने वाला एक प्रोसेसिंग शुल्क है, न कि सरकार द्वारा वसूला जाने वाला कर।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the full form of MDR in the context of digital payments in India?",
+              "options": [
+                "Mobile Digital Rate",
+                "Merchant Discount Rate",
+                "Maximum Debit Return",
+                "Monetary Discount Regulation"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/upi-mdr-charges-put-on-hold-government-confirms-no-new-date/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Union Minister Mansukh Mandaviya Launches Yogasana Documentary and Book",
+          "right": "2026-12",
+          "left": "Sports"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Union Minister Mansukh Mandaviya launched the documentary 'HOLD – Born in India, Built for the World' and the book 'Yoga for Sport, Athletes Code' in New Delhi.",
+            "The documentary traces the journey of Yogasana from an ancient Indian practice to a structured competitive sport with the ambition of Olympic inclusion.",
+            "The book 'Yoga for Sport, Athletes Code' is written by Udit Sheth, President of Yogasana Bharat, focusing on the benefits of yoga for athletes across various sports.",
+            "Yogasana was officially recognised as a competitive sport by the Ministry of Youth Affairs and Sports in December 2020."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "केंद्रीय मंत्री Mansukh Mandaviya ने योगासन पर वृत्तचित्र और पुस्तक का शुभारंभ किया"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "केंद्रीय मंत्री Mansukh Mandaviya ने नई दिल्ली में वृत्तचित्र 'HOLD – Born in India, Built for the World' और पुस्तक 'Yoga for Sport, Athletes Code' का शुभारंभ किया।",
+            "यह वृत्तचित्र योगासन की प्राचीन भारतीय अभ्यास से लेकर एक संरचित प्रतिस्पर्धी खेल तक की यात्रा को दर्शाता है।",
+            "'Yoga for Sport, Athletes Code' पुस्तक योगासन भारत के अध्यक्ष उदित शेठ द्वारा लिखी गई है।",
+            "युवा मामले और खेल मंत्रालय द्वारा दिसंबर 2020 में योगासन को आधिकारिक तौर पर एक प्रतिस्पर्धी खेल के रूप में मान्यता दी गई थी।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Who is the author of the book 'Yoga for Sport, Athletes Code'?",
+              "options": [
+                "Mansukh Mandaviya",
+                "Udit Sheth",
+                "Jaideep Arya",
+                "Shaji Prabhakaran"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/mansukh-mandaviya-launches-yogasana-documentary-hold-and-book-on-yoga-for-athletes/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Ministry of Corporate Affairs notifies Ind AS 118",
+          "right": "2026-12",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Ministry of Corporate Affairs notified the Companies (Indian Accounting Standards) Second Amendment Rules, 2026, replacing Ind AS 1 with Ind AS 118.",
+            "Ind AS 118 will become effective from April 1, 2027, to improve corporate financial reporting transparency.",
+            "It corresponds to the International Financial Reporting Standard (IFRS) 18 issued by the IASB.",
+            "It introduces five categories for income and expenses: operating, investing, financing, income tax, and discontinued operations."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "कॉर्पोरेट मामलों के मंत्रालय ने इंड एएस 118 को अधिसूचित किया"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "कॉर्पोरेट मामलों के मंत्रालय ने इंड एएस 1 को इंड एएस 118 से प्रतिस्थापित करते हुए कंपनियां (भारतीय लेखा मानक) दूसरा संशोधन नियम, 2026 अधिसूचित किया है।",
+            "कॉर्पोरेट वित्तीय रिपोर्टिंग पारदर्शिता में सुधार के लिए इंड एएस 118, 1 अप्रैल 2027 से प्रभावी होगा।",
+            "यह आईएएसबी द्वारा जारी अंतर्राष्ट्रीय वित्तीय रिपोर्टिंग मानक (आईएफआरएस) 18 के अनुरूप है।",
+            "यह आय और व्यय के लिए पांच श्रेणियां पेश करता है: संचालन, निवेश, वित्तपोषण, आयकर, और बंद किए गए संचालन।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which Indian Accounting Standard (Ind AS) replaces Ind AS 1 to standardize the presentation and disclosure of financial statements, effective from April 1, 2027?",
+              "options": [
+                "Ind AS 115",
+                "Ind AS 118",
+                "Ind AS 120",
+                "Ind AS 105"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/indian-economy-corporate-governance-and-financial-reporting/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Satellite-Tagged Olive Ridley Turtle Returns to Odisha Coast",
+          "right": "2026-12",
+          "left": "Science"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "A satellite-tagged female Olive Ridley turtle named GF05 returned to Odisha after a 7,000-km migration to Sri Lanka and back.",
+            "Olive Ridley turtles (Lepidochelys olivacea) are known for their synchronised mass-nesting behaviour called Arribada.",
+            "Their IUCN Red List status is Vulnerable, and they are protected under Schedule I of India's Wildlife (Protection) Act, 1972.",
+            "Major nesting sites in India include Gahirmatha, Rushikulya, and Devi River mouth in Odisha.",
+            "Operation Olivia is an Indian Coast Guard initiative launched to protect these turtles during breeding seasons."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "सैटलाइट-टैग की गई ओलिव रिडेल कछुआ ओडिशा तट पर वापस लौटी"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "GF05 नामक एक सैटलाइट-टैग की गई मादा ओलिव रिडेल कछुआ श्रीलंका तक 7,000 किमी की यात्रा पूरी करके ओडिशा वापस लौट आई है।",
+            "ओलिव रिडेल कछुए (लेपिडोचेलीस ओलिवेशिया) अपनी समकालिक सामूहिक घोंसला बनाने की प्रक्रिया जिसे 'अरिबाडा' कहते हैं, के लिए जाने जाते हैं।",
+            "आईयूसीएन रेड लिस्ट में इनकी स्थिति संवेदनशील (Vulnerable) है और इन्हें वन्यजीव (संरक्षण) अधिनियम, 1972 की अनुसूची I के तहत संरक्षित किया गया है।",
+            "भारत में प्रमुख घोंसला बनाने वाले स्थल ओडिशा में गहिरमाथा, रुशिकुल्या और देवी नदी का मुहाना हैं।",
+            "ऑपरेशन ओलिविया प्रजनन सीजन के दौरान इन कछुओं की रक्षा के लिए भारतीय तटरक्षक बल द्वारा शुरू की गई एक पहल है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the term used for the unique synchronised mass-nesting behaviour exhibited by Olive Ridley turtles?",
+              "options": [
+                "Arribada",
+                "Aestivation",
+                "Migration",
+                "Basking"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/olive-ridley-turtles-3/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Revised FDI Norms for Land-Bordering Countries",
+          "right": "2026-12",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "DPIIT relaxed disclosure requirements for FDI routed through overseas entities having non-controlling minority ownership from countries sharing a land border with India.",
+            "The number of required disclosures under the revised Standard Operating Procedure has been reduced from 25 to 17.",
+            "Press Note 2 of 2026 permits investments involving non-controlling ownership of up to 10% from land-bordering countries in overseas investor entities through the automatic route.",
+            "The objective is to simplify compliance, facilitate foreign capital inflows, and reduce regulatory barriers for global private equity and venture capital funds."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत के साथ भूमि सीमा साझा करने वाले देशों के लिए संशोधित प्रत्यक्ष विदेशी निवेश (एफडीआई) नियम"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "डीपीआईआईटी ने भारत के साथ भूमि सीमा साझा करने वाले देशों के गैर-नियंत्रित अल्संख्यक स्वामित्व वाले विदेशी संस्थाओं के माध्यम से आने वाले एफडीआई के लिए प्रकटीकरण आवश्यकताओं में ढील दी है।",
+            "संशोधित मानक संचालन प्रक्रिया के तहत आवश्यक प्रकटीकरणों की संख्या 25 से घटाकर 17 कर दी गई है।",
+            "प्रेस नोट 2 (2026) स्वचालित मार्ग के माध्यम से विदेशी निवेशक संस्थाओं में भूमि सीमा साझा करने वाले देशों से 10% तक के गैर-नियंत्रित स्वामित्व वाले निवेश की अनुमति देता है।",
+            "इसका उद्देश्य अनुपालन को सरल बनाना, विदेशी पूंजी प्रवाह को सुविधाजनक बनाना और वैश्विक निजी इक्विटी तथा उद्यम पूंजी फंडों के लिए विनियामक बाधाओं को कम करना है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Under the revised FDI norms issued by DPIIT, what is the reduced number of required disclosures for eligible investments routed through overseas entities from land-bordering countries?",
+              "options": [
+                "10",
+                "17",
+                "20",
+                "25"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/foreign-direct-investment-fdi-norms-for-land-bordering-countries/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "National Anti-Doping (Amendment) Bill, 2026",
+          "right": "2026-12",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Rajya Sabha passed the National Anti-Doping (Amendment) Bill, 2026 to strengthen India's anti-doping framework.",
+            "It introduces criminal penalties including cognisable and non-bailable offences for commercial trafficking and organised doping.",
+            "Offenses involving minors or commercial trafficking attract up to 10 years of imprisonment and a fine of up to ₹5 lakh.",
+            "The Bill aligns India's regulatory framework with the revised World Anti-Doping Code, 2027."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "राज्यसभा ने भारत के डोपिंग रोधी ढांचे को मजबूत करने के लिए राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 पारित किया है।",
+            "यह वाणिज्यिक तस्करी और संगठित डोपिंग के लिए संज्ञेय और गैर-जमानती अपराधों सहित आपराधिक दंड का प्रावधान करता है।",
+            "नाबालिगों से जुड़े अपराधों या वाणिज्यिक तस्करी पर 10 साल तक की कैद और ₹5 लाख तक का जुर्माना हो सकता है।",
+            "यह विधेयक भारत के विनियामक ढांचे को संशोधित विश्व डोपिंग रोधी कोड, 2027 के अनुरूप बनाता है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Under the National Anti-Doping (Amendment) Bill, 2026, what is the maximum imprisonment proposed for doping offences involving minors or commercial trafficking?",
+              "options": [
+                "3 years",
+                "5 years",
+                "7 years",
+                "10 years"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/national-anti-doping-amendment-bill-2026/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Fiscal Consolidation and Economic Outlook for India",
+          "right": "2026-12",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Fiscal consolidation refers to policy measures to gradually reduce fiscal deficits and public debt.",
+            "The FRBM Act, 2003 provides the statutory framework for fiscal discipline in India.",
+            "The government has budgeted a fiscal deficit of 4.3% of GDP for 2026-27 and aims for 4% in 2027-28.",
+            "Key challenges include uneven tax revenue growth, low tax buoyancy, and revision of the GDP base year to 2022-23."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत के लिए राजकोषीय समेकन और आर्थिक दृष्टिकोण"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "राजकोषीय समेकन से तात्पर्य राजकोषीय घाटे और सार्वजनिक ऋण को धीरे-धीरे कम करने के नीतिगत उपायों से है।",
+            "एफआरबीएम अधिनियम, 2003 भारत में राजकोषीय अनुशासन के लिए वैधानिक ढांचा प्रदान करता है।",
+            "सरकार ने 2026-27 के लिए सकल घरेलू उत्पाद का 4.3% राजकोषीय घाटा बजट में रखा है और 2027-28 में इसे 4% करने का लक्ष्य है।",
+            "प्रमुख चुनौतियों में असमान कर राजस्व वृद्धि, कम कर लोच और सकल घरेलू उत्पाद के आधार वर्ष का 2022-23 तक संशोधन शामिल हैं।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which legislative framework provides the statutory framework for fiscal discipline and prudent debt management in India?",
+              "options": [
+                "FRBM Act, 2003",
+                "Gram Nyayalayas Act, 2008",
+                "RBI Act, 1934",
+                "Insolvency and Bankruptcy Code, 2016"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/fiscal-consolidation-and-indias-union-budget-2027-28/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "India's Digital Governance Transformation",
+          "right": "2026-12",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "A Drexel University case study highlights India's 25-year digital governance transformation in reducing welfare leakages and improving public financial management.",
+            "Adult financial account ownership increased from 35% to 89%, while women's ownership rose from 27% to 89%.",
+            "Average public grievance resolution time declined significantly from 157 days in 2014 to 13 days in 2024.",
+            "Key challenges include the digital divide, technology-induced exclusion, data privacy concerns, and institutional capacity constraints."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत का डिजिटल शासन परिवर्तन"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "ड्रेक्सेल विश्वविद्यालय के एक अध्ययन में कल्याणकारी रिसाव को कम करने और सार्वजनिक वित्तीय प्रबंधन में सुधार करने में भारत के 25 वर्षों के डिजिटल शासन परिवर्तन पर प्रकाश डाला गया है।",
+            "वयस्क वित्तीय खाता स्वामित्व 35% से बढ़कर 89% हो गया, जबकि महिलाओं का स्वामित्व 27% से बढ़कर 89% हो गया।",
+            "सार्वजनिक शिकायत निवारण का औसत समय 2014 में 157 दिनों से घटकर 2024 में 13 दिन रह गया है।",
+            "प्रमुख चुनौतियों में डिजिटल विभाजन, प्रौद्योगिकी-प्रेरित बहिष्करण, डेटा गोपनीयता चिंताएं और संस्थागत क्षमता की कमी शामिल हैं।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "According to recent studies on India's digital governance, what was the decline in the average public grievance resolution time from 2014 to 2024?",
+              "options": [
+                "From 157 days to 13 days",
+                "From 100 days to 30 days",
+                "From 180 days to 45 days",
+                "From 90 days to 7 days"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/digital-governance-in-india/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "InsightsIAS Introduces QUED Initiative for UPSC Preparation",
+          "right": "2026-12",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "InsightsIAS has launched a new initiative named QUED (Questions from Editorial).",
+            "It aims to help UPSC aspirants practice MCQs based on important newspaper editorials.",
+            "A total of 5 MCQs will be posted daily from Monday to Saturday at 11 am on their official website."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "इंसाइट्स आईएएस ने यूपीएससी तैयारी के लिए QUED पहल शुरू की"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "इंसाइट्स आईएएस ने QUED (क्वेश्चंस फ्रॉम एडिटोरियल) नामक एक नई पहल शुरू की है।",
+            "इसका उद्देश्य यूपीएससी के उम्मीदवारों को महत्वपूर्ण समाचार पत्र के संपादकीय के आधार पर एमसीक्यू का अभ्यास करने में मदद करना है।",
+            "उनकी आधिकारिक वेबसाइट पर सोमवार से शनिवार तक प्रतिदिन सुबह 11 बजे कुल 5 एमसीक्यू पोस्ट किए जाएंगे।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the name of the new editorial-based MCQ initiative launched by InsightsIAS for UPSC aspirants?",
+              "options": [
+                "QUED",
+                "InstaDART",
+                "SECURE",
+                "UPSC Focus"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/12/24/upsc-editorials-quiz-24-december-2026/"
+        }
+      ]
+    ]
+  },
+  {
+    "years": "2026",
+    "months": "November",
+    "link": "",
+    "content_link": "",
+    "massageLink": "",
+    "title": [
+      "India's Q2 FY 2026-27 GDP Growth",
+      "Seven Train Stations Nominated for Prix Versailles 2026",
+      "Spain General Election 2026 Results",
+      "RBI Approves SBI Mutual Fund to Acquire Stake in South Indian Bank",
+      "World’s Best Airports 2027 Ranking",
+      "Varanasi Achieves NACO's Surakshit Classification for HIV/AIDS Control",
+      "Hornbill Festival 2026",
+      "India Wins 2026 Women's Asian Champions Trophy",
+      "Italy Retains Davis Cup Crown in 2026",
+      "57th International Film Festival of India (IFFI) 2026 Winners",
+      "International Jaguar Day",
+      "Sandeep Sarkar Appointed as Secretary of the Central Vigilance Commission",
+      "Evolution of India’s Transboundary River Water Sharing",
+      "Daily Current Affairs Quiz for Competitive Exams"
+    ],
+    "subtitle": [
+      "Economy • Adda247 Current Affairs",
+      "International • Adda247 Current Affairs",
+      "International • Adda247 Current Affairs",
+      "Economy • Adda247 Current Affairs",
+      "International • Adda247 Current Affairs",
+      "State • Adda247 Current Affairs",
+      "State • Adda247 Current Affairs",
+      "Sports • Adda247 Current Affairs",
+      "Sports • Adda247 Current Affairs",
+      "Awards • Adda247 Current Affairs",
+      "Environment • Adda247 Current Affairs",
+      "National • Adda247 Current Affairs",
+      "National • Insights IAS",
+      "National • Insights IAS"
+    ],
+    "content": [
+      [
+        {
+          "type": "heading",
+          "heading": "India's Q2 FY 2026-27 GDP Growth",
+          "right": "2026-11",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "India's real GDP grew by 7.9% in the second quarter (July-September) of financial year 2026-27.",
+            "The data was released by the Ministry of Statistics and Programme Implementation (MoSPI).",
+            "The secondary sector recorded the highest growth among broad sectors with real GVA increasing by 9.6%.",
+            "Gross Fixed Capital Formation (GFCF) grew by 10.4% reflecting strong investment in fixed assets."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत की वित्तीय वर्ष 2026-27 की दूसरी तिमाही की जीडीपी वृद्धि"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "वित्तीय वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) में भारत की वास्तविक जीडीपी 7.9% बढ़ी।",
+            "यह डेटा सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) द्वारा जारी किया गया था।",
+            "विस्तृत क्षेत्रों में द्वितीयक क्षेत्र ने सबसे अधिक वृद्धि दर्ज की, जिसमें वास्तविक सकल मूल्य वर्धन (GVA) 9.6% बढ़ा।",
+            "सकल स्थिर पूंजी निर्माण (GFCF) में 10.4% की वृद्धि हुई जो स्थिर परिसंपत्तियों में मजबूत निवेश को दर्शाता है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What was India's real GDP growth rate in the second quarter (Q2) of financial year 2026-27?",
+              "options": [
+                "7.9%",
+                "8.1%",
+                "9.6%",
+                "10.4%"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/gdp-data-q2-fy-2026-27-real-gdp-grows-7-9-nominal-gdp-rises-12-5/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Seven Train Stations Nominated for Prix Versailles 2026",
+          "right": "2026-11",
+          "left": "International"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Seven train stations globally have been selected for the Prix Versailles 2026 competition, announced at UNESCO headquarters in Paris.",
+            "The nominated stations represent Italy, Saudi Arabia, Australia, France, and the United States.",
+            "These stations are recognized for their unique architectural designs, urban planning, and environmental integration."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Prix Versailles 2026 के लिए सात रेलवे स्टेशन नामित"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "पेरिस में यूनेस्को मुख्यालय में घोषित, वैश्विक स्तर पर सात रेलवे स्टेशनों को प्रिक्स वर् Versailles 2026 प्रतियोगिता के लिए चुना गया है।",
+            "नामित स्टेशन इटली, सऊदी अरब, ऑस्ट्रेलिया, फ्रांस और संयुक्त राज्य अमेरिका का प्रतिनिधित्व करते हैं।",
+            "इन स्टेशनों को उनके अनूठे वास्तुशिल्प डिजाइन, शहरी नियोजन और पर्यावरण एकीकरण के लिए मान्यता दी गई है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "How many train stations have been chosen for the Prix Versailles 2026 competition?",
+              "options": [
+                "Five",
+                "Seven",
+                "Ten",
+                "Twelve"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/7-most-beautiful-train-stations-in-the-world-2026-full-list-and-key-features/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Spain General Election 2026 Results",
+          "right": "2026-11",
+          "left": "International"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Spain's general election on November 29, 2026, ended the eight-year run of Socialist Prime Minister Pedro Sánchez.",
+            "The conservative People's Party (PP) led by Alberto Núñez Feijóo emerged as the largest party winning 132 seats.",
+            "The right-wing bloc formed by PP and Vox secured 186 seats, surpassing the 176 majority mark in the 350-member Congress of Deputies.",
+            "Key factors for Sánchez's defeat included a housing affordability crisis, corruption investigations, and failure to pass the national budget."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "स्पेन आम चुनाव 2026 परिणाम"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "29 नवंबर 2026 को हुए स्पेन के आम चुनाव ने समाजवादी प्रधानमंत्री पेड्रो सांचेज़ के आठ साल के कार्यकाल को समाप्त कर दिया।",
+            "अल्बर्टो नुनेज़ फीजो के नेतृत्व वाली रूढ़िवादी पीपुल्स पार्टी (PP) 132 सीटें जीतकर सबसे बड़े दल के रूप में उभरी।",
+            "PP और Vox द्वारा बनाए गए दक्षिणपंथी ब्लॉक ने 350 सदस्यीय कांग्रेस ऑफ डेप्युटीज में बहुमत के 176 आंकड़े को पार करते हुए 186 सीटें हासिल कीं।",
+            "सांचेज़ की हार के मुख्य कारणों में आवास सामर्थ्य संकट, भ्रष्टाचार की जांच और राष्ट्रीय बजट पारित करने में विफलता शामिल थी।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which political party emerged as the largest party in Spain's general election held on November 29, 2026?",
+              "options": [
+                "Spanish Socialist Workers’ Party (PSOE)",
+                "People’s Party (PP)",
+                "Vox",
+                "Union of the Navarrese People (UPN)"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/spain-election-2026-pedro-sanchez-loses-power-after-eight-years/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "RBI Approves SBI Mutual Fund to Acquire Stake in South Indian Bank",
+          "right": "2026-11",
+          "left": "Economy"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "RBI approved SBI Mutual Fund to acquire up to 9.99% share capital in South Indian Bank.",
+            "The approval was granted on November 23, 2026, under the Banking Regulation Act, 1949 and RBI guidelines.",
+            "South Indian Bank posted a 21% year-on-year rise in net profits for the second quarter of FY 2026-27.",
+            "South Indian Bank is headquartered in Thrissur, Kerala and was established in 1929."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "RBI ने SBI म्यूचुअल फंड को साउथ इंडियन बैंक में हिस्सेदारी हासिल करने की मंजूरी दी"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "RBI ने SBI म्यूचुअल फंड को साउथ इंडियन बैंक में 9.99% तक शेयर पूंजी प्राप्त करने की मंजूरी दी।",
+            "यह मंजूरी 23 नवंबर 2026 को बैंकिंग विनियमन अधिनियम, 1949 और RBI के दिशा-निर्देशों के तहत दी गई।",
+            "साउथ इंडियन बैंक ने वित्त वर्ष 2026-27 की दूसरी तिमाही के लिए शुद्ध लाभ में साल-दर-साल 21% की वृद्धि दर्ज की।",
+            "साउथ इंडियन बैंक का मुख्यालय त्रिशूर, केरल में है और इसकी स्थापना 1929 में हुई थी।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the maximum permitted share capital stake that RBI has approved for SBI Mutual Fund in South Indian Bank?",
+              "options": [
+                "4.99%",
+                "7.50%",
+                "9.99%",
+                "15.00%"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/rbi-approves-sbi-mutual-fund-to-acquire-9-99-stake-in-south-indian-bank/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "World’s Best Airports 2027 Ranking",
+          "right": "2026-11",
+          "left": "International"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Singapore’s Changi Airport has been ranked the world’s best airport for 2027 with a score of 91.74.",
+            "China’s Guangzhou Baiyun International Airport secured the second position and Beijing Daxing International Airport ranked third.",
+            "Indira Gandhi International Airport (New Delhi) was India’s only airport on the list, securing the 38th position with a score of 84.96.",
+            "The rankings were prepared by TIME magazine in collaboration with Statista, based on global passenger surveys and independent flight-performance data from OAG."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "विश्व के सर्वश्रेष्ठ हवाई अड्डे 2027 रैंकिंग"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "सिंगापुर के चांगी एयरपोर्ट को 91.74 के स्कोर के साथ 2027 के लिए दुनिया का सर्वश्रेष्ठ हवाई अड्डा चुना गया है।",
+            "चीन का गुआंगज़ौ बैयुन अंतर्राष्ट्रीय हवाई अड्डा दूसरे स्थान पर और बीजिंग डाक्सिंग अंतर्राष्ट्रीय हवाई अड्डा तीसरे स्थान पर रहा।",
+            "इंदिरा गांधी अंतर्राष्ट्रीय हवाई अड्डा (नई दिल्ली) सूची में शामिल होने वाला भारत का एकमात्र हवाई अड्डा था, जिसने 84.96 के स्कोर के साथ 38वां स्थान प्राप्त किया।",
+            "यह रैंकिंग टाइम पत्रिका द्वारा स्टेटिस्टा के सहयोग से वैश्विक यात्री सर्वेक्षणों और ओएजी के स्वतंत्र उड़ान-प्रदर्शन डेटा के आधार पर तैयार की गई थी।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which airport was ranked as the world's best airport for 2027 by TIME magazine?",
+              "options": [
+                "Beijing Daxing International Airport",
+                "Singapore Changi Airport",
+                "Guangzhou Baiyun International Airport",
+                "Indira Gandhi International Airport"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/top-10-airports-in-the-world-2027-check-full-rankings/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Varanasi Achieves NACO's Surakshit Classification for HIV/AIDS Control",
+          "right": "2026-11",
+          "left": "State"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Varanasi secured the top position among six assessed districts in Uttar Pradesh under the National AIDS Control Programme.",
+            "The district achieved the 'Surakshit' classification by NACO, upgrading from its previous 'Saksham' status.",
+            "Varanasi successfully met all three indicators under the 95-95-99 HIV control framework, with 4,105 patients achieving viral suppression.",
+            "NACO operates under the Ministry of Health and Family Welfare and was established in 1992."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "वाराणसी ने एचआईवी/एड्स नियंत्रण के लिए NACO का 'सुरक्षित' वर्गीकरण हासिल किया"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "राष्ट्रीय एड्स नियंत्रण कार्यक्रम के तहत उत्तर प्रदेश के छह मूल्यांकित जिलों में वाराणसी ने शीर्ष स्थान हासिल किया है।",
+            "जिले ने NACO द्वारा 'सुरक्षित' वर्गीकरण प्राप्त किया है, जो इसके पिछले 'सक्षम' दर्जे से उन्नत है।",
+            "वाराणसी ने 95-95-99 एचआईवी नियंत्रण ढांचे के तहत सभी तीन संकेतकों को सफलतापूर्वक पूरा किया, जिसमें 4,105 रोगियों ने वायरल दमन हासिल किया।",
+            "NACO स्वास्थ्य और परिवार कल्याण मंत्रालय के तहत कार्य करता है और इसकी स्थापना 1992 में हुई थी।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which district secured the top position among six assessed districts of Uttar Pradesh by achieving NACO's 'Surakshit' classification?",
+              "options": [
+                "Lucknow",
+                "Varanasi",
+                "Kanpur",
+                "Prayagraj"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/varanasi-gets-surakshit-status-in-naco-hiv-aids-ranking/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Hornbill Festival 2026",
+          "right": "2026-11",
+          "left": "State"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The 27th edition of the Hornbill Festival will begin on December 1, 2026, at Kisama Heritage Village in Nagaland.",
+            "President Droupadi Murmu will inaugurate the 10-day celebration as the chief guest.",
+            "The festival showcases the traditions, cuisine, music, arts, and cultural heritage of Nagaland's indigenous communities.",
+            "A temporary relaxation of the Protected Area Permit requirement for 15 days is expected to boost international tourism."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "हॉर्नबिल महोत्सव 2026"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "हॉर्नबिल महोत्सव का 27वां संस्करण 1 दिसंबर, 2026 को नागालैंड के किसामा हेरिटेज विलेज में शुरू होगा।",
+            "राष्ट्रपति द्रौपदी मुर्मू मुख्य अतिथि के रूप में 10 दिवसीय उत्सव का उद्घाटन करेंगी।",
+            "यह महोत्सव नागालैंड के स्वदेशी समुदायों की परंपराओं, व्यंजनों, संगीत, कला और सांस्कृतिक विरासत को प्रदर्शित करता है।",
+            "अंतर्राष्ट्रीय पर्यटन को बढ़ावा देने के लिए 15 दिनों के वास्ते संरक्षित क्षेत्र परमिट (PAP) की आवश्यकता में अस्थायी छूट दी गई है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Who will inaugurate the 27th edition of the Hornbill Festival in Nagaland in December 2026?",
+              "options": [
+                "Prime Minister Narendra Modi",
+                "President Droupadi Murmu",
+                "Nagaland Tourism Minister Temjen Imna Along",
+                "Governor of Nagaland"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/hornbill-festival-2026-president-droupadi-murmu-to-inaugurate-27th-edition/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "India Wins 2026 Women's Asian Champions Trophy",
+          "right": "2026-11",
+          "left": "Sports"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Indian women's hockey team won the 2026 Women's Asian Champions Trophy by defeating China 3-1 in the final.",
+            "This victory marked India's record fourth title and a hat-trick of consecutive championships in the tournament.",
+            "Deepika scored two goals and Ishika scored one goal in the final held in Madhya Pradesh.",
+            "Japan won the bronze medal by defeating Malaysia 5-2, with Risa Sasaki scoring a hat-trick."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत ने 2026 महिला एशियाई चैंपियंस ट्रॉफी जीती"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "भारतीय महिला हॉकी टीम ने फाइनल में चीन को 3-1 से हराकर 2026 महिला एशियाई चैंपियंस ट्रॉफी जीत ली।",
+            "इस जीत ने टूर्नामेंट में भारत का रिकॉर्ड चौथा खिताब और लगातार चैंपियनशिप की हैट्रिक पूरी की।",
+            "मध्य प्रदेश में आयोजित फाइनल में दीपिका ने दो गोल किए और इशिका ने एक गोल किया।",
+            "जापान ने मलेशिया को 5-2 से हराकर कांस्य पदक जीता, जिसमें रिसा सासाकी ने हैट्रिक बनाई।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which team did India defeat in the final to win the 2026 Women's Asian Champions Trophy?",
+              "options": [
+                "China",
+                "Japan",
+                "Malaysia",
+                "South Korea"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/india-wins-fourth-womens-asian-champions-trophy-2026-beats-china-3-1/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Italy Retains Davis Cup Crown in 2026",
+          "right": "2026-11",
+          "left": "Sports"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Italy defeated Spain 2-1 in the final held in Bologna to retain the Davis Cup title.",
+            "This victory marks Italy's fourth consecutive title (2023-2026) and their fifth overall Davis Cup championship.",
+            "Lorenzo Musetti played a crucial role by winning both his singles and decisive doubles match alongside Andrea Vavassori.",
+            "Italy became the first nation to win four consecutive titles since the United States achieved the feat from 1968 to 1972."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "इटली ने 2026 में डेविस कप का खिताब अपने नाम रखा"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "इटली ने बोलोन्या में आयोजित फाइनल में स्पेन को 2-1 से हराकर डेविस कप का खिताब बरकरार रखा।",
+            "यह जीत इटली का लगातार चौथा खिताब (2023-2026) और कुल पांचवां डेविस कप चैंपियनशिप है।",
+            "लॉरेंजो मुसेट्टी ने अपने एकल और एंड्रिया वावासोरी के साथ निर्णायक युगल मैच जीतकर महत्वपूर्ण भूमिका निभाई।",
+            "संयुक्त राज्य अमेरिका द्वारा 1968 से 1972 तक ऐसा करने के बाद इटली लगातार चार खिताब जीतने वाला पहला देश बन गया है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which country did Italy defeat in the final to win the 2026 Davis Cup?",
+              "options": [
+                "United States",
+                "Spain",
+                "Australia",
+                "France"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/italy-wins-fourth-consecutive-davis-cup-title-defeats-spain-2-1/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "57th International Film Festival of India (IFFI) 2026 Winners",
+          "right": "2026-11",
+          "left": "Awards"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The 57th International Film Festival of India (IFFI) 2026 was held in Goa with the theme 'Stories Without Borders'.",
+            "The Portuguese-French film 'Aquí', directed by Tiago Guedes, won the prestigious Golden Peacock for Best Film.",
+            "Indian actor and filmmaker Rishab Shetty won the Silver Peacock for Best Actor (Male) for 'Kantara: A Legend – Chapter 1'.",
+            "Vishal Chaturvedi won the Best Debut Director in the Indian Feature Film category for 'Hanuman Ansh'."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "57वां भारतीय अंतरराष्ट्रीय फिल्म महोत्सव (IFFI) 2026 विजेता"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "57वें भारतीय अंतरराष्ट्रीय फिल्म महोत्सव (IFFI) 2026 का आयोजन गोवा में 'स्टोरीज विदाउट बॉर्डर्स' थीम के साथ किया गया।",
+            "टियागो गुएड्स द्वारा निर्देशित पुर्तगाली-फ्रेंच फिल्म 'Aquí' ने सर्वश्रेष्ठ फिल्म का प्रतिष्ठित गोल्डन पीकॉक जीता।",
+            "भारतीय अभिनेता और फिल्म निर्माता ऋषभ शेट्टी ने 'कांतारा: ए लीजेंड - चैप्टर 1' के लिए सर्वश्रेष्ठ अभिनेता (पुरुष) का सिल्वर पीकॉक जीता।",
+            "विशाल चतुर्वेदी ने 'हनुमान अंश' के लिए भारतीय फीचर फिल्म श्रेणी में सर्वश्रेष्ठ डेब्यू डायरेक्टर का पुरस्कार जीता।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Which film won the Golden Peacock for Best Film at the 57th International Film Festival of India (IFFI) 2026?",
+              "options": [
+                "Kantara: A Legend – Chapter 1",
+                "Aquí",
+                "Visitation",
+                "Hanuman Ansh"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/iffi-2026-winners-list-rishab-shetty-wins-best-actor-aqui-wins-golden-peacock/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "International Jaguar Day",
+          "right": "2026-11",
+          "left": "Environment"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "International Jaguar Day is observed annually on 29th November to raise awareness about the conservation of the jaguar, the largest wild cat in the Americas.",
+            "The day was designated in 2018 during the COP14 to the Convention on Biological Diversity (CBD) under the Jaguar 2030 Conservation Roadmap.",
+            "Jaguars (Panthera onca) are classified as Near Threatened by the IUCN and serve as apex predators and umbrella species in their ecosystems.",
+            "In 2026, UNDP offices in Argentina and Bolivia launched a regional awareness campaign featuring sports and science personalities to promote human-jaguar coexistence."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "अंतर्राष्ट्रीय जगुआर दिवस"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "अमेरिका की सबसे बड़ी जंगली बिल्ली जगुआर के संरक्षण के बारे में जागरूकता बढ़ाने के लिए हर साल 29 नवंबर को अंतर्राष्ट्रीय जगुआर दिवस मनाया जाता है।",
+            "इस दिन को 2018 में जैव विविधता पर कन्वेंशन (CBD) के COP14 के दौरान जगुआर 2030 कंजर्वेशन रोडमैप के तहत नामित किया गया था।",
+            "जगुआर (पैंथरा ओन्का) को IUCN द्वारा नियर थ्रेटेड (संकट के करीब) के रूप में वर्गीकृत किया गया है और यह अपने पारिस्थितिक तंत्र में शीर्ष शिकारी के रूप में कार्य करते हैं।",
+            "2026 में, अर्जेंटीना और बोलीविया में UNDP कार्यालयों ने मानव-जगुआर सह-अस्तित्व को बढ़ावा देने के लिए खेल और विज्ञान की हस्तियों को शामिल करते हुए एक क्षेत्रीय जागरूकता अभियान शुरू किया।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "International Jaguar Day is observed annually on which of the following dates?",
+              "options": [
+                "29 October",
+                "29 November",
+                "5 December",
+                "22 April"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/international-jaguar-day-2026-why-is-the-jaguar-important-for-biodiversity/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Sandeep Sarkar Appointed as Secretary of the Central Vigilance Commission",
+          "right": "2026-11",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Sandeep Sarkar, a 1995-batch IDAS officer, has been appointed as Secretary of the Central Vigilance Commission (CVC).",
+            "The appointment was approved by the Appointments Committee of the Cabinet (ACC).",
+            "He previously served as Additional Secretary and Financial Adviser in the Department of Agricultural Research and Education.",
+            "The Central Vigilance Commission is India's apex statutory vigilance institution established on February 11, 1964."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "संदीप सरकार केंद्रीय सतर्कता आयोग के सचिव नियुक्त"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "1995 बैच के आईडीएएस अधिकारी संदीप सरकार को केंद्रीय सतर्कता आयोग (सीवीसी) का सचिव नियुक्त किया गया है।",
+            "इस नियुक्ति को मंत्रिमंडल की नियुक्ति समिति (ACC) द्वारा मंजूरी दी गई थी।",
+            "उन्होंने पहले कृषि अनुसंधान और शिक्षा विभाग में अपर सचिव और वित्तीय सलाहकार के रूप में कार्य किया था।",
+            "केंद्रीय सतर्कता आयोग भारत की शीर्ष वैधानिक सतर्कता संस्था है जिसकी स्थापना 11 फरवरी 1964 को हुई थी।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Who has been appointed as the Secretary of the Central Vigilance Commission (CVC)?",
+              "options": [
+                "Sandeep Sarkar",
+                "Rakesh Sharma",
+                "Rajesh Verma",
+                "Alok Kumar"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Adda247 Current Affairs",
+          "url": "https://currentaffairs.adda247.com/sandeep-sarkar-appointed-as-secretary-of-central-vigilance-commission/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Evolution of India’s Transboundary River Water Sharing",
+          "right": "2026-11",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The 1996 Ganga Water Treaty between India and Bangladesh is set to expire in December 2026, renewing focus on transboundary river cooperation.",
+            "Partition in 1947 turned interconnected river systems into matters of bilateral negotiation and developmental cooperation.",
+            "India's approach evolved from transitional post-Partition agreements to treaty-based allocations, institutional mechanisms, and integrated river development.",
+            "Key historical agreements include the Inter-Dominion Agreement (1948), Indus Waters Treaty (1960), India-Bangladesh Joint Rivers Commission (1972), and Mahakali Treaty (1996).",
+            "Bilateral water agreements play a vital role in conflict management, agricultural security, and regional economic integration."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत के पार-सीमा नदी जल साझाकरण के दृष्टिकोण का विकास"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "भारत और बांग्लादेश के बीच 1996 की गंगा जल संधि दिसंबर 2026 में समाप्त होने वाली है, जिससे पार-सीमा नदी सहयोग पर ध्यान केंद्रित हुआ है।",
+            "1947 के विभाजन ने आपस में जुड़ी नदी प्रणालियों को द्विपक्षीय वार्ताओं और विकासात्मक सहयोग के मामलों में बदल दिया।",
+            "भारत का दृष्टिकोण विभाजन के बाद के समझौतों से विकसित होकर संधि-आधारित आवंटन, संस्थागत तंत्र और एकीकृत नदी विकास तक पहुँचा है।",
+            "प्रमुख ऐतिहासिक समझौतों में अंतर-प्रभुत्व समझौता (1948), सिंधु जल संधि (1960), भारत-बांग्लादेश संयुक्त नदी आयोग (1972) और महाकाली संधि (1996) शामिल हैं।",
+            "द्विपक्षीय जल समझौते संघर्ष प्रबंधन, कृषि सुरक्षा और क्षेत्रीय आर्थिक एकीकरण में महत्वपूर्ण भूमिका निभाते हैं।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "When is the current Ganga Water Treaty between India and Bangladesh scheduled to expire?",
+              "options": [
+                "December 2024",
+                "December 2025",
+                "December 2026",
+                "December 2030"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/11/30/upsc-insights-secure-synopsis-30-november-2026/"
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Daily Current Affairs Quiz for Competitive Exams",
+          "right": "2026-11",
+          "left": "National"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Daily Current Affairs Quiz is based on previous day news summaries and PIB.",
+            "It helps candidates retain concepts and facts relevant to the UPSC IAS civil services exam.",
+            "Official Telegram, YouTube, Twitter, Instagram, and LinkedIn channels are available for updates and motivation."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "प्रतियोगी परीक्षाओं के लिए दैनिक करेंट अफेयर्स क्विज़"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "दैनिक करेंट अफेयर्स क्विज़ पिछले दिन के समाचार सारांश और पीआईबी पर आधारित है।",
+            "यह उम्मीदवारों को यूपीएससी आईएएस सिविल सेवा परीक्षा से प्रासंगिक अवधारणाओं और तथ्यों को बनाए रखने में मदद करता है।",
+            "अपडेट और प्रेरणा के लिए आधिकारिक टेलीग्राम, यूट्यूब, ट्विटर, इंस्टाग्राम और लिंक्डइन चैनल उपलब्ध हैं।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the primary purpose of the Daily Current Affairs Quiz mentioned in the text?",
+              "options": [
+                "To test knowledge and help retain facts for the UPSC IAS exam",
+                "To provide entertainment and video streaming",
+                "To conduct online shopping",
+                "To offer software engineering courses"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "link",
+          "title": "Source: Insights IAS",
+          "url": "https://www.insightsonindia.com/2026/11/30/upsc-current-affairs-quiz-30-november-2026-daily-prelims-quiz/"
+        }
+      ]
+    ]
+  }
+]

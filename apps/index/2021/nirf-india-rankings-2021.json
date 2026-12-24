@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "NIRF India Rankings 2021|https://currentaffairs.bankexamstoday.com/2021/09/nirf-india-rankings-2021.html|--|IIT Madras",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "NIRF India Rankings 2021",
+      "right": "2021",
+      "left": "Union Minister of Education, Dharmendra Pradhan"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Union Minister of Education, Dharmendra Pradhan"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "IIT Madras"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/09/nirf-india-rankings-2021.html"
+    }
+  ]
+}

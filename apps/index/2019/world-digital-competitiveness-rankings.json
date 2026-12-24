@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "World Digital Competitiveness Rankings|https://www.bankexamstoday.com/2019/10/global-competitiveness-index-2019.html|44th|USA",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Digital Competitiveness Rankings",
+      "right": "2019",
+      "left": "IMD World Competitiveness Center"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "IMD World Competitiveness Center"
+        ],
+        [
+          "India’s rank",
+          "44th"
+        ],
+        [
+          "1st rank",
+          "USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/10/global-competitiveness-index-2019.html"
+    }
+  ]
+}

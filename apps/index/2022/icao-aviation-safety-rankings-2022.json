@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "ICAO Aviation Safety Rankings-2022|https://currentaffairs.bankexamstoday.com/2022/12/current-affairs-one-liner-6th-december.html|48th|Singapore",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "ICAO Aviation Safety Rankings-2022",
+      "right": "2022",
+      "left": "International Civil Aviation Organization (ICAO)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International Civil Aviation Organization (ICAO)"
+        ],
+        [
+          "India’s rank",
+          "48th"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/12/current-affairs-one-liner-6th-december.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "2024 Rule of Law Index|https://currentaffairs.bankexamstoday.com/2024/10/india-ranks-79th-place-in-rule-of-law.html|79 th|Denmark",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "2024 Rule of Law Index",
+      "right": "2024",
+      "left": "World Justice Project (WJP)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Justice Project (WJP)"
+        ],
+        [
+          "India’s rank",
+          "79 th"
+        ],
+        [
+          "1st rank",
+          "Denmark"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/10/india-ranks-79th-place-in-rule-of-law.html"
+    }
+  ]
+}

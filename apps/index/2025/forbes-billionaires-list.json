@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "Forbes Billionaires List|https://currentaffairs.bankexamstoday.com/2025/04/elon-musk-mark-zuckerberg-top-forbes.html|3rd|Elon Musk USA",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Forbes Billionaires List",
+      "right": "2025",
+      "left": "Forbes"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Forbes"
+        ],
+        [
+          "India’s rank",
+          "3rd"
+        ],
+        [
+          "1st rank",
+          "Elon Musk USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/04/elon-musk-mark-zuckerberg-top-forbes.html"
+    }
+  ]
+}

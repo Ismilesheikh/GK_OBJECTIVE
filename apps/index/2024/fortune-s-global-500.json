@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "Fortune's global 500|https://currentaffairs.bankexamstoday.com/2024/08/reliance-industries-moved-up-to-number.html|Reliance industries 9th|Walmart",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Fortune's global 500",
+      "right": "2024",
+      "left": "Fortune"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Fortune"
+        ],
+        [
+          "India’s rank",
+          "Reliance industries 9th"
+        ],
+        [
+          "1st rank",
+          "Walmart"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/08/reliance-industries-moved-up-to-number.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "StartupBlink Startup Ecosystem Ranking 2019|https://www.bankexamstoday.com/2019/04/startupblink-startup-ecosystem-ranking.html|17|USA",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "StartupBlink Startup Ecosystem Ranking 2019",
+      "right": "2019",
+      "left": "StartupBlink"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "StartupBlink"
+        ],
+        [
+          "India’s rank",
+          "17"
+        ],
+        [
+          "1st rank",
+          "USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/04/startupblink-startup-ecosystem-ranking.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "The Business Environment Rankings (BER) for 2024|https://currentaffairs.bankexamstoday.com/2024/04/singapore-denmark-and-us-are-best.html|10th|Singapore",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "The Business Environment Rankings (BER) for 2024",
+      "right": "2024",
+      "left": "The Economist Intelligence Unit (EIU)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "The Economist Intelligence Unit (EIU)"
+        ],
+        [
+          "India’s rank",
+          "10th"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/04/singapore-denmark-and-us-are-best.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "The 2024 Military Strength Ranking|https://currentaffairs.bankexamstoday.com/2024/01/us-ranked-most-powerful-and-india-at.html|4 th|US",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "The 2024 Military Strength Ranking",
+      "right": "2024",
+      "left": "Global Firepower"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Global Firepower"
+        ],
+        [
+          "India’s rank",
+          "4 th"
+        ],
+        [
+          "1st rank",
+          "US"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/01/us-ranked-most-powerful-and-india-at.html"
+    }
+  ]
+}

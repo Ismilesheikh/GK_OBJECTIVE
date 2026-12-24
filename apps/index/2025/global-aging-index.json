@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "Global Aging Index|https://currentaffairs.bankexamstoday.com/2025/01/current-affairs-one-liner-1st-2nd.html|123rd|Switzerland",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Aging Index",
+      "right": "2025",
+      "left": "NUS & Columbia University"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "NUS & Columbia University"
+        ],
+        [
+          "India’s rank",
+          "123rd"
+        ],
+        [
+          "1st rank",
+          "Switzerland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/01/current-affairs-one-liner-1st-2nd.html"
+    }
+  ]
+}

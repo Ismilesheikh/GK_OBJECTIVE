@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "Global Free Speech Index 2025|https://currentaffairs.bankexamstoday.com/2025/03/indias-free-speech-ranking-in-global.html|24th|Norway",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Free Speech Index 2025",
+      "right": "2025",
+      "left": "U.S.-based think tank \"The Future of Free Speech,\""
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "U.S.-based think tank \"The Future of Free Speech,\""
+        ],
+        [
+          "India’s rank",
+          "24th"
+        ],
+        [
+          "1st rank",
+          "Norway"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/03/indias-free-speech-ranking-in-global.html"
+    }
+  ]
+}

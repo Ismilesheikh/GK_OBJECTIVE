@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "FIH World Rankings|https://currentaffairs.bankexamstoday.com/2024/12/india-mens-hockey-team-moves-to-5th-in.html|5th|Netherlands",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "FIH World Rankings",
+      "right": "2024",
+      "left": "International Hockey Federation"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International Hockey Federation"
+        ],
+        [
+          "India’s rank",
+          "5th"
+        ],
+        [
+          "1st rank",
+          "Netherlands"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/12/india-mens-hockey-team-moves-to-5th-in.html"
+    }
+  ]
+}

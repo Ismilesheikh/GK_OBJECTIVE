@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "Henley Passport Index 2025|https://currentaffairs.bankexamstoday.com/2025/01/henley-passport-index-2025.html|85th|Singapore",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Henley Passport Index 2025",
+      "right": "2025",
+      "left": "Henley & Partners"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Henley & Partners"
+        ],
+        [
+          "India’s rank",
+          "85th"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/01/henley-passport-index-2025.html"
+    }
+  ]
+}

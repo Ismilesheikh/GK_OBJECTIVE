@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "QS World Future Skills Index|https://currentaffairs.bankexamstoday.com/2025/01/india-has-been-ranked-second-for.html|2nd|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "QS World Future Skills Index",
+      "right": "2025",
+      "left": "Quacquarelli Symonds (QS)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Quacquarelli Symonds (QS)"
+        ],
+        [
+          "India’s rank",
+          "2nd"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/01/india-has-been-ranked-second-for.html"
+    }
+  ]
+}

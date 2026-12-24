@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "Safe Cities Index 2019|https://www.bankexamstoday.com/2019/09/safe-cities-index-2019-highlights.html|Mumbai-45th New Delhi-52nd|Tokyo",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Safe Cities Index 2019",
+      "right": "2019",
+      "left": "The Economist Intelligence Unit"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "The Economist Intelligence Unit"
+        ],
+        [
+          "India’s rank",
+          "Mumbai-45th New Delhi-52nd"
+        ],
+        [
+          "1st rank",
+          "Tokyo"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/09/safe-cities-index-2019-highlights.html"
+    }
+  ]
+}

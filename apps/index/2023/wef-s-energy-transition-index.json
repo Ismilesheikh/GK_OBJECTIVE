@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "WEF’s Energy Transition Index|https://currentaffairs.bankexamstoday.com/2023/06/wefs-energy-transition-index-2023.html|67th|Sweden",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "WEF’s Energy Transition Index",
+      "right": "2023",
+      "left": "World Economic Forum"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Economic Forum"
+        ],
+        [
+          "India’s rank",
+          "67th"
+        ],
+        [
+          "1st rank",
+          "Sweden"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/06/wefs-energy-transition-index-2023.html"
+    }
+  ]
+}

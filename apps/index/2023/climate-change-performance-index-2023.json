@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "Climate Change Performance Index 2023|https://currentaffairs.bankexamstoday.com/2023/03/india-is-highest-ranked-g20-country.html|5th|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Climate Change Performance Index 2023",
+      "right": "2023",
+      "left": "RBI governor, Shaktikanta das"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "RBI governor, Shaktikanta das"
+        ],
+        [
+          "India’s rank",
+          "5th"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/03/india-is-highest-ranked-g20-country.html"
+    }
+  ]
+}

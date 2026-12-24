@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "World Bank Logistics Performance Index||Odisha, Chhattisgarh, Goa|Germany",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Bank Logistics Performance Index",
+      "right": "2025",
+      "left": "World Bank"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Bank"
+        ],
+        [
+          "India’s rank",
+          "Odisha, Chhattisgarh, Goa"
+        ],
+        [
+          "1st rank",
+          "Germany"
+        ]
+      ]
+    }
+  ]
+}

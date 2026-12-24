@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ],
+    "key": "Nature Index 2020|https://currentaffairs.bankexamstoday.com/2020/06/2020-nature-index.html|12th|United States of America",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Nature Index 2020",
+      "right": "2020",
+      "left": "--"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "--"
+        ],
+        [
+          "India’s rank",
+          "12th"
+        ],
+        [
+          "1st rank",
+          "United States of America"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/06/2020-nature-index.html"
+    }
+  ]
+}

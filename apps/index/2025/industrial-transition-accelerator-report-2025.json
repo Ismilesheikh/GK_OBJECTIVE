@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "Industrial Transition Accelerator Report 2025|https://currentaffairs.bankexamstoday.com/2025/11/ita-report-india-ranks-3rd-globally.html|3|China",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Industrial Transition Accelerator Report 2025",
+      "right": "2025",
+      "left": "ITA"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "ITA"
+        ],
+        [
+          "India’s rank",
+          "3"
+        ],
+        [
+          "1st rank",
+          "China"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/11/ita-report-india-ranks-3rd-globally.html"
+    }
+  ]
+}

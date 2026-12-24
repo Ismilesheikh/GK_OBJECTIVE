@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "Global Kids Right Index 2019|https://www.bankexamstoday.com/2019/08/global-kids-right-index-2019-key-facts.html|117th|Iceland",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Kids Right Index 2019",
+      "right": "2019",
+      "left": "KidsRights Foundation"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "KidsRights Foundation"
+        ],
+        [
+          "India’s rank",
+          "117th"
+        ],
+        [
+          "1st rank",
+          "Iceland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/08/global-kids-right-index-2019-key-facts.html"
+    }
+  ]
+}

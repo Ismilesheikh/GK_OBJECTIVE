@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "India Innovation Index 2019|https://currentaffairs.bankexamstoday.com/2019/10/india-innovation-index-2019.html||Karnataka (Top state)",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "India Innovation Index 2019",
+      "right": "2019",
+      "left": "NITI Aayog"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "NITI Aayog"
+        ],
+        [
+          "India’s rank",
+          "–"
+        ],
+        [
+          "1st rank",
+          "Karnataka (Top state)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2019/10/india-innovation-index-2019.html"
+    }
+  ]
+}

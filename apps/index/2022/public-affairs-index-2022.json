@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "Public Affairs Index 2022||--|Haryana",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Public Affairs Index 2022",
+      "right": "2022",
+      "left": "Director, Public Affairs Center (PAC), G. Gurucharan"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Director, Public Affairs Center (PAC), G. Gurucharan"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Haryana"
+        ]
+      ]
+    }
+  ]
+}

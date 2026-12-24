@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "World's Wealthiest Actors|https://currentaffairs.bankexamstoday.com/2023/01/current-affairs-one-liner-19th-january.html|4th|Jerry Seinfeld",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World's Wealthiest Actors",
+      "right": "2023",
+      "left": "World of Statistics Twitter"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World of Statistics Twitter"
+        ],
+        [
+          "India’s rank",
+          "4th"
+        ],
+        [
+          "1st rank",
+          "Jerry Seinfeld"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/01/current-affairs-one-liner-19th-january.html"
+    }
+  ]
+}

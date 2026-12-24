@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "World Happiness Report 2025|https://currentaffairs.bankexamstoday.com/2025/03/india-ranked-118-out-of-147-countries.html|118th|Finland",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Happiness Report 2025",
+      "right": "2025",
+      "left": "Wellbeing Research Centre"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Wellbeing Research Centre"
+        ],
+        [
+          "India’s rank",
+          "118th"
+        ],
+        [
+          "1st rank",
+          "Finland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/03/india-ranked-118-out-of-147-countries.html"
+    }
+  ]
+}

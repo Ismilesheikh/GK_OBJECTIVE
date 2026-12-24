@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "Global Peace Index|https://currentaffairs.bankexamstoday.com/2023/07/india-stands-at-126-rank-out-of-163.html|126|Iceland",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Peace Index",
+      "right": "2023",
+      "left": "Institute for Economics & Peace"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Institute for Economics & Peace"
+        ],
+        [
+          "India’s rank",
+          "126"
+        ],
+        [
+          "1st rank",
+          "Iceland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/07/india-stands-at-126-rank-out-of-163.html"
+    }
+  ]
+}

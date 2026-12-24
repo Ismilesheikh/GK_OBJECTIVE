@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ],
+    "key": "8th Global Terrorism Index 2020|https://currentaffairs.bankexamstoday.com/2020/12/8th-global-terrorism-index-2020.html|8th|Afghanistan",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "8th Global Terrorism Index 2020",
+      "right": "2020",
+      "left": "Institute for Economics and Peace (IEP)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Institute for Economics and Peace (IEP)"
+        ],
+        [
+          "India’s rank",
+          "8th"
+        ],
+        [
+          "1st rank",
+          "Afghanistan"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/12/8th-global-terrorism-index-2020.html"
+    }
+  ]
+}

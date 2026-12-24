@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Lowy Institute Asia Power Index 2021|https://currentaffairs.bankexamstoday.com/2021/12/lowy-institute-asia-power-index-2021.html|4th|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Lowy Institute Asia Power Index 2021",
+      "right": "2021",
+      "left": "--"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "--"
+        ],
+        [
+          "India’s rank",
+          "4th"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/12/lowy-institute-asia-power-index-2021.html"
+    }
+  ]
+}

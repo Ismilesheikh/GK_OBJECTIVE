@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ],
+    "key": "The Emerging Economies University Ranking 2020|https://www.bankexamstoday.com/2020/03/the-emerging-economies-university.html|16th|Tsinghua University (China)",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "The Emerging Economies University Ranking 2020",
+      "right": "2020",
+      "left": "Times Higher Education (THE)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Times Higher Education (THE)"
+        ],
+        [
+          "India’s rank",
+          "16th"
+        ],
+        [
+          "1st rank",
+          "Tsinghua University (China)"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2020/03/the-emerging-economies-university.html"
+    }
+  ]
+}

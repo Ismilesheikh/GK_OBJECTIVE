@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "Food Safety Index|https://currentaffairs.bankexamstoday.com/2023/06/j-maintains-first-rank-in-ut-category.html|1st|Jammu and Kashmir",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Food Safety Index",
+      "right": "2023",
+      "left": "Food Safety and Standards Authority of India"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Food Safety and Standards Authority of India"
+        ],
+        [
+          "India’s rank",
+          "1st"
+        ],
+        [
+          "1st rank",
+          "Jammu and Kashmir"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/06/j-maintains-first-rank-in-ut-category.html"
+    }
+  ]
+}

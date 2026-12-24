@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "World airport traffic dataset|https://currentaffairs.bankexamstoday.com/2024/04/delhi-airport-ranks-in-top-10-busiest.html|Delhi’s igi airport was ranked 10th globally|Hartsfield-jackson atlanta international airport.",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World airport traffic dataset",
+      "right": "2024",
+      "left": "The airports council international (aci)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "The airports council international (aci)"
+        ],
+        [
+          "India’s rank",
+          "Delhi’s igi airport was ranked 10th globally"
+        ],
+        [
+          "1st rank",
+          "Hartsfield-jackson atlanta international airport."
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/04/delhi-airport-ranks-in-top-10-busiest.html"
+    }
+  ]
+}

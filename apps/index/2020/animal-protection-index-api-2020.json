@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ],
+    "key": "Animal Protection Index (API) 2020|https://www.bankexamstoday.com/2020/03/animal-protection-index-api-2020.html|C Scoring Band|--",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Animal Protection Index (API) 2020",
+      "right": "2020",
+      "left": "World Animal Protection"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Animal Protection"
+        ],
+        [
+          "India’s rank",
+          "C Scoring Band"
+        ],
+        [
+          "1st rank",
+          "--"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2020/03/animal-protection-index-api-2020.html"
+    }
+  ]
+}

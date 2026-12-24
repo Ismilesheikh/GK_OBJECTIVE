@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "Global Economy Ranking|https://currentaffairs.bankexamstoday.com/2025/02/india-is-ranked-5th-in-global-economy.html|5th|USA",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Economy Ranking",
+      "right": "2025",
+      "left": "International Monetary Fund"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International Monetary Fund"
+        ],
+        [
+          "India’s rank",
+          "5th"
+        ],
+        [
+          "1st rank",
+          "USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/02/india-is-ranked-5th-in-global-economy.html"
+    }
+  ]
+}

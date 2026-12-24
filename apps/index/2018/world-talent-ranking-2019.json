@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2018"
+    ],
+    "key": "World Talent Ranking 2019|https://www.bankexamstoday.com/2018/12/world-talent-ranking-2018-highlights.html|59th|Switzerland",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Talent Ranking 2019",
+      "right": "2018",
+      "left": "IMD"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "IMD"
+        ],
+        [
+          "India’s rank",
+          "59th"
+        ],
+        [
+          "1st rank",
+          "Switzerland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2018/12/world-talent-ranking-2018-highlights.html"
+    }
+  ]
+}

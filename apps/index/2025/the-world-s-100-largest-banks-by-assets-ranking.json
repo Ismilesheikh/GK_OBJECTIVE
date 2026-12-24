@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "\"The World's 100 Largest Banks by Assets\" ranking|https://currentaffairs.bankexamstoday.com/2025/04/sbi-hdfc-bank-rank-among-worlds-top-100.html|HDFC- 73rd, SBI- 43rd|Industrial and Commercial Bank of China",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "\"The World's 100 Largest Banks by Assets\" ranking",
+      "right": "2025",
+      "left": "S&P Global Market Intelligence"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "S&P Global Market Intelligence"
+        ],
+        [
+          "India’s rank",
+          "HDFC- 73rd, SBI- 43rd"
+        ],
+        [
+          "1st rank",
+          "Industrial and Commercial Bank of China"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/04/sbi-hdfc-bank-rank-among-worlds-top-100.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "Mercer Quality of Living Ranking 2019|https://www.bankexamstoday.com/2019/07/mercer-quality-of-living-ranking-2019.html|Chennai|Autrian Capital, Vienna",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Mercer Quality of Living Ranking 2019",
+      "right": "2019",
+      "left": "Consulting Agency Mercer"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Consulting Agency Mercer"
+        ],
+        [
+          "India’s rank",
+          "Chennai"
+        ],
+        [
+          "1st rank",
+          "Autrian Capital, Vienna"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/07/mercer-quality-of-living-ranking-2019.html"
+    }
+  ]
+}

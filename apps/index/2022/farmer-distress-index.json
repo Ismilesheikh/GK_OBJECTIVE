@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "Farmer Distress Index|https://currentaffairs.bankexamstoday.com/2022/05/farmer-distress-index.html|--|--",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Farmer Distress Index",
+      "right": "2022",
+      "left": "--"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "--"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "--"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/05/farmer-distress-index.html"
+    }
+  ]
+}

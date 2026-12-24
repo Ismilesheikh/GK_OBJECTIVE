@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "World Press Freedom Index 2022|https://currentaffairs.bankexamstoday.com/2022/05/world-press-freedom-index.html|150th|Norway, Denmark, and Sweden",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Press Freedom Index 2022",
+      "right": "2022",
+      "left": "RSF"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "RSF"
+        ],
+        [
+          "India’s rank",
+          "150th"
+        ],
+        [
+          "1st rank",
+          "Norway, Denmark, and Sweden"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/05/world-press-freedom-index.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Global Firepower Index 2021|https://currentaffairs.bankexamstoday.com/2021/01/global-firepower-index-2021.html|4th|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Firepower Index 2021",
+      "right": "2021",
+      "left": "Global Firepower"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Global Firepower"
+        ],
+        [
+          "India’s rank",
+          "4th"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/01/global-firepower-index-2021.html"
+    }
+  ]
+}

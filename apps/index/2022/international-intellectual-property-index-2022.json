@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "International Intellectual Property Index 2022|https://currentaffairs.bankexamstoday.com/2022/02/international-intellectual-property.html|43rd|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "International Intellectual Property Index 2022",
+      "right": "2022",
+      "left": "US Chamber of Commerce Global Innovation Policy Centre (GIPC)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "US Chamber of Commerce Global Innovation Policy Centre (GIPC)"
+        ],
+        [
+          "India’s rank",
+          "43rd"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/02/international-intellectual-property.html"
+    }
+  ]
+}

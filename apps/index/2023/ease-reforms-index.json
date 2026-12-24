@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "EASE Reforms Index|https://currentaffairs.bankexamstoday.com/2023/04/union-bank-of-india-secures-1st-rank-in.html|1st|",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "EASE Reforms Index",
+      "right": "2023",
+      "left": "Department of Financial Services"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Department of Financial Services"
+        ],
+        [
+          "India’s rank",
+          "1st"
+        ],
+        [
+          "1st rank",
+          "–"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/04/union-bank-of-india-secures-1st-rank-in.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "World University Rankings 2021-22|https://currentaffairs.bankexamstoday.com/2021/06/cwurs-world-university-rankings-2021-22.html|415th|Harvard University",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World University Rankings 2021-22",
+      "right": "2021",
+      "left": "Centre for World University Rankings (CWUR)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Centre for World University Rankings (CWUR)"
+        ],
+        [
+          "India’s rank",
+          "415th"
+        ],
+        [
+          "1st rank",
+          "Harvard University"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/06/cwurs-world-university-rankings-2021-22.html"
+    }
+  ]
+}

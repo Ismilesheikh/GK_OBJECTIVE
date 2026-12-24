@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "Export Preparedness Index 2021|https://currentaffairs.bankexamstoday.com/2022/03/export-preparedness-index-2021.html|--|Gujarat",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Export Preparedness Index 2021",
+      "right": "2022",
+      "left": "NITI Aayog"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "NITI Aayog"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Gujarat"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/03/export-preparedness-index-2021.html"
+    }
+  ]
+}

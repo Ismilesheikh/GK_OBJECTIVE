@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "World Competitiveness Index 2022|https://www.bankexamstoday.com/2019/08/world-competitive-ranking-2019.html|37th|Denmark",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Competitiveness Index 2022",
+      "right": "2019",
+      "left": "Institute for Management and Development’s (IMD)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Institute for Management and Development’s (IMD)"
+        ],
+        [
+          "India’s rank",
+          "37th"
+        ],
+        [
+          "1st rank",
+          "Denmark"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/08/world-competitive-ranking-2019.html"
+    }
+  ]
+}

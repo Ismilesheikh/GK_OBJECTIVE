@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "Democracy Index 2021|https://currentaffairs.bankexamstoday.com/2022/02/eiu-democracy-index-2021.html|46th|Norway",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Democracy Index 2021",
+      "right": "2022",
+      "left": "EIU (Economist Intelligence Unit)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "EIU (Economist Intelligence Unit)"
+        ],
+        [
+          "India’s rank",
+          "46th"
+        ],
+        [
+          "1st rank",
+          "Norway"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/02/eiu-democracy-index-2021.html"
+    }
+  ]
+}

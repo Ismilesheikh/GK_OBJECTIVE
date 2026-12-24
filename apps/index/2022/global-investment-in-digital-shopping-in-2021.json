@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "Global Investment in Digital Shopping in 2021|https://currentaffairs.bankexamstoday.com/2022/03/india-2nd-in-global-investment-in.html|2nd|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Investment in Digital Shopping in 2021",
+      "right": "2022",
+      "left": "London & Partners"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "London & Partners"
+        ],
+        [
+          "India’s rank",
+          "2nd"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/03/india-2nd-in-global-investment-in.html"
+    }
+  ]
+}

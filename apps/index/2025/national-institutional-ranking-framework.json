@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "National Institutional Ranking Framework||IIT Madras|IIT Madras",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "National Institutional Ranking Framework",
+      "right": "2025",
+      "left": "Ministry of Education, Government of India"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Ministry of Education, Government of India"
+        ],
+        [
+          "India’s rank",
+          "IIT Madras"
+        ],
+        [
+          "1st rank",
+          "IIT Madras"
+        ]
+      ]
+    }
+  ]
+}

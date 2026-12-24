@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "World University Rankings 2025|https://currentaffairs.bankexamstoday.com/2025/01/world-university-rankings-2025.html|IISc - 96th (Computer Science)|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World University Rankings 2025",
+      "right": "2025",
+      "left": "Times Higher Education (THE)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Times Higher Education (THE)"
+        ],
+        [
+          "India’s rank",
+          "IISc - 96th (Computer Science)"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/01/world-university-rankings-2025.html"
+    }
+  ]
+}

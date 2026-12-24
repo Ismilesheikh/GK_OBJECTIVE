@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "Henley Passport Index 2023|https://currentaffairs.bankexamstoday.com/2023/01/henley-passport-index-2023.html|85th|Japan,Singapore",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Henley Passport Index 2023",
+      "right": "2023",
+      "left": "Henley & Partners"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Henley & Partners"
+        ],
+        [
+          "India’s rank",
+          "85th"
+        ],
+        [
+          "1st rank",
+          "Japan,Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/01/henley-passport-index-2023.html"
+    }
+  ]
+}

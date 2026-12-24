@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "QS Asia University Ranking 2023|https://currentaffairs.bankexamstoday.com/2022/11/current-affairs-one-liner-10th-november.html|40th (IIT Bombay)|Peking University, Beijing",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "QS Asia University Ranking 2023",
+      "right": "2022",
+      "left": "Quacquarelli Symonds (QS)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Quacquarelli Symonds (QS)"
+        ],
+        [
+          "India’s rank",
+          "40th (IIT Bombay)"
+        ],
+        [
+          "1st rank",
+          "Peking University, Beijing"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/11/current-affairs-one-liner-10th-november.html"
+    }
+  ]
+}

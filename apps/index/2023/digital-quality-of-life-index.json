@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "Digital Quality of Life Index|https://currentaffairs.bankexamstoday.com/2023/09/india-is-ranked-52nd-in-digital-quality.html|52nd|France",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Digital Quality of Life Index",
+      "right": "2023",
+      "left": "S urfshark"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "S urfshark"
+        ],
+        [
+          "India’s rank",
+          "52nd"
+        ],
+        [
+          "1st rank",
+          "France"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/09/india-is-ranked-52nd-in-digital-quality.html"
+    }
+  ]
+}

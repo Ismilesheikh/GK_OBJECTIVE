@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "Global Liveability Index|https://currentaffairs.bankexamstoday.com/2023/06/global-liveability-index-2023.html|46th|Vienna",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Liveability Index",
+      "right": "2023",
+      "left": "Economist Intelligence Unit"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Economist Intelligence Unit"
+        ],
+        [
+          "India’s rank",
+          "46th"
+        ],
+        [
+          "1st rank",
+          "Vienna"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/06/global-liveability-index-2023.html"
+    }
+  ]
+}

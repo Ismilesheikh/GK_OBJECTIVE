@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "Readiness Index 2024|https://currentaffairs.bankexamstoday.com/2024/11/india-secured-49th-place-in-network.html|49th|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Readiness Index 2024",
+      "right": "2024",
+      "left": "Portulans Institute"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Portulans Institute"
+        ],
+        [
+          "India’s rank",
+          "49th"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/11/india-secured-49th-place-in-network.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ],
+    "key": "Urban Governance Index|https://currentaffairs.bankexamstoday.com/2020/12/urban-governance-index.html||Odisha",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Urban Governance Index",
+      "right": "2020",
+      "left": "Praja Foundation"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Praja Foundation"
+        ],
+        [
+          "India’s rank",
+          "–"
+        ],
+        [
+          "1st rank",
+          "Odisha"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/12/urban-governance-index.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "Cost of Living City Ranking 2022|https://www.bankexamstoday.com/2019/08/25th-annual-cost-of-living-survey-key.html|Mumbai – 127th|Hong Kong",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Cost of Living City Ranking 2022",
+      "right": "2019",
+      "left": "Mercer"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Mercer"
+        ],
+        [
+          "India’s rank",
+          "Mumbai – 127th"
+        ],
+        [
+          "1st rank",
+          "Hong Kong"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/08/25th-annual-cost-of-living-survey-key.html"
+    }
+  ]
+}

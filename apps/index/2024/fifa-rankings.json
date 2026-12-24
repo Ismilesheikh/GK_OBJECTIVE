@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "FIFA rankings|https://currentaffairs.bankexamstoday.com/2024/02/indian-football-hits-seven-year-low.html|117 th|Argentina",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "FIFA rankings",
+      "right": "2024",
+      "left": "Fédération Internationale de Football Association"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Fédération Internationale de Football Association"
+        ],
+        [
+          "India’s rank",
+          "117 th"
+        ],
+        [
+          "1st rank",
+          "Argentina"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/02/indian-football-hits-seven-year-low.html"
+    }
+  ]
+}

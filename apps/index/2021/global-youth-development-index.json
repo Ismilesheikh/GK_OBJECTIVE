@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Global Youth Development Index|https://currentaffairs.bankexamstoday.com/2021/08/global-youth-development-index.html|122nd|Singapore",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Youth Development Index",
+      "right": "2021",
+      "left": "Commonwealth Secretariat in London"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Commonwealth Secretariat in London"
+        ],
+        [
+          "India’s rank",
+          "122nd"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/08/global-youth-development-index.html"
+    }
+  ]
+}

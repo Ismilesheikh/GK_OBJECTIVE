@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Henley Passport Index: Q2 2021 Global Ranking|https://currentaffairs.bankexamstoday.com/2021/04/henley-passport-index-q2-2021-global.html|84th|Japan",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Henley Passport Index: Q2 2021 Global Ranking",
+      "right": "2021",
+      "left": "Henley & Partners"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Henley & Partners"
+        ],
+        [
+          "India’s rank",
+          "84th"
+        ],
+        [
+          "1st rank",
+          "Japan"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/04/henley-passport-index-q2-2021-global.html"
+    }
+  ]
+}

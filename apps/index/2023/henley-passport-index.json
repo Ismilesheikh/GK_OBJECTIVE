@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "Henley Passport Index|https://currentaffairs.bankexamstoday.com/2023/07/henley-passport-index-2023-indian.html|80th|Singapore",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Henley Passport Index",
+      "right": "2023",
+      "left": "Henley & Partners"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Henley & Partners"
+        ],
+        [
+          "India’s rank",
+          "80th"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/07/henley-passport-index-2023-indian.html"
+    }
+  ]
+}

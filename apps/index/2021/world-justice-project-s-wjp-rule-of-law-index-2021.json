@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "World Justice Project’s (WJP) Rule of Law Index 2021|https://currentaffairs.bankexamstoday.com/2021/10/world-justice-projects-wjp-rule-of-law.html|79th|Denmark",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Justice Project’s (WJP) Rule of Law Index 2021",
+      "right": "2021",
+      "left": "--"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "--"
+        ],
+        [
+          "India’s rank",
+          "79th"
+        ],
+        [
+          "1st rank",
+          "Denmark"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/10/world-justice-projects-wjp-rule-of-law.html"
+    }
+  ]
+}

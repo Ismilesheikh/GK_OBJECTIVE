@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "QS World University Rankings|https://currentaffairs.bankexamstoday.com/2024/06/qs-world-university-rankings-2025-iit.html|IIT Delhi 150th Bombay149th|",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "QS World University Rankings",
+      "right": "2024",
+      "left": "(QS) and (IIT) Bombay and Delhi"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "(QS) and (IIT) Bombay and Delhi"
+        ],
+        [
+          "India’s rank",
+          "IIT Delhi 150th Bombay149th"
+        ],
+        [
+          "1st rank",
+          "–"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/06/qs-world-university-rankings-2025-iit.html"
+    }
+  ]
+}

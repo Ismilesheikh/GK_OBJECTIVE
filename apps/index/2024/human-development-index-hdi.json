@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "Human Development Index (HDI)|https://currentaffairs.bankexamstoday.com/2024/03/india-ranked-134th-in-global-human.html|134 th|Switzerland",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Human Development Index (HDI)",
+      "right": "2024",
+      "left": "United Nations Development Programme (UNDP)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "United Nations Development Programme (UNDP)"
+        ],
+        [
+          "India’s rank",
+          "134 th"
+        ],
+        [
+          "1st rank",
+          "Switzerland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/03/india-ranked-134th-in-global-human.html"
+    }
+  ]
+}

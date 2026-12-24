@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "Inclusiveness Index|https://currentaffairs.bankexamstoday.com/2023/11/india-ranked-117th-among-129-nations-in.html|117th|New Zealand",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Inclusiveness Index",
+      "right": "2023",
+      "left": "Othering and Belonging Institute (OBI) at California"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Othering and Belonging Institute (OBI) at California"
+        ],
+        [
+          "India’s rank",
+          "117th"
+        ],
+        [
+          "1st rank",
+          "New Zealand"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/11/india-ranked-117th-among-129-nations-in.html"
+    }
+  ]
+}

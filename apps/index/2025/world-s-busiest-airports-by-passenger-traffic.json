@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "World’s Busiest Airports by Passenger Traffic|https://currentaffairs.bankexamstoday.com/2025/05/indira-gandhi-international-airport.html|9th (IGI Airport, Delhi)|Hartsfield-Jackson Atlanta International Airport",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World’s Busiest Airports by Passenger Traffic",
+      "right": "2025",
+      "left": "ACI World"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "ACI World"
+        ],
+        [
+          "India’s rank",
+          "9th (IGI Airport, Delhi)"
+        ],
+        [
+          "1st rank",
+          "Hartsfield-Jackson Atlanta International Airport"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/05/indira-gandhi-international-airport.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Global Prime Residential Index Q1 2021|https://currentaffairs.bankexamstoday.com/2021/05/global-prime-residential-index-q1-2021.html|--|--",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Prime Residential Index Q1 2021",
+      "right": "2021",
+      "left": "Knight Frank"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Knight Frank"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "--"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/05/global-prime-residential-index-q1-2021.html"
+    }
+  ]
+}

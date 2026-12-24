@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ],
+    "key": "World's Safest Banks 2020|https://currentaffairs.bankexamstoday.com/2020/10/global-finances-safest-banks-2020.html||",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World's Safest Banks 2020",
+      "right": "2020",
+      "left": "Global Finances"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Global Finances"
+        ],
+        [
+          "India’s rank",
+          "–"
+        ],
+        [
+          "1st rank",
+          "–"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/10/global-finances-safest-banks-2020.html"
+    }
+  ]
+}

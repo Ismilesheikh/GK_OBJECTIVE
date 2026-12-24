@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Chandler Good Government Index|https://currentaffairs.bankexamstoday.com/2021/04/chandler-good-government-index.html|49th|Finland",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Chandler Good Government Index",
+      "right": "2021",
+      "left": "Chandler Institute of Governance"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Chandler Institute of Governance"
+        ],
+        [
+          "India’s rank",
+          "49th"
+        ],
+        [
+          "1st rank",
+          "Finland"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/04/chandler-good-government-index.html"
+    }
+  ]
+}

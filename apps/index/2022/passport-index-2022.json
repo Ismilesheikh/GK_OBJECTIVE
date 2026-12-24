@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "Passport Index 2022|https://currentaffairs.bankexamstoday.com/2022/12/current-affairs-one-liner-8th-december.html|87th|UAE",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Passport Index 2022",
+      "right": "2022",
+      "left": "Arton Capital"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Arton Capital"
+        ],
+        [
+          "India’s rank",
+          "87th"
+        ],
+        [
+          "1st rank",
+          "UAE"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/12/current-affairs-one-liner-8th-december.html"
+    }
+  ]
+}

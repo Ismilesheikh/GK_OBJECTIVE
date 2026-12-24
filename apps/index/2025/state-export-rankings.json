@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "State Export Rankings|https://currentaffairs.bankexamstoday.com/2025/08/fieo-state-export-rankings-202425.html|Gujarat, Maharashtra, Tamil Nadu|Gujarat",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "State Export Rankings",
+      "right": "2025",
+      "left": "FIEO"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "FIEO"
+        ],
+        [
+          "India’s rank",
+          "Gujarat, Maharashtra, Tamil Nadu"
+        ],
+        [
+          "1st rank",
+          "Gujarat"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/08/fieo-state-export-rankings-202425.html"
+    }
+  ]
+}

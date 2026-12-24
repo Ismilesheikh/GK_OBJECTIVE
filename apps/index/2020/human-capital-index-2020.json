@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ],
+    "key": "Human Capital Index 2020|https://currentaffairs.bankexamstoday.com/2020/09/world-banks-human-capital-index-2020.html|116th|Singapore",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Human Capital Index 2020",
+      "right": "2020",
+      "left": "World Bank"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Bank"
+        ],
+        [
+          "India’s rank",
+          "116th"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/09/world-banks-human-capital-index-2020.html"
+    }
+  ]
+}

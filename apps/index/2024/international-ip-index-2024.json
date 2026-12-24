@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "International IP Index 2024|https://currentaffairs.bankexamstoday.com/2024/02/indias-rank-remained-at-42-in.html|42 nd|USA",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "International IP Index 2024",
+      "right": "2024",
+      "left": "Global Innovation Policy Center (GIPC) of the U.S. Chamber of Commerce"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Global Innovation Policy Center (GIPC) of the U.S. Chamber of Commerce"
+        ],
+        [
+          "India’s rank",
+          "42 nd"
+        ],
+        [
+          "1st rank",
+          "USA"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/02/indias-rank-remained-at-42-in.html"
+    }
+  ]
+}

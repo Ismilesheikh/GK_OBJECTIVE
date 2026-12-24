@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "Global Mobile Speed Ranking|https://currentaffairs.bankexamstoday.com/2023/10/india-moved-to-47th-position-in-global.html|47th|UAE",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Mobile Speed Ranking",
+      "right": "2023",
+      "left": "Ookla"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Ookla"
+        ],
+        [
+          "India’s rank",
+          "47th"
+        ],
+        [
+          "1st rank",
+          "UAE"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/10/india-moved-to-47th-position-in-global.html"
+    }
+  ]
+}

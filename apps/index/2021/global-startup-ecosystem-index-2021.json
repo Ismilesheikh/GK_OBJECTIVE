@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Global Startup Ecosystem Index 2021|https://currentaffairs.bankexamstoday.com/2021/07/global-startup-ecosystem-index-2021.html|20th|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Startup Ecosystem Index 2021",
+      "right": "2021",
+      "left": "Startup Blink"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Startup Blink"
+        ],
+        [
+          "India’s rank",
+          "20th"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/07/global-startup-ecosystem-index-2021.html"
+    }
+  ]
+}

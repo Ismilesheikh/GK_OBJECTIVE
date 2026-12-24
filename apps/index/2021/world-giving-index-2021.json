@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "World Giving Index 2021|https://currentaffairs.bankexamstoday.com/2021/06/world-giving-index-2021.html|14th|Indonesia",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Giving Index 2021",
+      "right": "2021",
+      "left": "Charities Aid Foundation (CAF)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Charities Aid Foundation (CAF)"
+        ],
+        [
+          "India’s rank",
+          "14th"
+        ],
+        [
+          "1st rank",
+          "Indonesia"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/06/world-giving-index-2021.html"
+    }
+  ]
+}

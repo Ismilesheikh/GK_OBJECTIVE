@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "School Education Quality Index (SEQI)|https://www.bankexamstoday.com/2019/11/school-education-quality-index-2019.html|--|Kerala",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "School Education Quality Index (SEQI)",
+      "right": "2019",
+      "left": "NITI Aayog"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "NITI Aayog"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Kerala"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/11/school-education-quality-index-2019.html"
+    }
+  ]
+}

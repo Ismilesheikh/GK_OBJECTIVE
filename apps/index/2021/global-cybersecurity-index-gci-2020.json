@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Global Cybersecurity Index (GCI) 2020|https://currentaffairs.bankexamstoday.com/2021/07/global-cybersecurity-index-gci-2020.html|10th|United States",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Cybersecurity Index (GCI) 2020",
+      "right": "2021",
+      "left": "International Telecommunication Union (ITU)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "International Telecommunication Union (ITU)"
+        ],
+        [
+          "India’s rank",
+          "10th"
+        ],
+        [
+          "1st rank",
+          "United States"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/07/global-cybersecurity-index-gci-2020.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "B2C E-Commerce Index 2019|https://www.bankexamstoday.com/2019/12/b2c-e-commerce-index-2019-highlights.html|73rd|Netherlands",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "B2C E-Commerce Index 2019",
+      "right": "2019",
+      "left": "Organization, United Nations Conference on Trade and Development (UNCTAD)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Organization, United Nations Conference on Trade and Development (UNCTAD)"
+        ],
+        [
+          "India’s rank",
+          "73rd"
+        ],
+        [
+          "1st rank",
+          "Netherlands"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/12/b2c-e-commerce-index-2019-highlights.html"
+    }
+  ]
+}

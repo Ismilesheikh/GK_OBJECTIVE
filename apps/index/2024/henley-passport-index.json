@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "Henley Passport Index|https://currentaffairs.bankexamstoday.com/2024/10/current-affairs-one-liner-30th-31st.html|82nd|Singapore",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Henley Passport Index",
+      "right": "2024",
+      "left": "Henley & Partners"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Henley & Partners"
+        ],
+        [
+          "India’s rank",
+          "82nd"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/10/current-affairs-one-liner-30th-31st.html"
+    }
+  ]
+}

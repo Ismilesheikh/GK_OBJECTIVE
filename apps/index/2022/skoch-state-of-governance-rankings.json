@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "SKOCH State of Governance Rankings|https://currentaffairs.bankexamstoday.com/2022/03/skoch-state-of-governance-rankings.html|--|Andhra Pradesh",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "SKOCH State of Governance Rankings",
+      "right": "2022",
+      "left": "SKOCH Group"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "SKOCH Group"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Andhra Pradesh"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2022/03/skoch-state-of-governance-rankings.html"
+    }
+  ]
+}

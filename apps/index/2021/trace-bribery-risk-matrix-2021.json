@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "TRACE Bribery Risk Matrix 2021|https://currentaffairs.bankexamstoday.com/2021/11/2021-trace-bribery-risk-matrix-trace.html|82nd|Denmark",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "TRACE Bribery Risk Matrix 2021",
+      "right": "2021",
+      "left": "TRACE International"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "TRACE International"
+        ],
+        [
+          "India’s rank",
+          "82nd"
+        ],
+        [
+          "1st rank",
+          "Denmark"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/11/2021-trace-bribery-risk-matrix-trace.html"
+    }
+  ]
+}

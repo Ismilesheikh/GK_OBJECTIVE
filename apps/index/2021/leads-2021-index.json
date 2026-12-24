@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "LEADS 2021 Index|https://currentaffairs.bankexamstoday.com/2021/11/leads-2021-index.html||Gujarat",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "LEADS 2021 Index",
+      "right": "2021",
+      "left": "--"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "--"
+        ],
+        [
+          "India’s rank",
+          "–"
+        ],
+        [
+          "1st rank",
+          "Gujarat"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/11/leads-2021-index.html"
+    }
+  ]
+}

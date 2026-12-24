@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2023"
+    ],
+    "key": "World’s most criminal|https://currentaffairs.bankexamstoday.com/2023/04/current-affairs-one-liner-15th-april.html|77th|Venezuela",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World’s most criminal",
+      "right": "2023",
+      "left": "--"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "--"
+        ],
+        [
+          "India’s rank",
+          "77th"
+        ],
+        [
+          "1st rank",
+          "Venezuela"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2023/04/current-affairs-one-liner-15th-april.html"
+    }
+  ]
+}

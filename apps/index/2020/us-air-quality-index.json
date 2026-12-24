@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ],
+    "key": "US Air Quality Index|https://currentaffairs.bankexamstoday.com/2020/12/us-air-quality-index.html||Lahore",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "US Air Quality Index",
+      "right": "2020",
+      "left": "US Environmental Protection Agency (EPA)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "US Environmental Protection Agency (EPA)"
+        ],
+        [
+          "India’s rank",
+          "–"
+        ],
+        [
+          "1st rank",
+          "Lahore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2020/12/us-air-quality-index.html"
+    }
+  ]
+}

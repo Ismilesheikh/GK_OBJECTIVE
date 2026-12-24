@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "World Reputation Rankings|https://currentaffairs.bankexamstoday.com/2025/02/four-indian-universities-found-place-in.html|IISc, IIT Delhi, IIT Madras in 201-300 band|Harvard",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Reputation Rankings",
+      "right": "2025",
+      "left": "Times Higher Education (THE)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Times Higher Education (THE)"
+        ],
+        [
+          "India’s rank",
+          "IISc, IIT Delhi, IIT Madras in 201-300 band"
+        ],
+        [
+          "1st rank",
+          "Harvard"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/02/four-indian-universities-found-place-in.html"
+    }
+  ]
+}

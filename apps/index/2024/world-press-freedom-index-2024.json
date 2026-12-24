@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "World Press Freedom Index 2024|https://currentaffairs.bankexamstoday.com/2024/05/in-world-press-freedom-index-india.html|159|Norway",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "World Press Freedom Index 2024",
+      "right": "2024",
+      "left": "Watchdog Reporters Without Borders"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Watchdog Reporters Without Borders"
+        ],
+        [
+          "India’s rank",
+          "159"
+        ],
+        [
+          "1st rank",
+          "Norway"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/05/in-world-press-freedom-index-india.html"
+    }
+  ]
+}

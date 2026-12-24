@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "Global PMI Rankings|https://currentaffairs.bankexamstoday.com/2025/05/india-topped-global-pmi-rankings-among.html|1st|India",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global PMI Rankings",
+      "right": "2025",
+      "left": "JP Morgan"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "JP Morgan"
+        ],
+        [
+          "India’s rank",
+          "1st"
+        ],
+        [
+          "1st rank",
+          "India"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/05/india-topped-global-pmi-rankings-among.html"
+    }
+  ]
+}

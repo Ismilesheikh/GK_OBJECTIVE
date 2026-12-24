@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2022"
+    ],
+    "key": "Commitment to Reducing Inequality Index (CRII)||123rd|Norway",
+    "pending": false
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Commitment to Reducing Inequality Index (CRII)",
+      "right": "2022",
+      "left": "Oxfam International and Development Finance International (DFI)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Oxfam International and Development Finance International (DFI)"
+        ],
+        [
+          "India’s rank",
+          "123rd"
+        ],
+        [
+          "1st rank",
+          "Norway"
+        ]
+      ]
+    }
+  ]
+}

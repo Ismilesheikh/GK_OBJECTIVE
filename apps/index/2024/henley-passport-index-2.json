@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "Henley Passport Index|https://currentaffairs.bankexamstoday.com/2024/02/india-steps-down-to-85th-place-in.html|85 th|France",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Henley Passport Index",
+      "right": "2024",
+      "left": "Henley & Partners in partnership with the International Air Transport Association (IATA)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Henley & Partners in partnership with the International Air Transport Association (IATA)"
+        ],
+        [
+          "India’s rank",
+          "85 th"
+        ],
+        [
+          "1st rank",
+          "France"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/02/india-steps-down-to-85th-place-in.html"
+    }
+  ]
+}

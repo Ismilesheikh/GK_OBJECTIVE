@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Agricultural Produce Exporters 2019|https://currentaffairs.bankexamstoday.com/2021/07/india-ranked-9th-in-agricultural.html|9 th|European Union",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Agricultural Produce Exporters 2019",
+      "right": "2021",
+      "left": "World Trade Organisation (WTO)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Trade Organisation (WTO)"
+        ],
+        [
+          "India’s rank",
+          "9 th"
+        ],
+        [
+          "1st rank",
+          "European Union"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/07/india-ranked-9th-in-agricultural.html"
+    }
+  ]
+}

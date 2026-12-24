@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Global 500 Most Valuable Companies list 2021|https://currentaffairs.bankexamstoday.com/2021/08/hurun-global-500-most-valuable.html|9th (Reliance Industries)|Apple",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global 500 Most Valuable Companies list 2021",
+      "right": "2021",
+      "left": "Hurun Research Institute"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Hurun Research Institute"
+        ],
+        [
+          "India’s rank",
+          "9th (Reliance Industries)"
+        ],
+        [
+          "1st rank",
+          "Apple"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/08/hurun-global-500-most-valuable.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Financial Inclusion Index|https://currentaffairs.bankexamstoday.com/2021/08/financial-inclusion-index-rbi.html|--|--",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Financial Inclusion Index",
+      "right": "2021",
+      "left": "Reserve Bank of India (RBI)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Reserve Bank of India (RBI)"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "--"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/08/financial-inclusion-index-rbi.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "2024 Asia Power Index|https://currentaffairs.bankexamstoday.com/2024/09/india-overtakes-japan-as-asias-third.html|3 rd with 39.1 points|United States - 81.7 points",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "2024 Asia Power Index",
+      "right": "2024",
+      "left": "Lowy Institute"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Lowy Institute"
+        ],
+        [
+          "India’s rank",
+          "3 rd with 39.1 points"
+        ],
+        [
+          "1st rank",
+          "United States - 81.7 points"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/09/india-overtakes-japan-as-asias-third.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2019"
+    ],
+    "key": "State RooftopSolar Attractiveness Index 2019|https://www.bankexamstoday.com/2019/08/state-rooftopsolar-attractiveness-index.html|--|Karnataka",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "State RooftopSolar Attractiveness Index 2019",
+      "right": "2019",
+      "left": "Ministry of New & Renewable Energy (MNRE)"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Ministry of New & Renewable Energy (MNRE)"
+        ],
+        [
+          "India’s rank",
+          "--"
+        ],
+        [
+          "1st rank",
+          "Karnataka"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2019/08/state-rooftopsolar-attractiveness-index.html"
+    }
+  ]
+}

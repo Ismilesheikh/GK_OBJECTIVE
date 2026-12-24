@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2020"
+    ],
+    "key": "Global Economic Freedom Index 2020|https://www.bankexamstoday.com/2020/09/global-economic-freedom-index-2020.html|105th|Hong Kong",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Economic Freedom Index 2020",
+      "right": "2020",
+      "left": "Canada’s Fraser Institute"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Canada’s Fraser Institute"
+        ],
+        [
+          "India’s rank",
+          "105th"
+        ],
+        [
+          "1st rank",
+          "Hong Kong"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://www.bankexamstoday.com/2020/09/global-economic-freedom-index-2020.html"
+    }
+  ]
+}

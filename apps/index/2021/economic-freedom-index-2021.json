@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Economic Freedom Index 2021|https://currentaffairs.bankexamstoday.com/2021/03/economic-freedom-index-2021.html|121st|Singapore",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Economic Freedom Index 2021",
+      "right": "2021",
+      "left": "US-based think tank named Heritage Foundation"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "US-based think tank named Heritage Foundation"
+        ],
+        [
+          "India’s rank",
+          "121st"
+        ],
+        [
+          "1st rank",
+          "Singapore"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/03/economic-freedom-index-2021.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2025"
+    ],
+    "key": "Energy Transition Index|https://currentaffairs.bankexamstoday.com/2025/06/india-ranks-71st-in-wef-energy.html|71st|Sweden",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Energy Transition Index",
+      "right": "2025",
+      "left": "World Economic Forum"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "World Economic Forum"
+        ],
+        [
+          "India’s rank",
+          "71st"
+        ],
+        [
+          "1st rank",
+          "Sweden"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2025/06/india-ranks-71st-in-wef-energy.html"
+    }
+  ]
+}

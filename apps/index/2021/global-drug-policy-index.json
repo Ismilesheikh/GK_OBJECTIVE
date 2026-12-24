@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2021"
+    ],
+    "key": "Global Drug Policy Index|https://currentaffairs.bankexamstoday.com/2021/11/global-drug-policy-index.html|18th|Norway",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Global Drug Policy Index",
+      "right": "2021",
+      "left": "Harm Reduction Consortium"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Harm Reduction Consortium"
+        ],
+        [
+          "India’s rank",
+          "18th"
+        ],
+        [
+          "1st rank",
+          "Norway"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2021/11/global-drug-policy-index.html"
+    }
+  ]
+}

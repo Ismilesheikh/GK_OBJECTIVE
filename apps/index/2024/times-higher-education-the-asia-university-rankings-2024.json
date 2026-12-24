@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "tags": [
+      "Index",
+      "2024"
+    ],
+    "key": "Times Higher Education (THE) Asia University Rankings 2024|https://currentaffairs.bankexamstoday.com/2024/05/the-asia-university-rankings-2024-iisc.html|Indian Institute of Science (IISc), 32nd position.|Tsinghua University and Peking University in China",
+    "pending": true
+  },
+  "content": [
+    {
+      "type": "heading",
+      "heading": "Times Higher Education (THE) Asia University Rankings 2024",
+      "right": "2024",
+      "left": "Times Higher Education magazine"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Point",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Released by",
+          "Times Higher Education magazine"
+        ],
+        [
+          "India’s rank",
+          "Indian Institute of Science (IISc), 32nd position."
+        ],
+        [
+          "1st rank",
+          "Tsinghua University and Peking University in China"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "data": "Source: BankExamsToday",
+      "url": "https://currentaffairs.bankexamstoday.com/2024/05/the-asia-university-rankings-2024-iisc.html"
+    }
+  ]
+}

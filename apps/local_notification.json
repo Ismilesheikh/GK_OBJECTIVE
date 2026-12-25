@@ -1,10 +1,10 @@
 {
   "notifications": [
      {
-      "title": "New Question has been added to History Section",
-      "body": "Some new question have been added to History",
-      "timestamp": "2026-12-18T18:15:00Z",
-      "screen": "history"
+      "title": "New Questions have been added to World Geography",
+      "body": "Many and more new question have been added to Geography",
+      "timestamp": "2026-12-26T06:15:00Z",
+      "screen": "geography"
     }
       
     

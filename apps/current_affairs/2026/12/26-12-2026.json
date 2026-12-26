@@ -1,5 +1,77 @@
 [
   {
+    "title_en": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
+    "title_hi": "26 दिसंबर 2026 के लिए पर्यावरण पर दैनिक यूपीएससी स्टैटिक क्विज की घोषणा",
+    "category": "National",
+    "summary_en": [
+      "A daily quiz consisting of 5 questions is being conducted for the UPSC civil services preliminary exam preparation.",
+      "The current week's focus is dedicated to the subject of Indian and World Geography.",
+      "Regular participation aims to strengthen memory recall, improve knowledge retention, and aid in thorough revision."
+    ],
+    "summary_hi": [
+      "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा की तैयारी के लिए प्रतिदिन 5 प्रश्नों वाली एक क्विज आयोजित की जा रही है।",
+      "वर्तमान सप्ताह का मुख्य फोकस भारतीय और विश्व भूगोल विषय पर केंद्रित है।",
+      "नियमित भागीदारी का उद्देश्य याददाश्त को मजबूत करना, ज्ञान को बनाए रखना और संपूर्ण संशोधन में सहायता करना है।"
+    ],
+    "mcq_question_en": "How many questions are posted daily in the UPSC Static Quiz?",
+    "mcq_options_en": [
+      "3 questions",
+      "5 questions",
+      "10 questions",
+      "15 questions"
+    ],
+    "mcq_question_hi": "यूपीएससी स्टैटिक क्विज में प्रतिदिन कितने प्रश्न पोस्ट किए जाते हैं?",
+    "mcq_options_hi": [
+      "3 प्रश्न",
+      "5 प्रश्न",
+      "10 प्रश्न",
+      "15 प्रश्न"
+    ],
+    "mcq_answer": "5 questions",
+    "id": "3e614839a66bba6d",
+    "date": "2026-12-26"
+  },
+  {
+    "title_en": "India's Approach to Global Influence Through Soft, Hard, and Smart Power",
+    "title_hi": "सॉफ्ट, हार्ड और स्मार्ट पावर के माध्यम से वैश्विक प्रभाव के लिए भारत का दृष्टिकोण",
+    "category": "International",
+    "summary_en": [
+      "Joseph Nye defined soft power as the capability to shape outcomes through attraction, driven by culture, foreign policy, and democratic ideals.",
+      "Hard power utilizes coercion, material incentives, military might, and economic sanctions to alter behaviour.",
+      "Smart power involves blending soft and hard tools judiciously, such as using naval assets for commerce protection, joint drills, and disaster relief.",
+      "India's ancient heritage, including Yoga and Buddhism, acts as a primary catalyst for its global cultural appeal and diplomatic reach.",
+      "The linkage between India's Unified Payments Interface and Singapore's PayNow facilitates seamless cross-border financial transactions and technological diplomacy.",
+      "In March 2025, India initiated Operation Brahma to deliver humanitarian aid and medical assistance following an earthquake in Myanmar.",
+      "During its G20 presidency, India successfully championed the inclusion of the African Union as a permanent member to strengthen leadership of the Global South."
+    ],
+    "summary_hi": [
+      "जोसेफ नाइ ने सॉफ्ट पावर को संस्कृति, विदेश नीति और लोकतांत्रिक आदर्शों द्वारा संचालित आकर्षण के माध्यम से परिणामों को आकार देने की क्षमता के रूप में परिभाषित किया।",
+      "हार्ड पावर व्यवहार को बदलने के लिए जबरदस्ती, भौतिक प्रोत्साहन, सैन्य ताकत और आर्थिक प्रतिबंधों का उपयोग करती है।",
+      "स्मार्ट पावर में सॉफ्ट और हार्ड दोनों उपकरणों का विवेकपूर्ण मिश्रण शामिल है, जैसे वाणिज्य सुरक्षा, संयुक्त अभ्यास और आपदा राहत के लिए नौसेना संपत्तियों का उपयोग करना।",
+      "योग और बौद्ध धर्म सहित भारत की प्राचीन विरासत, इसके वैश्विक सांस्कृतिक आकर्षण और कूटनीतिक पहुंच के लिए एक प्राथमिक उत्प्रेरक के रूप में कार्य करती है।",
+      "भारत के यूनिफाइड पेमेंट इंटरफेस और सिंगापुर के पेनाउ के बीच की कड़ी सहज सीमा पार वित्तीय लेनदेन और तकनीकी कूटनीति को सुविधाजनक बनाती है।",
+      "मार्च 2025 में, भारत ने म्यांमार में आए भूकंप के बाद मानवीय सहायता और चिकित्सा सहायता प्रदान करने के लिए ऑपरेशन ब्रह्मा शुरू किया।",
+      "अपनी जी20 अध्यक्षता के दौरान, भारत ने ग्लोबल साउथ के नेतृत्व को मजबूत करने के लिए अफ्रीकी संघ को एक स्थायी सदस्य के रूप में शामिल करने की वकालत की।"
+    ],
+    "mcq_question_en": "Which operation was launched by India following the earthquake in Myanmar in March 2025?",
+    "mcq_options_en": [
+      "Operation Brahma",
+      "Operation Ganga",
+      "Operation Devi Shakti",
+      "Operation Maitri"
+    ],
+    "mcq_question_hi": "मार्च 2025 में म्यांमार में आए भूकंप के बाद भारत द्वारा कौन सा ऑपरेशन शुरू किया गया था?",
+    "mcq_options_hi": [
+      "ऑपरेशन ब्रह्मा",
+      "ऑपरेशन गंगा",
+      "ऑपरेशन देवी शक्ति",
+      "ऑपरेशन मैत्री"
+    ],
+    "mcq_answer": "Operation Brahma",
+    "id": "6f4dc3f8677cb9d6",
+    "date": "2026-12-26"
+  },
+  {
     "title_en": "Capital Goods: The Power of India's Industrial Progress",
     "title_hi": "पूंजीगत वस्तुएं: भारत की औद्योगिक प्रगति की शक्ति",
     "category": "Economy",
@@ -23,9 +95,8 @@
       "68.5%"
     ],
     "mcq_answer": "22.5%",
-    "source_name": "PIB India",
-    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355431",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "id": "0ac27bba54b8e5c3"
   },
   {
     "title_en": "BIS introduces new standard IS 20326:2026 for children's plastic tableware and cutlery",
@@ -51,9 +122,8 @@
       "Chromium and Silicon"
     ],
     "mcq_answer": "BPA and PVC",
-    "source_name": "PIB India",
-    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355394",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "id": "8d130f8f024518b2"
   },
   {
     "title_en": "Union Home Minister Pays Tribute to Former Prime Minister Atal Bihari Vajpayee on His Jayanti",
@@ -77,9 +147,8 @@
       "Gwalior"
     ],
     "mcq_answer": "Bhopal",
-    "source_name": "PIB India",
-    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355330",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "id": "6cdf3e0c6bc63c8b"
   },
   {
     "title_en": "India Launches 'One Pensioner, One Portal' Initiative for Pension Reforms",
@@ -105,9 +174,8 @@
       "To replace physical currency with digital pension cards"
     ],
     "mcq_answer": "To integrate pension-related services across various ministries onto a single digital platform",
-    "source_name": "PIB India",
-    "source_url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355347",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "id": "ae12c42e5069156e"
   },
   {
     "title_en": "InsightsIAS Launches QUED for UPSC Prelims Preparation",
@@ -131,9 +199,8 @@
       "UPSC Focus"
     ],
     "mcq_answer": "QUED",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/upsc-editorials-quiz-26-december-2026/",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "id": "7fe63231bbe9f4b4"
   },
   {
     "title_en": "Commercialisation of Medical Education in India: Challenges and Regulatory Framework",
@@ -161,9 +228,8 @@
       "Foreign educational institutions only"
     ],
     "mcq_answer": "Any company incorporated under the Companies Act, 2013",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/upsc-editorial-analysis-commercialisation-of-medical-education-in-india/",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "id": "4d41e7170bf32c75"
   },
   {
     "title_en": "Insights IAS Secure Initiative for UPSC Mains Answer Writing",
@@ -187,9 +253,8 @@
       "Publishing a monthly current affairs magazine"
     ],
     "mcq_answer": "Daily UPSC Mains answer writing practice",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/upsc-mains-answer-writing-practice-insights-mini-secure-26-december-2026/",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "id": "cb6e397c0dae7788"
   },
   {
     "title_en": "Ethics of Justice and Victim Suffering",
@@ -213,8 +278,7 @@
       "Lack of public support"
     ],
     "mcq_answer": "Overlooking the suffering of the victim",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/justice-is-incomplete-when-it-holds-the-offender-accountable-but-overlooks-the-suffering-of-the-victim-analyse-the-statement-from-an-ethical-perspective-2/",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "id": "df74754cbbe974ab"
   }
 ]

@@ -1,5 +1,241 @@
 [
   {
+    "title_en": "Ministry Approves 50 Extra Employment Days for Drought-Hit States Under VB-G RAM G",
+    "title_hi": "मंत्रालय ने वीबी-जी आरएएम जी के तहत सूखा प्रभावित राज्यों के लिए 50 अतिरिक्त रोजगार दिवसों को मंजूरी दी",
+    "category": "National",
+    "summary_en": [
+      "Rural Development Ministry sanctioned 50 extra days of guaranteed unskilled wage work on 24 December 2026 for rural families in drought-hit zones across five states.",
+      "The decision under the Viksit Bharat–Guarantee for Rozgar and Ajeevika Mission (Gramin) lifts the yearly guarantee from 125 to 175 days for financial year 2026–27.",
+      "The states included in this notification are Karnataka, Andhra Pradesh, Rajasthan, Telangana, and Maharashtra.",
+      "The VB-G RAM G Act, 2025 took effect on 1 July 2026, succeeding the prior MGNREGA system.",
+      "Since launch, the program has extended work to over 3.19 crore households, with women representing 61.20% of total person-days."
+    ],
+    "summary_hi": [
+      "ग्रामीण विकास मंत्रालय ने 24 दिसंबर 2026 को पांच राज्यों के सूखा प्रभावित क्षेत्रों में ग्रामीण परिवारों के लिए 50 दिनों के अतिरिक्त गारंटीशुदा अकुशल मजदूरी कार्य को मंजूरी दी।",
+      "विकसित भारत-रोजगार एवं आजीविका गारंटी मिशन (ग्रामीण) के तहत इस निर्णय से वित्तीय वर्ष 2026-27 के लिए वार्षिक गारंटी 125 दिनों से बढ़कर 175 दिन हो जाती है।",
+      "इस अधिसूचना में शामिल राज्य कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगाना और महाराष्ट्र हैं।",
+      "वीबी-जी आरएएम जी अधिनियम, 2025 ने पूर्ववर्ती मनरेगा प्रणाली का स्थान लेते हुए 1 जुलाई 2026 को प्रभावशीलता प्राप्त की।",
+      "शुरुआत के बाद से, इस कार्यक्रम ने 3.19 करोड़ से अधिक परिवारों को काम दिया है, जिसमें महिलाओं की हिस्सेदारी कुल व्यक्ति-दिवसों का 61.20% है।"
+    ],
+    "mcq_question_en": "How many total guaranteed employment days are now available in FY 2026-27 for eligible households in notified drought-hit areas under VB-G RAM G?",
+    "mcq_options_en": [
+      "125 days",
+      "150 days",
+      "175 days",
+      "200 days"
+    ],
+    "mcq_question_hi": "वीबी-जी आरएएम जी के तहत अधिसूचित सूखा प्रभावित क्षेत्रों में पात्र परिवारों के लिए वित्तीय वर्ष 2026-27 में कुल कितने गारंटीशुदा रोजगार दिवस उपलब्ध हैं?",
+    "mcq_options_hi": [
+      "125 दिन",
+      "150 दिन",
+      "175 दिन",
+      "200 दिन"
+    ],
+    "mcq_answer": "175 days",
+    "id": "c6a5ece5a0df010f",
+    "date": "2026-12"
+  },
+  {
+    "title_en": "DRDO Successfully Concludes Deep-Dive Trials of HEAUV in the Arabian Sea",
+    "title_hi": "डीआरडीओ ने अरब सागर में एचईएयूवी के गहरे पानी के परीक्षण सफलतापूर्वक पूरे किए",
+    "category": "Science",
+    "summary_en": [
+      "The Defence Research and Development Organisation completed three-day deep-dive trials of the High Endurance Autonomous Underwater Vehicle in the Arabian Sea in December 2026.",
+      "The tests successfully showcased autonomous navigation, guidance, control systems, and an indigenous autopilot.",
+      "Locally built SONAR systems created by the Naval Physical & Oceanographic Laboratory were tested for target identification and seafloor mapping.",
+      "Future phases involve deeper water evaluations with advanced autonomy and long-range communication capabilities."
+    ],
+    "summary_hi": [
+      "रक्षा अनुसंधान और विकास संगठन ने दिसंबर 2026 में अरब सागर में हाई एंड्योरेंस ऑटोनॉमस अंडरवाटर व्हीकल के तीन दिवसीय गहरे पानी के परीक्षण पूरे किए।",
+      "परीक्षणों में स्वायत्त नेविगेशन, मार्गदर्शन, नियंत्रण प्रणालियों और स्वदेशी ऑटोपायलट का सफलतापूर्वक प्रदर्शन किया गया।",
+      "लक्ष्य पहचान और समुद्र तल मैपिंग के लिए नवल फिजिकल एंड ओशनोग्राफिक लेबोरेटरी द्वारा विकसित स्थानीय रूप से निर्मित सोनार प्रणालियों का परीक्षण किया गया।",
+      "अगले चरणों में उन्नत स्वायत्तता और लंबी दूरी की संचार क्षमताओं के साथ गहरे पानी में मूल्यांकन शामिल है।"
+    ],
+    "mcq_question_en": "In which body of water were the HEAUV deep-dive trials conducted by DRDO in December 2026?",
+    "mcq_options_en": [
+      "Bay of Bengal",
+      "Arabian Sea",
+      "Indian Ocean",
+      "Andaman Sea"
+    ],
+    "mcq_question_hi": "दिसंबर 2026 में डीआरडीओ द्वारा एचईएयूवी के गहरे पानी के परीक्षण किस जल निकाय में आयोजित किए गए थे?",
+    "mcq_options_hi": [
+      "बंगाल की खाड़ी",
+      "अरब सागर",
+      "हिंद महासागर",
+      "अंडमान सागर"
+    ],
+    "mcq_answer": "Arabian Sea",
+    "id": "bab18c8d0b82ee02",
+    "date": "2026-12"
+  },
+  {
+    "title_en": "US Imposes 100% Tariff on Anthracite Coal Imports Starting January 2027",
+    "title_hi": "अमेरिका ने जनवरी 2027 से एंथ्रेसाइट कोयला आयात पर 100% शुल्क लगाया",
+    "category": "International",
+    "summary_en": [
+      "US President Donald Trump issued a proclamation on 21 December 2026 to levy a 100% tariff on imported anthracite coal, taking effect on 11 January 2027.",
+      "The measure is implemented under Section 232 of the Trade Expansion Act of 1962 to safeguard domestic production, steelmaking, and national security.",
+      "Selected trading partners such as the European Union, Japan, South Korea, Taiwan, Switzerland, and Liechtenstein will face a combined capped rate of 15%, while the United Kingdom will face 10%.",
+      "Anthracite, known as hard coal, is the highest rank of coal with high carbon content and is vital for electric arc furnace steel production."
+    ],
+    "summary_hi": [
+      "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प ने 21 दिसंबर 2026 को जारी एक घोषणा के तहत आयातित एंथ्रेसाइट कोयले पर 100% शुल्क लगाने का निर्णय लिया है, जो 11 जनवरी 2027 से प्रभावी होगा।",
+      "यह उपाय घरेलू उत्पादन, इस्पात निर्माण और राष्ट्रीय सुरक्षा की रक्षा के लिए व्यापार विस्तार अधिनियम 1962 की धारा 232 के तहत लागू किया गया है।",
+      "यूरोपीय संघ, जापान, दक्षिण कोरिया, ताइवान, स्विट्जरलैंड और लिचेंस्टीन जैसे चुनिंदा व्यापारिक साझेदारों पर 15% की संयुक्त सीमा दर लागू होगी, जबकि यूनाइटेड किंगडम को 10% दर का सामना करना पड़ेगा।",
+      "हार्ड कोयले के रूप में जानी जाने वाली एंथ्रेसाइट, उच्च कार्बन सामग्री के साथ कोयले का उच्चतम स्तर है और इलेक्ट्रिक आर्क फर्नेस स्टील उत्पादन के लिए महत्वपूर्ण है।"
+    ],
+    "mcq_question_en": "When does the 100% US tariff on anthracite coal officially take effect?",
+    "mcq_options_en": [
+      "21 December 2026",
+      "11 January 2027",
+      "1 January 2027",
+      "21 January 2027"
+    ],
+    "mcq_question_hi": "एंथ्रेसाइट कोयले पर अमेरिका का 100% शुल्क आधिकारिक रूप से कब प्रभावी होगा?",
+    "mcq_options_hi": [
+      "21 दिसंबर 2026",
+      "11 जनवरी 2027",
+      "1 जनवरी 2027",
+      "21 जनवरी 2027"
+    ],
+    "mcq_answer": "11 January 2027",
+    "id": "90d561c48eae9320",
+    "date": "2026-12"
+  },
+  {
+    "title_en": "Daily Environment Static Quiz Launched for UPSC Aspirants",
+    "title_hi": "यूपीएससी उम्मीदवारों के लिए दैनिक पर्यावरण स्थ स्टैटिक क्विज लॉन्च",
+    "category": "National",
+    "summary_en": [
+      "A daily static quiz featuring five questions is being offered to assist candidates preparing for the UPSC civil services preliminary examination.",
+      "The current week highlights Indian and World Geography from the core syllabus.",
+      "Engaging in these daily exercises aids in reinforcing concepts, spotting weak areas, and improving overall exam confidence."
+    ],
+    "summary_hi": [
+      "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा की तैयारी करने वाले उम्मीदवारों की सहायता के लिए प्रतिदिन पांच प्रश्नों वाला एक स्थैटिक क्विज पेश किया जा रहा है.",
+      "वर्तमान सप्ताह मुख्य पाठ्यक्रम से भारतीय और विश्व भूगोल पर प्रकाश डालता है.",
+      "इन दैनिक अभ्यासों में भाग लेने से अवधारणाओं को मजबूत करने, कमजोर क्षेत्रों का पता लगाने और परीक्षा के आत्मविश्वास में सुधार करने में मदद मिलती है."
+    ],
+    "mcq_question_en": "How many questions are posted daily in the UPSC Static Quiz?",
+    "mcq_options_en": [
+      "3 questions",
+      "5 questions",
+      "10 questions",
+      "15 questions"
+    ],
+    "mcq_question_hi": "यूपीएससी स्टैटिक क्विज में प्रतिदिन कितने प्रश्न पोस्ट किए जाते हैं?",
+    "mcq_options_hi": [
+      "3 प्रश्न",
+      "5 प्रश्न",
+      "10 प्रश्न",
+      "15 प्रश्न"
+    ],
+    "mcq_answer": "5 questions",
+    "id": "3e614839a66bba6d",
+    "date": "2026-12"
+  },
+  {
+    "title_en": "India's Global Influence: Balancing Soft, Hard, and Smart Power",
+    "title_hi": "भारत का वैश्विक प्रभाव: मृदुल, कठोर और स्मार्ट शक्ति का संतुलन",
+    "category": "International",
+    "summary_en": [
+      "Joseph Nye defined soft power as the capability to shape behavior through attraction rather than coercion, drawing from culture, political ideals, and foreign policies.",
+      "India's civilisational heritage, particularly Yoga which led to the creation of the International Day of Yoga at the UN, and Buddhism serve as major sources of its soft influence.",
+      "The Indian diaspora bridges global business and academic networks, though overseas citizens maintain diverse political stances and loyalties to their host nations.",
+      "Economic might enhances diplomatic reach, demonstrated by credit lines extended during Sri Lanka's 2022 financial crisis and the integration of India's UPI with Singapore's PayNow.",
+      "Military assets protect territorial integrity and enable swift humanitarian aid, such as Operation Brahma following the Myanmar earthquake in March 2025.",
+      "India champions the Global South, evidenced by the African Union securing permanent G20 membership during India's presidency."
+    ],
+    "summary_hi": [
+      "जोसेफ ने अपने मृदुल शक्ति को जबरदस्ती के बजाय आकर्षण के माध्यम से व्यवहार को आकार देने की क्षमता के रूप में परिभाषित किया, जो संस्कृति, राजनीतिक आदर्शों और विदेश नीतियों से उत्पन्न होती है।",
+      "भारत की सभ्यतागत विरासत, विशेष रूप से योग जिसके कारण संयुक्त राष्ट्र में अंतर्राष्ट्रीय योग दिवस की स्थापना हुई, और बौद्ध धर्म इसके मृदुल प्रभाव के प्रमुख स्रोत हैं।",
+      "भारतीय प्रवासियों वैश्विक व्यापार और शैक्षणिक नेटवर्क को जोड़ते हैं, हालांकि विदेशी नागरिक अपने मेजबान देशों के प्रति विभिन्न राजनीतिक रुख और निष्ठा रखते हैं।",
+      "आर्थिक शक्ति कूटनीतिक पहुंच को बढ़ाती है, जैसा कि श्रीलंका के 2022 के आर्थिक संकट के दौरान दी गई ऋण सहायता और भारत के यूपीआई को सिंगापुर के पेनाउ के साथ जोड़ने से प्रदर्शित होता है।",
+      "सैन्य संपत्ति क्षेत्रीय अखंडता की रक्षा करती है और त्वरित मानवीय सहायता को सक्षम बनाती है, जैसे मार्च 2025 में म्यांमार के भूकंप के बाद शुरू किया गया ऑपरेशन ब्रह्मा।",
+      "भारत ग्लोबल साउथ की वकालत करता है, जिसका प्रमाण भारत की अध्यक्षता के दौरान अफ्रीकी संघ का स्थायी जी20 सदस्य बनना है।"
+    ],
+    "mcq_question_en": "Which operation was launched by India to provide humanitarian assistance following Myanmar's earthquake in March 2025?",
+    "mcq_options_en": [
+      "Operation Ganga",
+      "Operation Brahma",
+      "Operation Kaveri",
+      "Operation Dost"
+    ],
+    "mcq_question_hi": "मार्च 2025 में म्यांमार के भूकंप के बाद मानवीय सहायता प्रदान करने के लिए भारत द्वारा कौन सा ऑपरेशन शुरू किया गया था?",
+    "mcq_options_hi": [
+      "ऑपरेशन गंगा",
+      "ऑपरेशन ब्रह्मा",
+      "ऑपरेशन कावेरी",
+      "ऑपरेशन दोस्त"
+    ],
+    "mcq_answer": "Operation Brahma",
+    "id": "6f4dc3f8677cb9d6",
+    "date": "2026-12"
+  },
+  {
+    "title_en": "Analysis of Evolving Dynamics Among the United States, China, and Russia",
+    "title_hi": "संयुक्त राज्य अमेरिका, चीन और रूस के बीच बदलते संबंधों का विश्लेषण",
+    "category": "International",
+    "summary_en": [
+      "A practice question has been released regarding the shifting patterns of cooperation and rivalry between the United States, China, and Russia.",
+      "The assignment evaluates the consequences these shifting diplomatic relations hold for the worldwide distribution of power.",
+      "Candidates are expected to write a 10-mark response addressing these geopolitical interactions."
+    ],
+    "summary_hi": [
+      "संयुक्त राज्य अमेरिका, चीन और रूस के बीच सहयोग और प्रतिद्वंद्विता के बदलते स्वरूप पर एक अभ्यास प्रश्न जारी किया गया है।",
+      "यह असाइनमेंट इस बात का मूल्यांकन करता है कि इन बदलते राजनयिक संबंधों के वैश्विक सत्ता संतुलन पर क्या परिणाम होंगे।",
+      "उम्मीदवारों से इन भू-राजनीतिक अंतःक्रियाओं को संबोधित करते हुए 10 अंकों का उत्तर लिखने की अपेक्षा की जाती है।"
+    ],
+    "mcq_question_en": "How many marks is the practice question regarding the US, China, and Russia worth?",
+    "mcq_options_en": [
+      "5 M",
+      "10 M",
+      "15 M",
+      "20 M"
+    ],
+    "mcq_question_hi": "अमेरिका, चीन और रूस से संबंधित अभ्यास प्रश्न कितने अंकों का है?",
+    "mcq_options_hi": [
+      "5 M",
+      "10 M",
+      "15 M",
+      "20 M"
+    ],
+    "mcq_answer": "10 M",
+    "id": "3a95058ade3498ad",
+    "date": "2026-12"
+  },
+  {
+    "title_en": "Examining the Role of the UN General Assembly in Global Security",
+    "title_hi": "वैश्विक सुरक्षा में संयुक्त राष्ट्र महासभा की भूमिका का परीक्षण",
+    "category": "International",
+    "summary_en": [
+      "The UN General Assembly's potential actions for global peace and security during Security Council deadlocks were examined in a mains question.",
+      "The analytical prompt focuses on evaluating the extent and constraints of the assembly's authority."
+    ],
+    "summary_hi": [
+      "सुरक्षा परिषद के गतिरोध के दौरान वैश्विक शांति और सुरक्षा के लिए संयुक्त राष्ट्र महासभा की संभावित कार्रवाइयों की परीक्षा एक मुख्य परीक्षा प्रश्न में की गई।",
+      "विश्लेषणात्मक प्रश्न महासभा के अधिकार के दायरे और सीमाओं का मूल्यांकन करने पर केंद्रित है।"
+    ],
+    "mcq_question_en": "What is the maximum marks allotted for the question regarding the UN General Assembly's role?",
+    "mcq_options_en": [
+      "10 M",
+      "15 M",
+      "20 M",
+      "25 M"
+    ],
+    "mcq_question_hi": "संयुक्त राष्ट्र महासभा की भूमिका से संबंधित प्रश्न के लिए अधिकतम कितने अंक निर्धारित हैं?",
+    "mcq_options_hi": [
+      "10 M",
+      "15 M",
+      "20 M",
+      "25 M"
+    ],
+    "mcq_answer": "15 M",
+    "id": "c8286bdf2326a0b7",
+    "date": "2026-12"
+  },
+  {
     "title_en": "Karnataka Becomes First State to Set Up Directorate of Consumer Affairs",
     "title_hi": "कर्नाटक उपभोक्ता मामलों के निदेशालय की स्थापना करने वाला देश का पहला राज्य बना",
     "category": "State",
@@ -23,9 +259,8 @@
       "Tamil Nadu"
     ],
     "mcq_answer": "Karnataka",
-    "source_name": "Adda247 Current Affairs",
-    "source_url": "https://currentaffairs.adda247.com/karnataka-directorate-of-consumer-affairs/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "434cacb37211a82c"
   },
   {
     "title_en": "6th National Conference of Chief Secretaries 2026",
@@ -51,9 +286,8 @@
       "Bengaluru, Karnataka"
     ],
     "mcq_answer": "Dharamshala, Himachal Pradesh",
-    "source_name": "Adda247 Current Affairs",
-    "source_url": "https://currentaffairs.adda247.com/national-conference-of-chief-secretaries-2026/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "a22dde0d56ca5a53"
   },
   {
     "title_en": "Udham Singh Birth Anniversary 2026",
@@ -79,9 +313,8 @@
       "Sir John Simon"
     ],
     "mcq_answer": "Michael O'Dwyer",
-    "source_name": "Adda247 Current Affairs",
-    "source_url": "https://currentaffairs.adda247.com/udham-singh-birth-anniversary-2026/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "2268d77eff6667da"
   },
   {
     "title_en": "Veer Bal Diwas 2026",
@@ -107,9 +340,8 @@
       "15 August"
     ],
     "mcq_answer": "26 December",
-    "source_name": "Adda247 Current Affairs",
-    "source_url": "https://currentaffairs.adda247.com/veer-bal-diwas-2026/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "1ac7baf7231c60a8"
   },
   {
     "title_en": "National Days Observed on Birth Anniversaries of Former Indian Prime Ministers",
@@ -137,9 +369,8 @@
       "25 December"
     ],
     "mcq_answer": "23 December",
-    "source_name": "Adda247 Current Affairs",
-    "source_url": "https://currentaffairs.adda247.com/national-days-on-prime-ministers-birth-anniversaries/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "e24ae9fc58b795af"
   },
   {
     "title_en": "Azim Premji Selected for Indira Gandhi Peace Prize 2026",
@@ -165,9 +396,8 @@
       "Ela Bhatt"
     ],
     "mcq_answer": "Azim Premji",
-    "source_name": "Adda247 Current Affairs",
-    "source_url": "https://currentaffairs.adda247.com/indira-gandhi-peace-prize-indian-winners-list/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "468fdf8a935f256e"
   },
   {
     "title_en": "Constitutional Amendment and State Ratification under Article 368(2)",
@@ -193,9 +423,8 @@
       "Article 370"
     ],
     "mcq_answer": "Proviso to Article 368(2)",
-    "source_name": "Adda247 Current Affairs",
-    "source_url": "https://currentaffairs.adda247.com/constitutional-amendments-ratified-by-states-article-368/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "0de13d8b3c905051"
   },
   {
     "title_en": "Evolution of Lok Sabha Strength and Constitutional Amendments",
@@ -221,9 +450,8 @@
       "850"
     ],
     "mcq_answer": "850",
-    "source_name": "Adda247 Current Affairs",
-    "source_url": "https://currentaffairs.adda247.com/lok-sabha-maximum-strength-500-to-850-amendments/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "3190cedb910a7fef"
   },
   {
     "title_en": "The Constitution (107th Amendment) Act, 2026",
@@ -249,9 +477,8 @@
       "Constitution (50th Amendment) Bill, 2026"
     ],
     "mcq_answer": "Constitution (132nd Amendment) Bill, 2026",
-    "source_name": "Adda247 Current Affairs",
-    "source_url": "https://currentaffairs.adda247.com/107th-constitutional-amendment-act-2026/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "c2fe5cafab7810ad"
   },
   {
     "title_en": "InsightsIAS Launches QUED for UPSC Prelims Preparation",
@@ -275,9 +502,8 @@
       "To publish monthly current affairs magazines"
     ],
     "mcq_answer": "To provide daily editorial-based MCQs for UPSC Prelims preparation",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/upsc-editorials-quiz-26-december-2026/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "7fe63231bbe9f4b4"
   },
   {
     "title_en": "Commercialisation of Medical Education in India",
@@ -303,9 +529,8 @@
       "Only non-profit trusts and societies"
     ],
     "mcq_answer": "Any company incorporated under the Companies Act, 2013",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/upsc-editorial-analysis-commercialisation-of-medical-education-in-india/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "4d41e7170bf32c75"
   },
   {
     "title_en": "Insights IAS Secure Initiative for UPSC Mains Answer Writing",
@@ -329,9 +554,8 @@
       "Interview guidance only"
     ],
     "mcq_answer": "Daily UPSC Mains answer writing practice",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/upsc-mains-answer-writing-practice-insights-mini-secure-26-december-2026/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "cb6e397c0dae7788"
   },
   {
     "title_en": "Ethics of Justice and Victim Suffering",
@@ -353,9 +577,8 @@
       "Providing excessive compensation"
     ],
     "mcq_answer": "Holding the offender accountable while overlooking victim suffering",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/justice-is-incomplete-when-it-holds-the-offender-accountable-but-overlooks-the-suffering-of-the-victim-analyse-the-statement-from-an-ethical-perspective-2/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "df74754cbbe974ab"
   },
   {
     "title_en": "Significance of Grasslands as Distinct Ecosystems",
@@ -377,9 +600,8 @@
       "Artificial plantation areas"
     ],
     "mcq_answer": "Distinct ecosystems in their own right",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/grasslands-are-distinct-ecosystems-in-their-own-right-rather-than-transitional-stages-of-forest-development-explain-the-statement-and-highlight-their-ecological-significance-2/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "447cdba5d206641e"
   },
   {
     "title_en": "Energy Flow in Ecosystems",
@@ -403,9 +625,8 @@
       "Multidirectional"
     ],
     "mcq_answer": "Unidirectional",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/unlike-nutrients-energy-cannot-be-recycled-within-an-ecosystem-explain-the-ecological-basis-of-this-statement-and-its-implications-for-ecosystem-functioning-2/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "a9b4af834c876bbb"
   },
   {
     "title_en": "India's Airport Infrastructure as a Global Aviation Hub",
@@ -429,8 +650,7 @@
       "To privatize all regional airports"
     ],
     "mcq_answer": "To develop as a global aviation hub",
-    "source_name": "Insights IAS",
-    "source_url": "https://www.insightsonindia.com/2026/12/26/examine-the-factors-limiting-the-development-of-indias-airport-infrastructure-as-a-global-aviation-hub-what-measures-are-required-to-improve-its-international-competitiveness-2/",
-    "date": "2026-12"
+    "date": "2026-12",
+    "id": "a205eb57527d5f7c"
   }
 ]

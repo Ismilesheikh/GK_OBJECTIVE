@@ -1,11 +1,17 @@
 {
-  "updated": "26 Dec 2026, 11:41",
+  "updated": "26 Dec 2026, 12:25",
   "daily": [
     {
       "title": "26 December 2026",
       "count": 10,
       "preview": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
       "link": "bundles/daily/2026-12-26.json"
+    },
+    {
+      "title": "25 December 2026",
+      "count": 19,
+      "preview": "Azim Premji Named for Indira Gandhi Peace Prize 2026",
+      "link": "bundles/daily/2026-12-25.json"
     },
     {
       "title": "20 December 2026",
@@ -17,7 +23,7 @@
   "monthly": [
     {
       "title": "December 2026",
-      "count": 28,
+      "count": 39,
       "preview": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
       "link": "bundles/monthly/2026-12.json"
     },
@@ -31,7 +37,7 @@
   "yearly": [
     {
       "title": "2026",
-      "count": 51,
+      "count": 62,
       "preview": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
       "link": "bundles/yearly/2026.json"
     }

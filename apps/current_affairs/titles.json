@@ -1,45 +1,106 @@
 {
   "title": "Current Affairs",
+  "title_hi": "करेंट अफेयर्स",
   "items": [
     {
+      "title": "27 December 2026",
+      "title_hi": "27 दिसंबर 2026",
+      "type": "daily",
+      "date": "2026-12-27",
+      "count": 7,
+      "preview": "Highlights of the 141st Episode of Mann Ki Baat",
+      "preview_hi": "मन की बात की 141वीं कड़ी के मुख्य बिंदु",
+      "link": "2026/12/27-12-2026.json"
+    },
+    {
       "title": "26 December 2026",
+      "title_hi": "26 दिसंबर 2026",
       "type": "daily",
       "date": "2026-12-26",
       "count": 10,
       "preview": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
+      "preview_hi": "26 दिसंबर 2026 के लिए पर्यावरण पर दैनिक यूपीएससी स्टैटिक क्विज की घोषणा",
       "link": "2026/12/26-12-2026.json"
     },
     {
       "title": "25 December 2026",
+      "title_hi": "25 दिसंबर 2026",
       "type": "daily",
       "date": "2026-12-25",
       "count": 19,
       "preview": "Azim Premji Named for Indira Gandhi Peace Prize 2026",
+      "preview_hi": "अजीम प्रेमजी इंदिरा गांधी शांति पुरस्कार 2026 के लिए चयनित",
       "link": "2026/12/25-12-2026.json"
     },
     {
       "title": "20 December 2026",
+      "title_hi": "20 दिसंबर 2026",
       "type": "daily",
       "date": "2026-12-20",
       "count": 1,
       "preview": "Insights Weekly Essay Challenges 2026",
+      "preview_hi": "इंसाइट्स साप्ताहिक निबंध चुनौतियाँ 2026",
       "link": "2026/12/20-12-2026.json"
     },
     {
       "title": "December 2026",
+      "title_hi": "दिसंबर 2026",
       "type": "monthly",
       "date": "2026-12",
       "count": 23,
       "preview": "Ministry Approves 50 Extra Employment Days for Drought-Hit States Under VB-G RAM G",
+      "preview_hi": "मंत्रालय ने वीबी-जी आरएएम जी के तहत सूखा प्रभावित राज्यों के लिए 50 अतिरिक्त रोजगार दिवसों को मंजूरी दी",
       "link": "2026/12-2026.json"
     },
     {
       "title": "November 2026",
+      "title_hi": "नवंबर 2026",
       "type": "monthly",
       "date": "2026-11",
       "count": 23,
       "preview": "India Records 7.9 Percent GDP Growth in Q2 of FY 2026-27",
+      "preview_hi": "वित्त वर्ष 2026-27 की दूसरी तिमाही में भारत की जीडीपी वृद्धि दर 7.9 प्रतिशत दर्ज की गई",
       "link": "2026/11-2026.json"
+    },
+    {
+      "title": "October 2026",
+      "title_hi": "अक्टूबर 2026",
+      "type": "monthly",
+      "date": "2026-10",
+      "count": 9,
+      "preview": "India Observes 151st Birth Anniversary of Sardar Vallabhbhai Patel as National Unity Day",
+      "preview_hi": "भारत ने सरदार वल्लभभाई पटेल की 151वीं जयंती राष्ट्रीय एकता दिवस के रूप में मनाई",
+      "link": "2026/10-2026.json"
+    },
+    {
+      "title": "December 2025",
+      "title_hi": "दिसंबर 2025",
+      "type": "monthly",
+      "date": "2025-12",
+      "count": 21,
+      "preview": "World's Oldest Wooden Structure Discovered in Zambia",
+      "preview_hi": "जाम्बिया में दुनिया की सबसे पुरानी लकड़ी की संरचना की खोज हुई",
+      "link": "2025/12-2025.json"
+    },
+    {
+      "title": "November 2025",
+      "title_hi": "नवंबर 2025",
+      "type": "monthly",
+      "date": "2025-11",
+      "count": 21,
+      "preview": "Weekly Current Affairs Compilation for November 24 to 30, 2025",
+      "preview_hi": "24 से 30 नवंबर 2025 के लिए साप्ताहिक करेंट अफेयर्स संकलन",
+      "link": "2025/11-2025.json"
+    },
+    {
+      "title": "October 2025",
+      "title_hi": "अक्टूबर 2025",
+      "type": "monthly",
+      "date": "2025-10",
+      "count": 22,
+      "preview": "SMART-CROP Initiative Launched to Empower Smallholder Farmers in India",
+      "preview_hi": "भारत में छोटे किसानों को सशक्त बनाने के लिए SMART-CROP पहल शुरू की गई",
+      "link": "2025/10-2025.json"
     }
   ]
 }

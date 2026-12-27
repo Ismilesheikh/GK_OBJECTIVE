@@ -29,7 +29,10 @@
     ],
     "mcq_answer": "5 questions",
     "id": "3e614839a66bba6d",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "5 प्रश्न"
   },
   {
     "title_en": "India's Approach to Global Influence Through Soft, Hard, and Smart Power",
@@ -69,7 +72,10 @@
     ],
     "mcq_answer": "Operation Brahma",
     "id": "6f4dc3f8677cb9d6",
-    "date": "2026-12-26"
+    "date": "2026-12-26",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "ऑपरेशन ब्रह्मा"
   },
   {
     "title_en": "Capital Goods: The Power of India's Industrial Progress",
@@ -96,7 +102,9 @@
     ],
     "mcq_answer": "22.5%",
     "date": "2026-12-26",
-    "id": "0ac27bba54b8e5c3"
+    "id": "0ac27bba54b8e5c3",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "26 दिसंबर 2026"
   },
   {
     "title_en": "BIS introduces new standard IS 20326:2026 for children's plastic tableware and cutlery",
@@ -123,7 +131,9 @@
     ],
     "mcq_answer": "BPA and PVC",
     "date": "2026-12-26",
-    "id": "8d130f8f024518b2"
+    "id": "8d130f8f024518b2",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026"
   },
   {
     "title_en": "Union Home Minister Pays Tribute to Former Prime Minister Atal Bihari Vajpayee on His Jayanti",
@@ -148,7 +158,9 @@
     ],
     "mcq_answer": "Bhopal",
     "date": "2026-12-26",
-    "id": "6cdf3e0c6bc63c8b"
+    "id": "6cdf3e0c6bc63c8b",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026"
   },
   {
     "title_en": "India Launches 'One Pensioner, One Portal' Initiative for Pension Reforms",
@@ -175,7 +187,9 @@
     ],
     "mcq_answer": "To integrate pension-related services across various ministries onto a single digital platform",
     "date": "2026-12-26",
-    "id": "ae12c42e5069156e"
+    "id": "ae12c42e5069156e",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026"
   },
   {
     "title_en": "InsightsIAS Launches QUED for UPSC Prelims Preparation",
@@ -200,7 +214,9 @@
     ],
     "mcq_answer": "QUED",
     "date": "2026-12-26",
-    "id": "7fe63231bbe9f4b4"
+    "id": "7fe63231bbe9f4b4",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026"
   },
   {
     "title_en": "Commercialisation of Medical Education in India: Challenges and Regulatory Framework",
@@ -229,7 +245,9 @@
     ],
     "mcq_answer": "Any company incorporated under the Companies Act, 2013",
     "date": "2026-12-26",
-    "id": "4d41e7170bf32c75"
+    "id": "4d41e7170bf32c75",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026"
   },
   {
     "title_en": "Insights IAS Secure Initiative for UPSC Mains Answer Writing",
@@ -254,7 +272,9 @@
     ],
     "mcq_answer": "Daily UPSC Mains answer writing practice",
     "date": "2026-12-26",
-    "id": "cb6e397c0dae7788"
+    "id": "cb6e397c0dae7788",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026"
   },
   {
     "title_en": "Ethics of Justice and Victim Suffering",
@@ -279,6 +299,8 @@
     ],
     "mcq_answer": "Overlooking the suffering of the victim",
     "date": "2026-12-26",
-    "id": "df74754cbbe974ab"
+    "id": "df74754cbbe974ab",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026"
   }
 ]

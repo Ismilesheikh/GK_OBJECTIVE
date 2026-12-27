@@ -2,10 +2,18 @@
   {
     "years": "2026",
     "months": "December",
+    "months_hi": "दिसंबर",
     "link": "",
     "content_link": "",
     "massageLink": "",
     "title": [
+      "Highlights of the 141st Episode of Mann Ki Baat",
+      "PM Expresses Grief Over Bengaluru South Accident, Announces Ex-Gratia",
+      "India's Export Performance in 2026: Reaching New Heights and Global Expansion",
+      "Union Home Minister Lays Foundation Stone for New Building of Gujarat Arts and Science College in Ahmedabad",
+      "Insights Weekly Essay Challenges 2026 Week 49 Announced",
+      "Understanding Industrial Districts and Manufacturing Specialisation",
+      "Architectural Marvels and Cultural Role of Traditional Indian Stepwells",
       "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
       "India's Approach to Global Influence Through Soft, Hard, and Smart Power",
       "Capital Goods: The Power of India's Industrial Progress",
@@ -48,6 +56,13 @@
     ],
     "subtitle": [
       "National",
+      "National",
+      "Economy",
+      "National",
+      "National",
+      "National",
+      "National",
+      "National",
       "International",
       "Economy",
       "National",
@@ -87,13 +102,567 @@
       "Science",
       "Economy"
     ],
+    "title_hi": [
+      "मन की बात की 141वीं कड़ी के मुख्य बिंदु",
+      "प्रधानमंत्री ने बेंगलुरु दक्षिण दुर्घटना पर शोक व्यक्त किया, अनुग्रह राशि की घोषणा की",
+      "वर्ष 2026 में भारत का निर्यात प्रदर्शन: नई ऊंचाइयों और वैश्विक विस्तार तक पहुंचना",
+      "केंद्रीय गृह मंत्री ने अहमदाबाद में गुजरात आर्ट्स एंड साइंस कॉलेज के नए भवन का शिलान्यास किया",
+      "इंसाइट्स साप्ताहिक निबंध चुनौतियाँ 2026 सप्ताह 49 की घोषणा",
+      "औद्योगिक जिलों और विनिर्माण विशेषज्ञता को समझना",
+      "पारंपरिक भारतीय सीढ़ीनुमा कुओं की स्थापत्य कला और सांस्कृतिक महत्व",
+      "26 दिसंबर 2026 के लिए पर्यावरण पर दैनिक यूपीएससी स्टैटिक क्विज की घोषणा",
+      "सॉफ्ट, हार्ड और स्मार्ट पावर के माध्यम से वैश्विक प्रभाव के लिए भारत का दृष्टिकोण",
+      "पूंजीगत वस्तुएं: भारत की औद्योगिक प्रगति की शक्ति",
+      "बीआईएस ने बच्चों के प्लास्टिक के खाने-पीने के बर्तनों के लिए नया मानक आईएस 20326:2026 पेश किया",
+      "केन्द्रीय गृह मंत्री ने पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती पर उन्हें श्रद्धांजलि अर्पित की",
+      "भारत ने पेंशन सुधारों के लिए 'एक पेंशनभोगी, एक पोर्टल' पहल शुरू की",
+      "InsightsIAS ने यूपीएससी प्रारंभिक परीक्षा की तैयारी के लिए QUED लॉन्च किया",
+      "भारत में चिकित्सा शिक्षा का व्यावसायीकरण: चुनौतियाँ और नियामक ढांचा",
+      "यूपीएससी मुख्य परीक्षा उत्तर लेखन के लिए इनसाइट्स आईएएस सिक्योर पहल",
+      "न्याय और पीड़ित की पीड़ा की नैतिकता",
+      "अजीम प्रेमजी इंदिरा गांधी शांति पुरस्कार 2026 के लिए चयनित",
+      "US ने एंथ्रेसाइट कोयला आयात पर 100% टैरिफ लगाया",
+      "न्यायमूर्ति शलिंदर कौर को भारतीय मध्यस्थता परिषद का अध्यक्ष नियुक्त किया गया",
+      "उत्तर प्रदेश सरकार ने बिजली बिल समाधान योजना 2026-27 की शुरुआत की",
+      "भारत 2027 में 27वें डब्ल्यूटीटीसी वैश्विक शिखर सम्मेलन की मेजबानी करेगा",
+      "नागालैंड ने स्वदेशी निवासियों की पहचान के लिए RIIN विधेयक 2026 पेश किया",
+      "भारत में एथेफॉन और कृत्रिम फल पकाने की प्रक्रिया विनियामक जांच के दायरे में",
+      "प्रौद्योगिकी विकास बोर्ड ने आरडीआई योजना के तहत 23 नई परियोजनाओं को समर्थन दिया",
+      "पंडित मदन मोहन मालवीय की 165वीं जयंती पर श्रद्धांजलि अर्पित की गई",
+      "नागौर पान मेथी को मिला जीआई टैग",
+      "नीति आयोग ने समुद्री क्षेत्र को बढ़ावा देने के लिए ड्रेजरों को बुनियादी ढांचा का दर्जा देने का सुझाव दिया",
+      "सीमांत किसान रिपोर्ट 2026 महिलाओं के कृषि संघर्षों को उजागर करती है",
+      "भारत के पूर्व प्रधानमंत्रियों की जन्म जयंती पर राष्ट्रीय दिवस",
+      "भारतीय संविधान के अनुच्छेद 368(2) के तहत राज्यों का अनुसमर्थन",
+      "संवैधानिक संशोधनों और विधानों के माध्यम से लोकसभा की अधिकतम क्षमता का विकास",
+      "महिला आरक्षण के लिए संविधान (107वां संशोधन) अधिनियम, 2026 लागू",
+      "ग्रामीण विकास मंत्रालय ने वीबी-जी आरएएम जी के तहत सूखा प्रभावित क्षेत्रों के लिए 50 अतिरिक्त रोजगार दिवस मंजूर किए",
+      "DRDO ने अरब सागर में HEAUV के सफल गहरे समुद्र परीक्षण किए",
+      "पंडित मदन मोहन मालवीय की 165वीं जयंती का अवलोकन",
+      "इंसाइट्स साप्ताहिक निबंध चुनौतियाँ 2026",
+      "संयुक्त राज्य अमेरिका, चीन और रूस के बीच बदलते संबंधों का विश्लेषण",
+      "वैश्विक सुरक्षा में संयुक्त राष्ट्र महासभा की भूमिका का परीक्षण",
+      "कर्नाटक उपभोक्ता मामलों के निदेशालय की स्थापना करने वाला देश का पहला राज्य बना",
+      "छठा राष्ट्रीय मुख्य सचिव सम्मेलन 2026",
+      "उधम सिंह जयंती 2026",
+      "वीर बाल दिवस 2026",
+      "एक अलग पारिस्थितिक तंत्र के रूप में घास के मैदानों का महत्व",
+      "पारिस्थितिकी तंत्र में ऊर्जा प्रवाह",
+      "वैश्विक विमानन केंद्र के रूप में भारत का हवाई अड्डा बुनियादी ढांचा"
+    ],
+    "subtitle_hi": [
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "अर्थव्यवस्था",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "अंतर्राष्ट्रीय",
+      "अर्थव्यवस्था",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "पुरस्कार",
+      "अंतर्राष्ट्रीय",
+      "राष्ट्रीय",
+      "राज्य",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "विज्ञान",
+      "विज्ञान",
+      "राष्ट्रीय",
+      "Agriculture",
+      "अर्थव्यवस्था",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "विज्ञान",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "अंतर्राष्ट्रीय",
+      "अंतर्राष्ट्रीय",
+      "राज्य",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "विज्ञान",
+      "विज्ञान",
+      "अर्थव्यवस्था"
+    ],
     "content": [
+      [
+        {
+          "type": "heading",
+          "heading": "Highlights of the 141st Episode of Mann Ki Baat",
+          "right": "2026-12-27",
+          "left": "National",
+          "right_hi": "27 दिसंबर 2026",
+          "heading_hi": "मन की बात की 141वीं कड़ी के मुख्य बिंदु",
+          "left_hi": "राष्ट्रीय"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "India's economy grew at around 8 percent in 2026, driven by a strong agricultural sector with an average growth rate of four and a half percent in the decade.",
+            "India's total exports in the previous financial year reached 860 billion dollars, which is approximately 80 lakh crore rupees.",
+            "A World Bank report highlighted that nearly 50 crore people in India have emerged from poverty over the past 10 to 12 years.",
+            "India added 7 new Ramsar sites this year, bringing the total number of sites in the country to 103, alongside a growing population of over 60 cheetahs.",
+            "Sarnath was included in the UNESCO World Heritage list this year, taking the total number of listed places in India to 45."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "मन की बात की 141वीं कड़ी के मुख्य बिंदु"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "वर्ष 2026 में भारत की अर्थव्यवस्था लगभग 8 प्रतिशत की दर से आगे बढ़ी, जिसमें दशक में साढ़े-चार प्रतिशत की औसत विकास दर के साथ कृषि क्षेत्र का प्रदर्शन शानदार रहा।",
+            "पिछले वित्त वर्ष में भारत का कुल एक्सपोर्ट 860 बिलियन डॉलर यानी करीब 80 लाख करोड़ रुपए रहा।",
+            "वर्ल्ड बैंक की रिपोर्ट के अनुसार बीते 10-12 वर्षों में देश के करीब 50 करोड़ लोग गरीबी से बाहर आए हैं।",
+            "इस साल भारत में 7 और नई रामसर साइट्स जुड़ीं जिससे देश में इनकी संख्या 103 हो गई है, और देश में अब 60 से अधिक चीते हैं।",
+            "इस वर्ष सारनाथ को यूनेस्को की विश्व धरोहर सूची में स्थान मिला जिससे भारत की इस सूची में शामिल जगहों की कुल संख्या 45 हो गई है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "How many total Ramsar sites are there in India following the addition of 7 new sites?",
+              "options": [
+                "45",
+                "60",
+                "103",
+                "860"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "7 नई रामसर साइट्स के जुड़ने के बाद भारत में कुल रामसर साइट्स की संख्या कितनी हो गई है?",
+              "options": [
+                "45",
+                "60",
+                "103",
+                "860"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "PM Expresses Grief Over Bengaluru South Accident, Announces Ex-Gratia",
+          "right": "2026-12-27",
+          "left": "National",
+          "right_hi": "27 दिसंबर 2026",
+          "heading_hi": "प्रधानमंत्री ने बेंगलुरु दक्षिण दुर्घटना पर शोक व्यक्त किया, अनुग्रह राशि की घोषणा की",
+          "left_hi": "राष्ट्रीय"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Prime Minister expressed profound sorrow over the fatal mishap in Karnataka's Bengaluru South district on December 27, 2026.",
+            "He offered condolences to the affected families and wished a speedy recovery to the injured individuals.",
+            "An ex-gratia compensation of Rs. 2 lakh from the PMNRF was announced for the families of each deceased person.",
+            "The injured victims will receive financial assistance of Rs. 50,000 from the same fund."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "प्रधानमंत्री ने बेंगलुरु दक्षिण दुर्घटना पर शोक व्यक्त किया, अनुग्रह राशि की घोषणा की"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "प्रधानमंत्री ने 27 दिसंबर 2026 को कर्नाटक के बेंगलुरु दक्षिण जिले में हुई दुर्घटना में जान गंवाने वालों पर गहरा दुख व्यक्त किया।",
+            "उन्होंने पीड़ित परिवारों के प्रति संवेदना प्रकट की और घायलों के शीघ्र स्वस्थ होने की कामना की।",
+            "प्रधानमंत्री राष्ट्रीय राहत कोष (पीएमएनआरएफ) से प्रत्येक मृतक के परिजनों को 2 लाख रुपये की अनुग्रह राशि देने की घोषणा की गई।",
+            "दुर्घटना में घायल हुए लोगों को 50,000 रुपये की वित्तीय सहायता प्रदान की जाएगी।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What amount of ex-gratia was announced from PMNRF for the next of kin of each deceased in the Bengaluru South district accident?",
+              "options": [
+                "Rs. 1 lakh",
+                "Rs. 2 lakh",
+                "Rs. 5 lakh",
+                "Rs. 50,000"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "बेंगलुरु दक्षिण जिले की दुर्घटना में प्रत्येक मृतक के परिजनों के लिए पीएमएनआरएफ से कितनी अनुग्रह राशि की घोषणा की गई थी?",
+              "options": [
+                "1 लाख रुपये",
+                "2 लाख रुपये",
+                "5 लाख रुपये",
+                "50,000 रुपये"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "India's Export Performance in 2026: Reaching New Heights and Global Expansion",
+          "right": "2026-12-27",
+          "left": "Economy",
+          "right_hi": "27 दिसंबर 2026",
+          "heading_hi": "वर्ष 2026 में भारत का निर्यात प्रदर्शन: नई ऊंचाइयों और वैश्विक विस्तार तक पहुंचना",
+          "left_hi": "अर्थव्यवस्था"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "During the financial year 2025-26, India's total exports reached an all-time high of 862.8 billion US dollars, marking the fifth consecutive year of record exports.",
+            "Goods exports stood at 441.5 billion US dollars, while services exports accounted for 421.3 billion US dollars in the financial year 2025-26.",
+            "Total exports during the April-November period of the financial year 2026-27 hit 645.07 billion US dollars, registering a growth of 15.26 percent compared to the same period last year.",
+            "Electronic goods exports during April-November 2026-27 surged by 46.57 percent to reach 45.59 billion US dollars compared to 31.09 billion US dollars in the previous year."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "वर्ष 2026 में भारत का निर्यात प्रदर्शन: नई ऊंचाइयों और वैश्विक विस्तार तक पहुंचना"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "वित्त वर्ष 2025-26 के दौरान, भारत का कुल निर्यात 862.8 अरब अमरीकी डॉलर के अब तक के उच्चतम स्तर पर पहुंच गया, जो लगातार पांचवें वर्ष रिकॉर्ड निर्यात को दर्शाता है।",
+            "वित्त वर्ष 2025-26 में वस्तु निर्यात 441.5 अरब अमरीकी डॉलर रहा, जबकि सेवा निर्यात का हिस्सा 421.3 अरब अमरीकी डॉलर रहा।",
+            "वित्त वर्ष 2026-27 की अप्रैल-नवंबर अवधि के दौरान कुल निर्यात 645.07 अरब अमरीकी डॉलर तक पहुंच गया, जो पिछले वर्ष की इसी अवधि की तुलना में 15.26 प्रतिशत की वृद्धि दर्ज करता है।",
+            "अप्रैल-नवंबर 2026-27 के दौरान इलेक्ट्रॉनिक सामानों का निर्यात पिछले वर्ष के 31.09 अरब अमरीकी डॉलर से 46.57 प्रतिशत बढ़कर 45.59 अरब अमरीकी डॉलर हो गया।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What was India's total export value in the financial year 2025-26?",
+              "options": [
+                "645.07 billion US dollars",
+                "862.8 billion US dollars",
+                "441.5 billion US dollars",
+                "421.3 billion US dollars"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "वित्त वर्ष 2025-26 में भारत का कुल निर्यात मूल्य कितना था?",
+              "options": [
+                "645.07 अरब अमरीकी डॉलर",
+                "862.8 अरब अमरीकी डॉलर",
+                "441.5 अरब अमरीकी डॉलर",
+                "421.3 अरब अमरीकी डॉलर"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Union Home Minister Lays Foundation Stone for New Building of Gujarat Arts and Science College in Ahmedabad",
+          "right": "2026-12-27",
+          "left": "National",
+          "right_hi": "27 दिसंबर 2026",
+          "heading_hi": "केंद्रीय गृह मंत्री ने अहमदाबाद में गुजरात आर्ट्स एंड साइंस कॉलेज के नए भवन का शिलान्यास किया",
+          "left_hi": "राष्ट्रीय"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Union Home and Cooperation Minister Amit Shah laid the foundation stone for the under-construction building of Gujarat Arts and Science College in Ahmedabad.",
+            "The historical college is associated with the freedom struggle, Simon Commission protests, Quit India movement, Salt Satyagraha, and Mahagujarat movement.",
+            "Mahatma Gandhi urged youth to abandon British colleges from this very institution, and Sardar Vallabhbhai Patel held multiple meetings here to rouse youth for independence.",
+            "Notable alumni of the college include G. V. Mavalankar, Balwantrai Mehta, martyr Veer Vinod Kinariwala, Vikram Sarabhai, and Jnanpith awardee Umashankar Joshi.",
+            "Under the leadership of the Prime Minister, the national education budget has been raised from Rs 66,000 crore to Rs 1,39,000 crore."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "केंद्रीय गृह मंत्री ने अहमदाबाद में गुजरात आर्ट्स एंड साइंस कॉलेज के नए भवन का शिलान्यास किया"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "केंद्रीय गृह एवं सहकारिता मंत्री अमित शाह ने अहमदाबाद में गुजरात आर्ट्स एंड साइंस कॉलेज के नवनिर्माणाधीन भवन का शिलान्यास किया।",
+            "इस ऐतिहासिक कॉलेज का संबंध स्वतंत्रता आंदोलन, साइमन कमीशन के विरोध, भारत छोड़ो आंदोलन, नमक सत्याग्रह और महागुजरात आंदोलन से रहा है।",
+            "इसी संस्थान से महात्मा गांधी ने युवाओं से अंग्रेजों के कॉलेज छोड़ने का आह्वान किया था और सरदार वल्लभभाई पटेल ने स्वतंत्रता के लिए युवाओं को जागृत करने हेतु कई बैठकें की थीं।",
+            "जी वी मावलंकर, बलवंतराय मेहता, शहीद वीर विनोद किनारीवाला, विक्रम साराभाई और ज्ञानपीठ विजेता उमाशंकर जोशी इस कॉलेज के प्रसिद्ध छात्र रहे हैं।",
+            "प्रधानमंत्री के नेतृत्व में देश का शिक्षा बजट 66 हजार करोड़ रुपये से बढ़ाकर 1 लाख 39 हजार करोड़ रुपये कर दिया गया है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Who among the following prominent personalities was an alumnus of Gujarat Arts and Science College?",
+              "options": [
+                "Dr. Vikram Sarabhai",
+                "Dr. B. R. Ambedkar",
+                "Subhas Chandra Bose",
+                "Rabindranath Tagore"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "निम्नलिखित में से कौन सी प्रसिद्ध हस्ती गुजरात आर्ट्स एंड साइंस कॉलेज की छात्र रही थी?",
+              "options": [
+                "डॉ. विक्रम साराभाई",
+                "डॉ. बी. आर. अम्बेडकर",
+                "सुभाष चंद्र बोस",
+                "रवींद्रनाथ टैगोर"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Insights Weekly Essay Challenges 2026 Week 49 Announced",
+          "right": "2026-12-27",
+          "left": "National",
+          "right_hi": "27 दिसंबर 2026",
+          "heading_hi": "इंसाइट्स साप्ताहिक निबंध चुनौतियाँ 2026 सप्ताह 49 की घोषणा",
+          "left_hi": "राष्ट्रीय"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The weekly essay challenge for week 49 of 2026 was released on December 27, 2026.",
+            "Participants are required to compose an essay ranging between 1000 to 1200 words.",
+            "The given topic for this week's writing task is Wisdom is the supreme part of happiness."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "इंसाइट्स साप्ताहिक निबंध चुनौतियाँ 2026 सप्ताह 49 की घोषणा"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "वर्ष 2026 के सप्ताह 49 के लिए साप्ताहिक निबंध चुनौती 27 दिसंबर 2026 को जारी की गई थी।",
+            "प्रतिभागियों को 1000 से 1200 शब्दों के बीच का निबंध लिखना आवश्यक है।",
+            "इस सप्ताह के लेखन कार्य के लिए दिया गया विषय 'Wisdom is the supreme part of happiness' है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the word count range specified for the essay challenge in week 49 of 2026?",
+              "options": [
+                "500-800 words",
+                "800-1000 words",
+                "1000-1200 words",
+                "1200-1500 words"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "वर्ष 2026 के सप्ताह 49 में निबंध चुनौती के लिए निर्धारित शब्द सीमा कितनी है?",
+              "options": [
+                "500-800 शब्द",
+                "800-1000 शब्द",
+                "1000-1200 शब्द",
+                "1200-1500 शब्द"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Understanding Industrial Districts and Manufacturing Specialisation",
+          "right": "2026-12-27",
+          "left": "National",
+          "right_hi": "27 दिसंबर 2026",
+          "heading_hi": "औद्योगिक जिलों और विनिर्माण विशेषज्ञता को समझना",
+          "left_hi": "राष्ट्रीय"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Industrial districts represent geographical concentrations of interconnected small and medium enterprises that foster manufacturing specialisation.",
+            "Alfred Marshall's theoretical framework highlights how spatial concentration generates agglomeration economies and functional interdependence among firms.",
+            "These clusters facilitate regional manufacturing capabilities through specialised labour pooling, robust industrial linkages, knowledge spillovers, and shared infrastructure."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "औद्योगिक जिलों और विनिर्माण विशेषज्ञता को समझना"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "औद्योगिक जिले परस्पर जुड़े छोटे और मध्यम उद्यमों के भौगोलिक संकेंद्रण का प्रतिनिधित्व करते हैं जो विनिर्माण विशेषज्ञता को बढ़ावा देते हैं।",
+            "अल्फ्रेड मार्शल का सैद्धांतिक ढांचा इस बात पर प्रकाश डालता है कि स्थानिक संकेंद्रण फर्मों के बीच समूहन अर्थव्यवस्थाओं और कार्यात्मक अंतर्निर्भरता को कैसे उत्पन्न करता है।",
+            "ये क्लस्टर विशेष श्रम समूहन, मजबूत औद्योगिक संबंधों, ज्ञान प्रसार और साझा बुनियादी ढांचा के माध्यम से क्षेत्रीय विनिर्माण क्षमताओं को सुगम बनाते हैं।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Whose theoretical framework is associated with the concept of industrial districts and specialised firms?",
+              "options": [
+                "Alfred Marshall",
+                "Adam Smith",
+                "David Ricardo",
+                "John Maynard Keynes"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "औद्योगिक जिलों और विशेषीकृत फर्मों की अवधारणा किस विद्वान के सैद्धांतिक ढांचे से जुड़ी है?",
+              "options": [
+                "अल्फ्रेड मार्शल",
+                "एडम स्मिथ",
+                "डेविड रिकार्डो",
+                "जॉन मेनार्ड कीन्स"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Architectural Marvels and Cultural Role of Traditional Indian Stepwells",
+          "right": "2026-12-27",
+          "left": "National",
+          "right_hi": "27 दिसंबर 2026",
+          "heading_hi": "पारंपरिक भारतीय सीढ़ीनुमा कुओं की स्थापत्य कला और सांस्कृतिक महत्व",
+          "left_hi": "राष्ट्रीय"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Traditional Indian stepwells, known as baolis, vavs, or bawdis, serve as prime examples of indigenous hydraulic engineering and architectural brilliance, primarily found in western and northern India.",
+            "Their structural features include subterranean staircases reaching water reservoirs, multi-storeyed pavilions with pillared corridors, intricate sculptural ornamentation, climate-responsive subterranean designs, and architectural syncretism.",
+            "Beyond water storage, stepwells held immense socio-cultural significance, acting as community gathering spots, social interaction hubs, and spiritually revered spaces linked to purity.",
+            "Recent controversies regarding metro construction near Bhopal’s historic Bada Bagh royal cemetery and its baoli have brought the conservation of these heritage structures into the spotlight."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "पारंपरिक भारतीय सीढ़ीनुमा कुओं की स्थापत्य कला और सांस्कृतिक महत्व"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "पारंपरिक भारतीय सीढ़ीनुमा कुएं, जिन्हें बावली, वाव या बावड़ी कहा जाता है, स्वदेशी जल प्रबंधन और स्थापत्य उत्कृष्टता के उत्कृष्ट उदाहरण हैं, जो मुख्य रूप से पश्चिमी और उत्तरी भारत में पाए जाते हैं।",
+            "इनकी संरचनात्मक विशेषताओं में पानी के भंडारों तक ले जाने वाली भूमिगत सीढ़ियां, स्तंभित गलियारों वाले बहुमंजिला मंडप, जटिल नक्काशीदार सजावट, जलवायु-अनुकूल भूमिगत डिजाइन और स्थापत्य समन्वय शामिल हैं।",
+            "जल संग्रहण के अलावा, सीढ़ीनुमा कुओं का अत्यधिक सामाजिक-सांस्कृतिक महत्व था, जो सामुदायिक मिलन स्थल, सामाजिक मेल-मिलाप के केंद्र और पवित्रता से जुड़े आध्यात्मिक स्थान के रूप में कार्य करते थे।",
+            "भोपाल के ऐतिहासिक बड़ा बाग शाही कब्रिस्तान और उसकी बावड़ी के पास मेट्रो निर्माण को लेकर हालिया विवाद ने इन विरासत संरचनाओं के संरक्षण को चर्चा में ला दिया है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "When was the Rani ki Vav in Patan designated as a UNESCO World Heritage Site?",
+              "options": [
+                "2011",
+                "2014",
+                "2016",
+                "2019"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "पाटन स्थित रानी की वाव को यूनेस्को विश्व धरोहर स्थल के रूप में कब नामित किया गया था?",
+              "options": [
+                "2011",
+                "2014",
+                "2016",
+                "2019"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ],
       [
         {
           "type": "heading",
           "heading": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
           "right": "2026-12-26",
-          "left": "National"
+          "left": "National",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "26 दिसंबर 2026 के लिए पर्यावरण पर दैनिक यूपीएससी स्टैटिक क्विज की घोषणा",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -153,7 +722,10 @@
           "type": "heading",
           "heading": "India's Approach to Global Influence Through Soft, Hard, and Smart Power",
           "right": "2026-12-26",
-          "left": "International"
+          "left": "International",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "सॉफ्ट, हार्ड और स्मार्ट पावर के माध्यम से वैश्विक प्रभाव के लिए भारत का दृष्टिकोण",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -221,7 +793,10 @@
           "type": "heading",
           "heading": "Capital Goods: The Power of India's Industrial Progress",
           "right": "2026-12-26",
-          "left": "Economy"
+          "left": "Economy",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "पूंजीगत वस्तुएं: भारत की औद्योगिक प्रगति की शक्ति",
+          "left_hi": "अर्थव्यवस्था"
         },
         {
           "type": "bullets",
@@ -268,7 +843,10 @@
           "type": "heading",
           "heading": "BIS introduces new standard IS 20326:2026 for children's plastic tableware and cutlery",
           "right": "2026-12-26",
-          "left": "National"
+          "left": "National",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "बीआईएस ने बच्चों के प्लास्टिक के खाने-पीने के बर्तनों के लिए नया मानक आईएस 20326:2026 पेश किया",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -315,7 +893,10 @@
           "type": "heading",
           "heading": "Union Home Minister Pays Tribute to Former Prime Minister Atal Bihari Vajpayee on His Jayanti",
           "right": "2026-12-26",
-          "left": "National"
+          "left": "National",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "केन्द्रीय गृह मंत्री ने पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती पर उन्हें श्रद्धांजलि अर्पित की",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -360,7 +941,10 @@
           "type": "heading",
           "heading": "India Launches 'One Pensioner, One Portal' Initiative for Pension Reforms",
           "right": "2026-12-26",
-          "left": "National"
+          "left": "National",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "भारत ने पेंशन सुधारों के लिए 'एक पेंशनभोगी, एक पोर्टल' पहल शुरू की",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -407,7 +991,10 @@
           "type": "heading",
           "heading": "InsightsIAS Launches QUED for UPSC Prelims Preparation",
           "right": "2026-12-26",
-          "left": "National"
+          "left": "National",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "InsightsIAS ने यूपीएससी प्रारंभिक परीक्षा की तैयारी के लिए QUED लॉन्च किया",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -452,7 +1039,10 @@
           "type": "heading",
           "heading": "Commercialisation of Medical Education in India: Challenges and Regulatory Framework",
           "right": "2026-12-26",
-          "left": "National"
+          "left": "National",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "भारत में चिकित्सा शिक्षा का व्यावसायीकरण: चुनौतियाँ और नियामक ढांचा",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -501,7 +1091,10 @@
           "type": "heading",
           "heading": "Insights IAS Secure Initiative for UPSC Mains Answer Writing",
           "right": "2026-12-26",
-          "left": "National"
+          "left": "National",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "यूपीएससी मुख्य परीक्षा उत्तर लेखन के लिए इनसाइट्स आईएएस सिक्योर पहल",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -546,7 +1139,10 @@
           "type": "heading",
           "heading": "Ethics of Justice and Victim Suffering",
           "right": "2026-12-26",
-          "left": "National"
+          "left": "National",
+          "right_hi": "26 दिसंबर 2026",
+          "heading_hi": "न्याय और पीड़ित की पीड़ा की नैतिकता",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -591,7 +1187,10 @@
           "type": "heading",
           "heading": "Azim Premji Named for Indira Gandhi Peace Prize 2026",
           "right": "2026-12-25",
-          "left": "Awards"
+          "left": "Awards",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "अजीम प्रेमजी इंदिरा गांधी शांति पुरस्कार 2026 के लिए चयनित",
+          "left_hi": "पुरस्कार"
         },
         {
           "type": "bullets",
@@ -653,7 +1252,10 @@
           "type": "heading",
           "heading": "US Imposes 100% Tariff on Anthracite Coal Imports",
           "right": "2026-12-25",
-          "left": "International"
+          "left": "International",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "US ने एंथ्रेसाइट कोयला आयात पर 100% टैरिफ लगाया",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -715,7 +1317,10 @@
           "type": "heading",
           "heading": "Justice Shalinder Kaur Appointed Chairperson of Mediation Council of India",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "न्यायमूर्ति शलिंदर कौर को भारतीय मध्यस्थता परिषद का अध्यक्ष नियुक्त किया गया",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -777,7 +1382,10 @@
           "type": "heading",
           "heading": "Uttar Pradesh Government Introduces Bijli Bill Samadhan Yojana 2026-27",
           "right": "2026-12-25",
-          "left": "State"
+          "left": "State",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "उत्तर प्रदेश सरकार ने बिजली बिल समाधान योजना 2026-27 की शुरुआत की",
+          "left_hi": "राज्य"
         },
         {
           "type": "bullets",
@@ -841,7 +1449,10 @@
           "type": "heading",
           "heading": "India to Host the 27th WTTC Global Summit in 2027",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "भारत 2027 में 27वें डब्ल्यूटीटीसी वैश्विक शिखर सम्मेलन की मेजबानी करेगा",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -903,7 +1514,10 @@
           "type": "heading",
           "heading": "Nagaland Table RIIN Bill 2026 to Track Indigenous Inhabitants",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "नागालैंड ने स्वदेशी निवासियों की पहचान के लिए RIIN विधेयक 2026 पेश किया",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -967,7 +1581,10 @@
           "type": "heading",
           "heading": "Ethephon and Artificial Fruit Ripening Face Regulatory Scrutiny in India",
           "right": "2026-12-25",
-          "left": "Science"
+          "left": "Science",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "भारत में एथेफॉन और कृत्रिम फल पकाने की प्रक्रिया विनियामक जांच के दायरे में",
+          "left_hi": "विज्ञान"
         },
         {
           "type": "bullets",
@@ -1029,7 +1646,10 @@
           "type": "heading",
           "heading": "Technology Development Board Backs 23 New Projects Under RDI Scheme",
           "right": "2026-12-25",
-          "left": "Science"
+          "left": "Science",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "प्रौद्योगिकी विकास बोर्ड ने आरडीआई योजना के तहत 23 नई परियोजनाओं को समर्थन दिया",
+          "left_hi": "विज्ञान"
         },
         {
           "type": "bullets",
@@ -1093,7 +1713,10 @@
           "type": "heading",
           "heading": "Tributes Paid to Pandit Madan Mohan Malaviya on 165th Birth Anniversary",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "पंडित मदन मोहन मालवीय की 165वीं जयंती पर श्रद्धांजलि अर्पित की गई",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1157,7 +1780,10 @@
           "type": "heading",
           "heading": "Nagauri Paan Methi Earns Geographical Indication Tag",
           "right": "2026-12-25",
-          "left": "Agriculture"
+          "left": "Agriculture",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "नागौर पान मेथी को मिला जीआई टैग",
+          "left_hi": "Agriculture"
         },
         {
           "type": "bullets",
@@ -1221,7 +1847,10 @@
           "type": "heading",
           "heading": "NITI Aayog Suggests Infrastructure Status for Dredgers to Boost Maritime Sector",
           "right": "2026-12-25",
-          "left": "Economy"
+          "left": "Economy",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "नीति आयोग ने समुद्री क्षेत्र को बढ़ावा देने के लिए ड्रेजरों को बुनियादी ढांचा का दर्जा देने का सुझाव दिया",
+          "left_hi": "अर्थव्यवस्था"
         },
         {
           "type": "bullets",
@@ -1285,7 +1914,10 @@
           "type": "heading",
           "heading": "State of Marginal Farmers Report 2026 Spotlights Women's Agrarian Struggles",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "सीमांत किसान रिपोर्ट 2026 महिलाओं के कृषि संघर्षों को उजागर करती है",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1349,7 +1981,10 @@
           "type": "heading",
           "heading": "National Observances on the Birth Anniversaries of Former Indian Prime Ministers",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "भारत के पूर्व प्रधानमंत्रियों की जन्म जयंती पर राष्ट्रीय दिवस",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1415,7 +2050,10 @@
           "type": "heading",
           "heading": "State Ratification Under Article 368(2) of the Indian Constitution",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "भारतीय संविधान के अनुच्छेद 368(2) के तहत राज्यों का अनुसमर्थन",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1477,7 +2115,10 @@
           "type": "heading",
           "heading": "Evolution of Lok Sabha Maximum Capacity Through Constitutional Amendments and Legislation",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "संवैधानिक संशोधनों और विधानों के माध्यम से लोकसभा की अधिकतम क्षमता का विकास",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1539,7 +2180,10 @@
           "type": "heading",
           "heading": "Constitution (107th Amendment) Act, 2026 Enacted for Women's Reservation",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "महिला आरक्षण के लिए संविधान (107वां संशोधन) अधिनियम, 2026 लागू",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1601,7 +2245,10 @@
           "type": "heading",
           "heading": "Ministry of Rural Development Grants 50 Extra Employment Days for Drought-Hit Regions Under VB-G RAM G",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "ग्रामीण विकास मंत्रालय ने वीबी-जी आरएएम जी के तहत सूखा प्रभावित क्षेत्रों के लिए 50 अतिरिक्त रोजगार दिवस मंजूर किए",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1665,7 +2312,10 @@
           "type": "heading",
           "heading": "DRDO Conducts Successful Deep-Dive Trials of HEAUV in Arabian Sea",
           "right": "2026-12-25",
-          "left": "Science"
+          "left": "Science",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "DRDO ने अरब सागर में HEAUV के सफल गहरे समुद्र परीक्षण किए",
+          "left_hi": "विज्ञान"
         },
         {
           "type": "bullets",
@@ -1727,7 +2377,10 @@
           "type": "heading",
           "heading": "Observing the 165th Birth Anniversary of Pandit Madan Mohan Malaviya",
           "right": "2026-12-25",
-          "left": "National"
+          "left": "National",
+          "right_hi": "25 दिसंबर 2026",
+          "heading_hi": "पंडित मदन मोहन मालवीय की 165वीं जयंती का अवलोकन",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1789,7 +2442,10 @@
           "type": "heading",
           "heading": "Insights Weekly Essay Challenges 2026",
           "right": "2026-12-20",
-          "left": "National"
+          "left": "National",
+          "right_hi": "20 दिसंबर 2026",
+          "heading_hi": "इंसाइट्स साप्ताहिक निबंध चुनौतियाँ 2026",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1836,7 +2492,10 @@
           "type": "heading",
           "heading": "Analysis of Evolving Dynamics Among the United States, China, and Russia",
           "right": "2026-12",
-          "left": "International"
+          "left": "International",
+          "right_hi": "दिसंबर 2026",
+          "heading_hi": "संयुक्त राज्य अमेरिका, चीन और रूस के बीच बदलते संबंधों का विश्लेषण",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1896,7 +2555,10 @@
           "type": "heading",
           "heading": "Examining the Role of the UN General Assembly in Global Security",
           "right": "2026-12",
-          "left": "International"
+          "left": "International",
+          "right_hi": "दिसंबर 2026",
+          "heading_hi": "वैश्विक सुरक्षा में संयुक्त राष्ट्र महासभा की भूमिका का परीक्षण",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -1954,7 +2616,10 @@
           "type": "heading",
           "heading": "Karnataka Becomes First State to Set Up Directorate of Consumer Affairs",
           "right": "2026-12",
-          "left": "State"
+          "left": "State",
+          "right_hi": "दिसंबर 2026",
+          "heading_hi": "कर्नाटक उपभोक्ता मामलों के निदेशालय की स्थापना करने वाला देश का पहला राज्य बना",
+          "left_hi": "राज्य"
         },
         {
           "type": "bullets",
@@ -2001,7 +2666,10 @@
           "type": "heading",
           "heading": "6th National Conference of Chief Secretaries 2026",
           "right": "2026-12",
-          "left": "National"
+          "left": "National",
+          "right_hi": "दिसंबर 2026",
+          "heading_hi": "छठा राष्ट्रीय मुख्य सचिव सम्मेलन 2026",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2048,7 +2716,10 @@
           "type": "heading",
           "heading": "Udham Singh Birth Anniversary 2026",
           "right": "2026-12",
-          "left": "National"
+          "left": "National",
+          "right_hi": "दिसंबर 2026",
+          "heading_hi": "उधम सिंह जयंती 2026",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2095,7 +2766,10 @@
           "type": "heading",
           "heading": "Veer Bal Diwas 2026",
           "right": "2026-12",
-          "left": "National"
+          "left": "National",
+          "right_hi": "दिसंबर 2026",
+          "heading_hi": "वीर बाल दिवस 2026",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2142,7 +2816,10 @@
           "type": "heading",
           "heading": "Significance of Grasslands as Distinct Ecosystems",
           "right": "2026-12",
-          "left": "Science"
+          "left": "Science",
+          "right_hi": "दिसंबर 2026",
+          "heading_hi": "एक अलग पारिस्थितिक तंत्र के रूप में घास के मैदानों का महत्व",
+          "left_hi": "विज्ञान"
         },
         {
           "type": "bullets",
@@ -2185,7 +2862,10 @@
           "type": "heading",
           "heading": "Energy Flow in Ecosystems",
           "right": "2026-12",
-          "left": "Science"
+          "left": "Science",
+          "right_hi": "दिसंबर 2026",
+          "heading_hi": "पारिस्थितिकी तंत्र में ऊर्जा प्रवाह",
+          "left_hi": "विज्ञान"
         },
         {
           "type": "bullets",
@@ -2230,7 +2910,10 @@
           "type": "heading",
           "heading": "India's Airport Infrastructure as a Global Aviation Hub",
           "right": "2026-12",
-          "left": "Economy"
+          "left": "Economy",
+          "right_hi": "दिसंबर 2026",
+          "heading_hi": "वैश्विक विमानन केंद्र के रूप में भारत का हवाई अड्डा बुनियादी ढांचा",
+          "left_hi": "अर्थव्यवस्था"
         },
         {
           "type": "bullets",
@@ -2275,6 +2958,7 @@
   {
     "years": "2026",
     "months": "November",
+    "months_hi": "नवंबर",
     "link": "",
     "content_link": "",
     "massageLink": "",
@@ -2328,13 +3012,66 @@
       "State",
       "National"
     ],
+    "title_hi": [
+      "वित्त वर्ष 2026-27 की दूसरी तिमाही में भारत की जीडीपी वृद्धि दर 7.9 प्रतिशत दर्ज की गई",
+      "अंतर्राष्ट्रीय जगुआर दिवस 2026: संरक्षण और जागरूकता",
+      "पुर्तगाल बैठक में ICCAT ने शार्क संरक्षण नियमों को मजबूत किया",
+      "शांति अधिनियम के तहत मध्य प्रदेश में देश के पहले परमाणु संयंत्र के लिए भूमि अधिग्रहण शुरू",
+      "गुजरात ने डच तकनीकी साझेदारी के साथ विशाल कल्पसर मेगाप्रोजेक्ट को फिर से शुरू किया",
+      "पीएम ने डॉ. भूपेन हजारीका की जन्म शताब्दी के समापन समारोह में हिस्सा लिया",
+      "ईपीएफओ मंडप ने 45वें भारत अंतर्राष्ट्रीय व्यापार मेले 2026 में कांस्य पदक जीता",
+      "Prix Versailles 2026 के लिए सात ट्रेन स्टेशनों को नामित किया गया",
+      "स्पेन आम चुनाव 2026",
+      "RBI ने SBI म्यूचुअल फंड को साउथ इंडियन बैंक में 9.99% तक हिस्सेदारी हासिल करने की मंजूरी दी",
+      "सिंगापुर का चांगी एयरपोर्ट 2027 के लिए दुनिया का सर्वश्रेष्ठ हवाई अड्डा घोषित",
+      "वाराणसी ने NACO के तहत 'सुरक्षित' वर्गीकरण प्राप्त किया",
+      "हॉर्नबिल महोत्सव 2026",
+      "भारत ने 2026 महिला एशियाई चैंपियंस ट्रॉफी जीती",
+      "इटली ने 2026 में डेविस कप का खिताब बरकरार रखा",
+      "57वां भारतीय अंतरराष्ट्रीय फिल्म महोत्सव (IFFI) 2026",
+      "संदीप सरकार केंद्रीय सतर्कता आयोग के सचिव नियुक्त",
+      "भारत के पार-सीमा नदी जल साझाकरण के दृष्टिकोण का विकास",
+      "सिविल सेवा परीक्षा के लिए करंट अफेयर्स क्विज़",
+      "दक्षिण एशियाई क्षेत्रीयता और सार्क का पुनरुद्धार",
+      "भारत में न्यायालय की अवमानना",
+      "हम्पी के स्टोन चैरियट का डिजिटल पुनर्निर्माण",
+      "भारत में महिलाओं के खिलाफ साइबर अपराध और डीपफेक दुरुपयोग"
+    ],
+    "subtitle_hi": [
+      "अर्थव्यवस्था",
+      "अंतर्राष्ट्रीय",
+      "अंतर्राष्ट्रीय",
+      "विज्ञान",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "अंतर्राष्ट्रीय",
+      "अंतर्राष्ट्रीय",
+      "अर्थव्यवस्था",
+      "अंतर्राष्ट्रीय",
+      "राज्य",
+      "राज्य",
+      "खेल",
+      "खेल",
+      "पुरस्कार",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "राष्ट्रीय",
+      "अंतर्राष्ट्रीय",
+      "राष्ट्रीय",
+      "राज्य",
+      "राष्ट्रीय"
+    ],
     "content": [
       [
         {
           "type": "heading",
           "heading": "India Records 7.9 Percent GDP Growth in Q2 of FY 2026-27",
           "right": "2026-11",
-          "left": "Economy"
+          "left": "Economy",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "वित्त वर्ष 2026-27 की दूसरी तिमाही में भारत की जीडीपी वृद्धि दर 7.9 प्रतिशत दर्ज की गई",
+          "left_hi": "अर्थव्यवस्था"
         },
         {
           "type": "bullets",
@@ -2398,7 +3135,10 @@
           "type": "heading",
           "heading": "International Jaguar Day 2026: Protection and Awareness",
           "right": "2026-11",
-          "left": "International"
+          "left": "International",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "अंतर्राष्ट्रीय जगुआर दिवस 2026: संरक्षण और जागरूकता",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2460,7 +3200,10 @@
           "type": "heading",
           "heading": "ICCAT Fortifies Shark Protection Regulations in Portugal Assembly",
           "right": "2026-11",
-          "left": "International"
+          "left": "International",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "पुर्तगाल बैठक में ICCAT ने शार्क संरक्षण नियमों को मजबूत किया",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2522,7 +3265,10 @@
           "type": "heading",
           "heading": "India Initiates Land Acquisition for First Nuclear Plant Under SHANTI Act in Madhya Pradesh",
           "right": "2026-11",
-          "left": "Science"
+          "left": "Science",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "शांति अधिनियम के तहत मध्य प्रदेश में देश के पहले परमाणु संयंत्र के लिए भूमि अधिग्रहण शुरू",
+          "left_hi": "विज्ञान"
         },
         {
           "type": "bullets",
@@ -2584,7 +3330,10 @@
           "type": "heading",
           "heading": "Gujarat Revives Massive Kalpasar Megaproject with Dutch Technical Partnership",
           "right": "2026-11",
-          "left": "National"
+          "left": "National",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "गुजरात ने डच तकनीकी साझेदारी के साथ विशाल कल्पसर मेगाप्रोजेक्ट को फिर से शुरू किया",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2648,7 +3397,10 @@
           "type": "heading",
           "heading": "PM Attends Closing Event of Dr. Bhupen Hazarika Birth Centenary",
           "right": "2026-11",
-          "left": "National"
+          "left": "National",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "पीएम ने डॉ. भूपेन हजारीका की जन्म शताब्दी के समापन समारोह में हिस्सा लिया",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2712,7 +3464,10 @@
           "type": "heading",
           "heading": "EPFO Pavilion Bags Bronze at 45th India International Trade Fair 2026",
           "right": "2026-11",
-          "left": "National"
+          "left": "National",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "ईपीएफओ मंडप ने 45वें भारत अंतर्राष्ट्रीय व्यापार मेले 2026 में कांस्य पदक जीता",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2774,7 +3529,10 @@
           "type": "heading",
           "heading": "Seven Train Stations Nominated for Prix Versailles 2026",
           "right": "2026-11",
-          "left": "International"
+          "left": "International",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "Prix Versailles 2026 के लिए सात ट्रेन स्टेशनों को नामित किया गया",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2821,7 +3579,10 @@
           "type": "heading",
           "heading": "Spain General Election 2026",
           "right": "2026-11",
-          "left": "International"
+          "left": "International",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "स्पेन आम चुनाव 2026",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2868,7 +3629,10 @@
           "type": "heading",
           "heading": "RBI Approves SBI Mutual Fund to Acquire up to 9.99% Stake in South Indian Bank",
           "right": "2026-11",
-          "left": "Economy"
+          "left": "Economy",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "RBI ने SBI म्यूचुअल फंड को साउथ इंडियन बैंक में 9.99% तक हिस्सेदारी हासिल करने की मंजूरी दी",
+          "left_hi": "अर्थव्यवस्था"
         },
         {
           "type": "bullets",
@@ -2913,7 +3677,10 @@
           "type": "heading",
           "heading": "Singapore Changi Airport Ranks World's Best Airport for 2027",
           "right": "2026-11",
-          "left": "International"
+          "left": "International",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "सिंगापुर का चांगी एयरपोर्ट 2027 के लिए दुनिया का सर्वश्रेष्ठ हवाई अड्डा घोषित",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -2960,7 +3727,10 @@
           "type": "heading",
           "heading": "Varanasi Achieves 'Surakshit' Classification under NACO",
           "right": "2026-11",
-          "left": "State"
+          "left": "State",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "वाराणसी ने NACO के तहत 'सुरक्षित' वर्गीकरण प्राप्त किया",
+          "left_hi": "राज्य"
         },
         {
           "type": "bullets",
@@ -3005,7 +3775,10 @@
           "type": "heading",
           "heading": "Hornbill Festival 2026",
           "right": "2026-11",
-          "left": "State"
+          "left": "State",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "हॉर्नबिल महोत्सव 2026",
+          "left_hi": "राज्य"
         },
         {
           "type": "bullets",
@@ -3052,7 +3825,10 @@
           "type": "heading",
           "heading": "India Wins 2026 Women's Asian Champions Trophy",
           "right": "2026-11",
-          "left": "Sports"
+          "left": "Sports",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "भारत ने 2026 महिला एशियाई चैंपियंस ट्रॉफी जीती",
+          "left_hi": "खेल"
         },
         {
           "type": "bullets",
@@ -3101,7 +3877,10 @@
           "type": "heading",
           "heading": "Italy Retains Davis Cup Crown in 2026",
           "right": "2026-11",
-          "left": "Sports"
+          "left": "Sports",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "इटली ने 2026 में डेविस कप का खिताब बरकरार रखा",
+          "left_hi": "खेल"
         },
         {
           "type": "bullets",
@@ -3148,7 +3927,10 @@
           "type": "heading",
           "heading": "57th International Film Festival of India (IFFI) 2026",
           "right": "2026-11",
-          "left": "Awards"
+          "left": "Awards",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "57वां भारतीय अंतरराष्ट्रीय फिल्म महोत्सव (IFFI) 2026",
+          "left_hi": "पुरस्कार"
         },
         {
           "type": "bullets",
@@ -3197,7 +3979,10 @@
           "type": "heading",
           "heading": "Sandeep Sarkar Appointed as Secretary of Central Vigilance Commission",
           "right": "2026-11",
-          "left": "National"
+          "left": "National",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "संदीप सरकार केंद्रीय सतर्कता आयोग के सचिव नियुक्त",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -3244,7 +4029,10 @@
           "type": "heading",
           "heading": "Evolution of India's Transboundary River Water Sharing",
           "right": "2026-11",
-          "left": "National"
+          "left": "National",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "भारत के पार-सीमा नदी जल साझाकरण के दृष्टिकोण का विकास",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -3291,7 +4079,10 @@
           "type": "heading",
           "heading": "Current Affairs Quiz for Civil Services Exam",
           "right": "2026-11",
-          "left": "National"
+          "left": "National",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "सिविल सेवा परीक्षा के लिए करंट अफेयर्स क्विज़",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -3334,7 +4125,10 @@
           "type": "heading",
           "heading": "Reviving South Asian Regionalism and SAARC",
           "right": "2026-11",
-          "left": "International"
+          "left": "International",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "दक्षिण एशियाई क्षेत्रीयता और सार्क का पुनरुद्धार",
+          "left_hi": "अंतर्राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -3381,7 +4175,10 @@
           "type": "heading",
           "heading": "Contempt of Court in India",
           "right": "2026-11",
-          "left": "National"
+          "left": "National",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "भारत में न्यायालय की अवमानना",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -3430,7 +4227,10 @@
           "type": "heading",
           "heading": "Digital Reconstruction of Hampi Stone Chariot",
           "right": "2026-11",
-          "left": "State"
+          "left": "State",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "हम्पी के स्टोन चैरियट का डिजिटल पुनर्निर्माण",
+          "left_hi": "राज्य"
         },
         {
           "type": "bullets",
@@ -3477,7 +4277,10 @@
           "type": "heading",
           "heading": "Cybercrime and Deepfake Abuse Against Women in India",
           "right": "2026-11",
-          "left": "National"
+          "left": "National",
+          "right_hi": "नवंबर 2026",
+          "heading_hi": "भारत में महिलाओं के खिलाफ साइबर अपराध और डीपफेक दुरुपयोग",
+          "left_hi": "राष्ट्रीय"
         },
         {
           "type": "bullets",
@@ -3515,6 +4318,663 @@
                 "150.5%"
               ],
               "answer": 2
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "years": "2026",
+    "months": "October",
+    "months_hi": "अक्टूबर",
+    "link": "",
+    "content_link": "",
+    "massageLink": "",
+    "title": [
+      "India Observes 151st Birth Anniversary of Sardar Vallabhbhai Patel as National Unity Day",
+      "ISRO Launches NVS-03 Advanced Navigation Satellite",
+      "Christine Lagarde Announces Early Resignation as European Central Bank Head",
+      "Remembering Dr. Homi Jehangir Bhabha on His 117th Birth Anniversary",
+      "Ministry of Labour Forms National Social Security Board for Informal and Platform Labour",
+      "Kerala's Kasaragod to Revive Traditional Surangam Water Tunnels",
+      "India Signs Tripartite MoU with UNESCO to Launch Sports Values Toolkit",
+      "Bhutan Glacial Lake Outburst Flood Triggers Alerts in India",
+      "Debate on Judicial Appointments Rekindled Over Collegium Transparency"
+    ],
+    "subtitle": [
+      "National",
+      "Science",
+      "Economy",
+      "Science",
+      "Economy",
+      "State",
+      "National",
+      "Disaster Management",
+      "National"
+    ],
+    "title_hi": [
+      "भारत ने सरदार वल्लभभाई पटेल की 151वीं जयंती राष्ट्रीय एकता दिवस के रूप में मनाई",
+      "इस्त्रो ने उन्नत नेविगेशन उपग्रह NVS-03 का सफल प्रक्षेपण किया",
+      "क्रिस्टीन लेगार्ड ने यूरोपीय सेंट्रल बैंक के प्रमुख पद से समय से पहले इस्तीफे की घोषणा की",
+      "डॉ. होमी जहांगीर भाभा की 117वीं जयंती पर स्मरण",
+      "श्रम मंत्रालय ने असंगठित और प्लेटफॉर्म श्रमिकों के लिए राष्ट्रीय सामाजिक सुरक्षा बोर्ड का गठन किया",
+      "केरल के कासरगोड में पारंपरिक सुरंगम जल सुरंगों को पुनर्जीवित किया जाएगा",
+      "भारत ने खेल मूल्य टूलकिट लॉन्च करने के लिए यूनेस्को के साथ त्रिपक्षीय समझौता ज्ञापन पर हस्ताक्षर किए",
+      "भूटान की हिमनद झील के फटने से भारत में बाढ़ का अलर्ट जारी",
+      "कॉलेजियम पारदर्शिता पर पूर्व न्यायाधीश की टिप्पणियों के बाद न्यायिक नियुक्तियों पर बहस फिर शुरू"
+    ],
+    "subtitle_hi": [
+      "राष्ट्रीय",
+      "विज्ञान",
+      "अर्थव्यवस्था",
+      "विज्ञान",
+      "अर्थव्यवस्था",
+      "राज्य",
+      "राष्ट्रीय",
+      "Disaster Management",
+      "राष्ट्रीय"
+    ],
+    "content": [
+      [
+        {
+          "type": "heading",
+          "heading": "India Observes 151st Birth Anniversary of Sardar Vallabhbhai Patel as National Unity Day",
+          "right": "2026-10",
+          "left": "National",
+          "right_hi": "अक्टूबर 2026",
+          "heading_hi": "भारत ने सरदार वल्लभभाई पटेल की 151वीं जयंती राष्ट्रीय एकता दिवस के रूप में मनाई",
+          "left_hi": "राष्ट्रीय"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "On October 31, 2026, the nation marked the 151st birth anniversary of Sardar Vallabhbhai Patel, celebrated as Rashtriya Ekta Diwas with main tributes held at the Statue of Unity in Ekta Nagar, Gujarat.",
+            "Born on October 31, 1875, in Nadiad, Gujarat, Patel served as independent India's first Deputy Prime Minister and Home Minister, earning acclaim as the Iron Man of India and the Bismarck of India.",
+            "He played a monumental role in steering the freedom movement through key milestones like the Kheda Satyagraha, Bardoli Satyagraha, and the Quit India Movement.",
+            "Patel successfully orchestrated the territorial and political merger of over 560 princely states into the Indian Union and laid the foundation for the modern All India Services.",
+            "He passed away on December 15, 1950, in Bombay and was posthumously honored with the Bharat Ratna in 1991."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत ने सरदार वल्लभभाई पटेल की 151वीं जयंती राष्ट्रीय एकता दिवस के रूप में मनाई"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "31 अक्टूबर 2026 को देश ने सरदार वल्लभभाई पटेल की 151वीं जयंती राष्ट्रीय एकता दिवस के रूप में मनाई, जिसके तहत मुख्य कार्यक्रम गुजरात के एकता नगर स्थित स्टैचू ऑफ यूनिटी पर आयोजित किया गया।",
+            "31 अक्टूबर 1875 को नडियाद, गुजरात में जन्मे पटेल ने स्वतंत्र भारत के पहले उप प्रधानमंत्री और गृह मंत्री के रूप में कार्य किया, और उन्हें भारत के लौह पुरुष तथा भारत के बिस्मार्क के रूप में जाना जाता है।",
+            "उन्होंने खेड़ा सत्याग्रह, बारडोली सत्याग्रह और भारत छोड़ो आंदोलन जैसे प्रमुख मील के पत्थरों के माध्यम से स्वतंत्रता आंदोलन का नेतृत्व किया।",
+            "पेलट ने 560 से अधिक रियासतों का भारतीय संघ में राजनीतिक और क्षेत्रीय एकीकरण सफलतापूर्वक किया और आधुनिक अखिल भारतीय सेवाओं की नींव रखी।",
+            "15 दिसंबर 1950 को बॉम्बे में उनका निधन हो गया और उन्हें 1991 में मरणोपरांत भारत रत्न से सम्मानित किया गया।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "In which year was Sardar Vallabhbhai Patel posthumously awarded the Bharat Ratna?",
+              "options": [
+                "1950",
+                "1981",
+                "1991",
+                "2001"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "सरदार वल्लभभाई पटेल को मरणोपरांत भारत रत्न किस वर्ष से सम्मानित किया गया था?",
+              "options": [
+                "1950",
+                "1981",
+                "1991",
+                "2001"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "ISRO Launches NVS-03 Advanced Navigation Satellite",
+          "right": "2026-10",
+          "left": "Science",
+          "right_hi": "अक्टूबर 2026",
+          "heading_hi": "इस्त्रो ने उन्नत नेविगेशन उपग्रह NVS-03 का सफल प्रक्षेपण किया",
+          "left_hi": "विज्ञान"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Indian Space Research Organisation launched the 2,250 kg NVS-03 navigation satellite using the GSLV-F18 rocket from Sriharikota on October 30, 2026.",
+            "NVS-03 is the third spacecraft in the second-generation NavIC fleet, designed to function for 12 years.",
+            "The satellite features an indigenous Rubidium atomic clock and includes the civilian L1 frequency band alongside L5 and S bands.",
+            "It delivers Standard Positioning Service for civilians and Restricted Service for defense needs, covering India and 1,500 km beyond its borders."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "इस्त्रो ने उन्नत नेविगेशन उपग्रह NVS-03 का सफल प्रक्षेपण किया"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "भारतीय अंतरिक्ष अनुसंधान संगठन ने 30 अक्टूबर 2026 को श्रीहरिकोटा से GSLV-F18 रॉकेट का उपयोग करके 2,250 किलोग्राम वजनी NVS-03 नेविगेशन उपग्रह लॉन्च किया।",
+            "NVS-03 दूसरी पीढ़ी के NavIC बेड़े का तीसरा अंतरिक्ष यान है, जिसे 12 वर्षों तक संचालित होने के लिए डिजाइन किया गया है।",
+            "इस उपग्रह में स्वदेशी रूबिडियम परमाणु घड़ी है और इसमें L5 और S बैंड के अलावा नागरिक L1 आवृत्ति बैंड भी शामिल है।",
+            "यह भारत और उसकी सीमाओं से 1,500 किमी आगे तक कवर करते हुए नागरिकों के लिए मानक स्थिति सेवा और रक्षा आवश्यकताओं के लिए प्रतिबंधित सेवा प्रदान करता है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is the designed operational mission life of the NVS-03 navigation satellite?",
+              "options": [
+                "10 years",
+                "12 years",
+                "15 years",
+                "20 years"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "NVS-03 नेविगेशन उपग्रह का निर्धारित मिशन परिचालन जीवन कितने वर्षों का है?",
+              "options": [
+                "10 वर्ष",
+                "12 वर्ष",
+                "15 वर्ष",
+                "20 वर्ष"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Christine Lagarde Announces Early Resignation as European Central Bank Head",
+          "right": "2026-10",
+          "left": "Economy",
+          "right_hi": "अक्टूबर 2026",
+          "heading_hi": "क्रिस्टीन लेगार्ड ने यूरोपीय सेंट्रल बैंक के प्रमुख पद से समय से पहले इस्तीफे की घोषणा की",
+          "left_hi": "अर्थव्यवस्था"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "European Central Bank President Christine Lagarde has declared her premature departure, pointing to worries about preserving institutional impartiality on international matters.",
+            "The European Central Bank serves as the official monetary authority for the 20 European Union nations using the euro, with its headquarters situated in Frankfurt am Main, Germany.",
+            "Formed on June 1, 1998, via the Treaty of Amsterdam, the institution gained formal EU status under the Lisbon Treaty in 2009 and expanded its supervisory powers in 2014.",
+            "The main mandate of the bank is keeping price stability in the Eurozone by targeting a symmetrical 2% inflation rate over the medium term.",
+            "Key responsibilities include setting monetary policy, issuing euro banknotes, managing foreign reserves, supervising systemic banks, and overseeing payment systems."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "क्रिस्टीन लेगार्ड ने यूरोपीय सेंट्रल बैंक के प्रमुख पद से समय से पहले इस्तीफे की घोषणा की"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "यूरोपीय सेंट्रल बैंक की अध्यक्ष क्रिस्टीन लेगार्ड ने वैश्विक मामलों पर संस्थागत निष्पक्षता बनाए रखने को लेकर चिंताओं का हवाला देते हुए अपने समय से पहले पद छोड़ने की घोषणा की है।",
+            "यूरोपीय सेंट्रल बैंक यूरो अपनाने वाले 20 यूरोपीय संघ के सदस्य देशों का आधिकारिक केंद्रीय बैंक है, जिसका मुख्यालय जर्मनी के फ्रैंकफर्ट एम मेन में स्थित है।",
+            "एम्स्टर्डम की संधि के तहत 1 जून 1998 को स्थापित, इस संस्थान ने 2009 में लिस्बन संधि के तहत औपचारिक यूरोपीय संघ का दर्जा प्राप्त किया और 2014 में अपनी पर्यवेक्षी शक्तियों का विस्तार किया।",
+            "बैंक का मुख्य उद्देश्य मध्यम अवधि में 2% मुद्रास्फीति लक्ष्य को लक्षित करके यूरोज़ोन में मूल्य स्थिरता बनाए रखना है।",
+            "प्रमुख जिम्मेदारियों में मौद्रिक नीति निर्धारित करना, यूरो बैंकनोट जारी करना, विदेशी भंडार का प्रबंधन करना, प्रणालीगत बैंकों की निगरानी करना और भुगतान प्रणालियों की देखरेख करना शामिल है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Where is the headquarters of the European Central Bank (ECB) located?",
+              "options": [
+                "Paris, France",
+                "Frankfurt am Main, Germany",
+                "Brussels, Belgium",
+                "Berlin, Germany"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "यूरोपीय सेंट्रल बैंक (ECB) का मुख्यालय कहाँ स्थित है?",
+              "options": [
+                "पेरिस, फ्रांस",
+                "फ्रैंकफर्ट एम मेन, जर्मनी",
+                "ब्रसेल्स, बेल्जियम",
+                "बर्लिन, जर्मनी"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Remembering Dr. Homi Jehangir Bhabha on His 117th Birth Anniversary",
+          "right": "2026-10",
+          "left": "Science",
+          "right_hi": "अक्टूबर 2026",
+          "heading_hi": "डॉ. होमी जहांगीर भाभा की 117वीं जयंती पर स्मरण",
+          "left_hi": "विज्ञान"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "October 30, 2026, marks the 117th birth anniversary of Dr. Homi Jehangir Bhabha, recognized as the pioneer of the Indian nuclear program.",
+            "Born on October 30, 1909, he completed his doctorate in 1935 at the University of Cambridge under Ralph H. Fowler.",
+            "His major scientific milestones include Bhabha Scattering, the Cascade Theory of Cosmic Ray Showers, and contributions to meson theory.",
+            "He structured India's Three-Stage Nuclear Power Programme to achieve national energy independence using uranium, plutonium, and domestic thorium reserves.",
+            "He established the Tata Institute of Fundamental Research in 1945 and the Atomic Energy Establishment, Trombay in 1954, which was renamed BARC in 1967.",
+            "He led the commissioning of Apsara in August 1956, marking Asia's first nuclear reactor."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "डॉ. होमी जहांगीर भाभा की 117वीं जयंती पर स्मरण"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "30 अक्टूबर 2026 को भारतीय परमाणु कार्यक्रम के जनक के रूप में सम्मानित डॉ. होमी जहांगीर भाभा की 117वीं जयंती है।",
+            "उनका जन्म 30 अक्टूबर 1909 को हुआ था और उन्होंने 1935 में राल्फ एच. फाउलर के मार्गदर्शन में कैम्ब्रिज विश्वविद्यालय से अपनी डॉक्टरेट पूरी की।",
+            "उनके प्रमुख वैज्ञानिक योगदानों में भाभा स्कैटरिंग, कॉस्मिक रे शोवर की कैस्केड थ्योरी और मेसन सिद्धांत शामिल हैं।",
+            "उन्होंने यूरेनियम, प्लूटोनियम और घरेलू थोरियम भंडार का उपयोग करके राष्ट्रीय ऊर्जा स्वतंत्रता सुनिश्चित करने के लिए भारत के तीन-चरण वाले परमाणु ऊर्जा कार्यक्रम की रूपरेखा तैयार की।",
+            "उन्होंने 1945 में टाटा इंस्टीट्यूट ऑफ फंडामेंटल रिसर्च और 1954 में ट्रॉम्बे में परमाणु ऊर्जा स्थापना की स्थापना की, जिसका नाम 1967 में बदलकर BARC कर दिया गया।",
+            "उन्होंने अगस्त 1956 में एशिया के पहले परमाणु रिएक्टर 'अप्सरा' के चालू होने का नेतृत्व किया।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "In which year was Apsara, Asia's first nuclear reactor, commissioned at Trombay?",
+              "options": [
+                "August 1948",
+                "August 1954",
+                "August 1956",
+                "August 1967"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "ट्रॉम्बे में एशिया के पहले परमाणु रिएक्टर 'अप्सरा' को किस वर्ष चालू किया गया था?",
+              "options": [
+                "अगस्त 1948",
+                "अगस्त 1954",
+                "अगस्त 1956",
+                "अगस्त 1967"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Ministry of Labour Forms National Social Security Board for Informal and Platform Labour",
+          "right": "2026-10",
+          "left": "Economy",
+          "right_hi": "अक्टूबर 2026",
+          "heading_hi": "श्रम मंत्रालय ने असंगठित और प्लेटफॉर्म श्रमिकों के लिए राष्ट्रीय सामाजिक सुरक्षा बोर्ड का गठन किया",
+          "left_hi": "अर्थव्यवस्था"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Ministry of Labour and Employment has formally established the National Social Security Board for Unorganised Workers and Gig and Platform Workers under the Code on Social Security.",
+            "Operated via Section 6 of the Code on Social Security, 2020, the apex body acts as an advisory and monitoring council to shape welfare frameworks for informal and platform staff.",
+            "The board is headed by the Union Minister for Labour and Employment and includes officials from central and state governments, industry bodies, and worker unions.",
+            "The council is mandated to convene a minimum of three times every year.",
+            "Key responsibilities involve proposing welfare policies, guiding central authorities on regulatory enforcement, tracking scheme performance, assessing state registration databases, and supervising fund allocations."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "श्रम मंत्रालय ने असंगठित और प्लेटफॉर्म श्रमिकों के लिए राष्ट्रीय सामाजिक सुरक्षा बोर्ड का गठन किया"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "श्रम एवं रोजगार मंत्रालय ने सामाजिक सुरक्षा संहिता के प्रावधानों के तहत असंगठित कामगारों और गिग एवं प्लेटफॉर्म कामगारों के लिए राष्ट्रीय सामाजिक सुरक्षा बोर्ड के गठन की औपचारिक अधिसूचना जारी की है।",
+            "सामाजिक सुरक्षा संहिता, 2020 की धारा 6 के वैधानिक ढांचे के अंतर्गत शासित यह शीर्ष बोर्ड अनौपचारिक और प्लेटफॉर्म आधारित श्रमिकों के लिए कल्याणकारी प्रणालियों को तैयार करने का कार्य करता है।",
+            "इस बोर्ड की अध्यक्षता केंद्रीय श्रम एवं रोजगार मंत्री करते हैं और इसमें विभिन्न सरकारी प्रतिनिधि, उद्योग जगत के सदस्य तथा श्रमिक संघों के सदस्य शामिल होते हैं।",
+            "बोर्ड को प्रत्येक वर्ष में कम से कम तीन बार बैठक करनी अनिवार्य है।",
+            "इसके प्रमुख कार्यों में कल्याणकारी योजनाओं की सिफारिश करना, कोड के क्रियान्वयन पर सलाह देना, योजनाओं की निगरानी करना, राज्य स्तर के डेटाबेस की समीक्षा करना और कोष के व्यय की देखरेख करना शामिल है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "Under which legal provision was the National Social Security Board for Unorganised Workers and Gig & Platform Workers constituted?",
+              "options": [
+                "Section 6 of the Code on Social Security, 2020",
+                "Section 10 of the Unorganised Workers Social Security Act",
+                "Section 12 of the Labour Welfare Code",
+                "Section 4 of the Employment Standards Act"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "असंगठित कामगारों और गिग एवं प्लेटफॉर्म कामगारों के लिए राष्ट्रीय सामाजिक सुरक्षा बोर्ड का गठन किस कानूनी प्रावधान के तहत किया गया है?",
+              "options": [
+                "सामाजिक सुरक्षा संहिता, 2020 की धारा 6",
+                "असंगठित श्रमिक सामाजिक सुरक्षा अधिनियम की धारा 10",
+                "श्रम कल्याण संहिता की धारा 12",
+                "रोजगार मानक अधिनियम की धारा 4"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Kerala's Kasaragod to Revive Traditional Surangam Water Tunnels",
+          "right": "2026-10",
+          "left": "State",
+          "right_hi": "अक्टूबर 2026",
+          "heading_hi": "केरल के कासरगोड में पारंपरिक सुरंगम जल सुरंगों को पुनर्जीवित किया जाएगा",
+          "left_hi": "राज्य"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Eight grama panchayats located in Kasaragod district, Kerala, are undertaking initiatives to revive ancient Surangam underground water tunnels.",
+            "This indigenous water conservation method involves digging horizontal tunnels into laterite hills to gather naturally seeping groundwater.",
+            "The system relies entirely on gravity to channel water through gently sloping passages, eliminating the need for electricity or mechanical pumps.",
+            "Rainfall during monsoon seasons recharges the laterite formations, which then supply water through the tunnels during dry summer periods.",
+            "This low-cost, community-led technique promotes sustainable water use, mitigates drought, and creates rural employment opportunities."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "केरल के कासरगोड में पारंपरिक सुरंगम जल सुरंगों को पुनर्जीवित किया जाएगा"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "केरल के कासरगोड जिले की आठ ग्राम पंचायतें प्राचीन सुरंगम भूमिगत जल सुरंगों को पुनर्जीवित करने की पहल कर रही हैं।",
+            "इस स्वदेशी जल संरक्षण पद्धति में स्वाभाविक रूप से रिसने वाले भूजल को एकत्र करने के लिए लेटेराइट पहाड़ियों में क्षैतिज सुरंगें खोदी जाती हैं।",
+            "यह प्रणाली पानी को हल्के ढलान वाले रास्तों से ले जाने के लिए पूरी तरह से गुरुत्वाकर्षण पर निर्भर करती है, जिससे बिजली या पंपों की आवश्यकता समाप्त हो जाती है।",
+            "मानसून के दौरान वर्षा लेटेराइट संरचनाओं को फिर से भर देती है, जो बाद में शुष्क गर्मियों के महीनों में सुरंगों के माध्यम से पानी की आपूर्ति करती हैं।",
+            "यह कम लागत वाली, समुदाय-संचित तकनीक टिकाऊ जल उपयोग को बढ़ावा देती है, सूखे का मुकाबला करती है और ग्रामीण रोजगार के अवसर पैदा करती है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "What is a Surangam, which is being revived in the Kasaragod district of Kerala?",
+              "options": [
+                "An indigenous underground water-harvesting system",
+                "A traditional flood control embankment",
+                "An ancient method of gold mining",
+                "A surface rainwater storage reservoir"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "सुरंगम क्या है, जिसे केरल के कासरगोड जिले में पुनर्जीवित किया जा रहा है?",
+              "options": [
+                "एक स्वदेशी भूमिगत जल संचयन प्रणाली",
+                "एक पारंपरिक बाढ़ नियंत्रण तटबंध",
+                "सोने के खनन की एक प्राचीन पद्धति",
+                "एक सतही वर्षा जल भंडारण जलाशय"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "India Signs Tripartite MoU with UNESCO to Launch Sports Values Toolkit",
+          "right": "2026-10",
+          "left": "National",
+          "right_hi": "अक्टूबर 2026",
+          "heading_hi": "भारत ने खेल मूल्य टूलकिट लॉन्च करने के लिए यूनेस्को के साथ त्रिपक्षीय समझौता ज्ञापन पर हस्ताक्षर किए",
+          "left_hi": "राष्ट्रीय"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "The Ministry of Youth Affairs and Sports, Ministry of Education, and UNESCO have partnered to implement the Sports Values in Every Classroom Toolkit for students.",
+            "The educational program aims to foster integrity, fairness, and ethical conduct among school children through interactive tasks and digital content.",
+            "Digital video modules of the toolkit are provided in 13 regional Indian languages to ensure broad accessibility.",
+            "The initiative bridges academic studies with physical education to foster a robust grassroots sporting framework and responsible citizenship."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भारत ने खेल मूल्य टूलकिट लॉन्च करने के लिए यूनेस्को के साथ त्रिपक्षीय समझौता ज्ञापन पर हस्ताक्षर किए"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "युवा मामले और खेल मंत्रालय, शिक्षा मंत्रालय और यूनेस्को ने छात्रों के लिए 'प्रत्येक कक्षा में खेल मूल्य' टूलकिट लागू करने के लिए साझेदारी की है।",
+            "इस शैक्षिक कार्यक्रम का उद्देश्य संवादात्मक कार्यों और डिजिटल सामग्री के माध्यम से स्कूली बच्चों में ईमानदारी, निष्पक्षता और नैतिक आचरण को बढ़ावा देना है।",
+            "व्यापक पहुंच सुनिश्चित करने के लिए टूलकिट के डिजिटल वीडियो मॉड्यूल 13 क्षेत्रीय भारतीय भाषाओं में उपलब्ध कराए गए हैं।",
+            "यह पहल एक मजबूत जमीनी स्तर के खेल ढांचे और जिम्मेदार नागरिकता को बढ़ावा देने के लिए शैक्षणिक अध्ययन को शारीरिक शिक्षा के साथ जोड़ती है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "How many Indian languages are used to provide the digital video modules for the Sports Values in Every Classroom Toolkit?",
+              "options": [
+                "10 Indian languages",
+                "12 Indian languages",
+                "13 Indian languages",
+                "15 Indian languages"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "प्रत्येक कक्षा में खेल मूल्य टूलकिट के लिए डिजिटल वीडियो मॉड्यूल प्रदान करने के लिए कितनी भारतीय भाषाओं का उपयोग किया जाता है?",
+              "options": [
+                "10 भारतीय भाषाएँ",
+                "12 भारतीय भाषाएँ",
+                "13 भारतीय भाषाएँ",
+                "15 भारतीय भाषाएँ"
+              ],
+              "answer": 2
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Bhutan Glacial Lake Outburst Flood Triggers Alerts in India",
+          "right": "2026-10",
+          "left": "Disaster Management",
+          "right_hi": "अक्टूबर 2026",
+          "heading_hi": "भूटान की हिमनद झील के फटने से भारत में बाढ़ का अलर्ट जारी",
+          "left_hi": "Disaster Management"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "A glacial lake outburst flood at Shintaphu Lake in northwestern Bhutan caused sudden flash floods in the Mo Chhu and Sankosh river networks.",
+            "India issued rapid warnings through the Central Water Commission and local authorities across border districts in West Bengal and Assam.",
+            "Glacial Lake Outburst Floods involve the rapid release of water from glacial lakes held back by unstable barriers like moraines.",
+            "The Hindu Kush Himalayas contain over 2,000 mapped glacial lakes, with Bhutan officially identifying 17 as potentially dangerous.",
+            "Proglacial lakes across the Hindu Kush Himalayas have expanded by 30% to 50% over the past three decades due to glacial retreat.",
+            "Flood transit times between the glaciated upper reaches and the downstream Indian plains in Assam and West Bengal range from 6 to 8 hours."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "भूटान की हिमनद झील के फटने से भारत में बाढ़ का अलर्ट जारी"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "उत्तर-पश्चिमी भूटान में शिंतफू झील पर हिमनद झील के फटने से मो छू और संकोश नदी प्रणालियों में अचानक बाढ़ आ गई।",
+            "भारत के केंद्रीय जल आयोग और पश्चिम बंगाल तथा असम के सीमावर्ती जिलों के प्रशासनों ने तत्काल बाढ़ की चेतावनियां जारी कीं।",
+            "हिमनद झील के फटने (GLOF) में मोरेन जैसे अस्थिर प्राकृतिक अवरोधों से घिरी हिमनद झीलों से पानी का अचानक तेज प्रवाह होता है।",
+            "भारतीय हिमालयी क्षेत्र में 2,000 से अधिक हिमनद झीलों का मानचित्रण किया गया है, जिनमें से भूटान ने आधिकारिक तौर पर 17 को संभावित रूप से खतरनाक माना है।",
+            "पिछले तीन दशकों में हिमनदों के पीछे हटने के कारण हिंदू कुश हिमालय क्षेत्र में प्रोग्लेशियल झीलों का क्षेत्रफल 30% से 50% तक बढ़ गया है।",
+            "ऊपरी हिमनद क्षेत्रों और असम तथा पश्चिम बंगाल के निचले भारतीय मैदानी इलाकों के बीच बाढ़ का पारगमन समय 6 से 8 घंटे के बीच है।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "How much have proglacial lakes across the Hindu Kush Himalayas expanded in area over the last three decades?",
+              "options": [
+                "10% to 20%",
+                "30% to 50%",
+                "60% to 80%",
+                "90% to 100%"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "पिछले तीन दशकों में हिंदू कुश हिमालय क्षेत्र में प्रोग्लेशियल झीलों के क्षेत्रफल में कितनी वृद्धि हुई है?",
+              "options": [
+                "10% से 20%",
+                "30% से 50%",
+                "60% से 80%",
+                "90% से 100%"
+              ],
+              "answer": 1
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "heading",
+          "heading": "Debate on Judicial Appointments Rekindled Over Collegium Transparency",
+          "right": "2026-10",
+          "left": "National",
+          "right_hi": "अक्टूबर 2026",
+          "heading_hi": "कॉलेजियम पारदर्शिता पर पूर्व न्यायाधीश की टिप्पणियों के बाद न्यायिक नियुक्तियों पर बहस फिर शुरू",
+          "left_hi": "राष्ट्रीय"
+        },
+        {
+          "type": "bullets",
+          "title": "Key points",
+          "items": [
+            "Former Supreme Court judge Justice Sanjay Kishan Kaul expressed worry regarding reported informal discussions between former CJI D.Y. Chandrachud and the Union Government concerning judicial selections.",
+            "The Collegium System functions as a judge-driven framework for selecting and relocating judges to the apex court and high courts.",
+            "Under Article 124(2) and Article 217(1), the President appoints judges after mandatory consultations specified by the Constitution.",
+            "The Second Judges Case in 1993 interpreted consultation as concurrence, creating the collegium to protect the judiciary from political bias.",
+            "The Supreme Court invalidated the 99th Constitutional Amendment and the National Judicial Appointments Commission in 2015 to protect judicial independence."
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "कॉलेजियम पारदर्शिता पर पूर्व न्यायाधीश की टिप्पणियों के बाद न्यायिक नियुक्तियों पर बहस फिर शुरू"
+        },
+        {
+          "type": "bullets",
+          "title": "मुख्य बिंदु",
+          "items": [
+            "पूर्व सर्वोच्च न्यायालय के न्यायाधीश न्यायमूर्ति संजय किशन कौल ने न्यायिक चयन को लेकर पूर्व सीजेआई डी.वाई. चंद्रचूड़ और केंद्र सरकार के बीच कथित अनौपचारिक चर्चाओं पर चिंता व्यक्त की।",
+            "कॉलेजियम प्रणाली सर्वोच्च न्यायालय और उच्च न्यायालयों के न्यायाधीशों के चयन और स्थानांतरण के लिए एक न्यायाधीश-संचालित ढांचा है।",
+            "अनुच्छेद 124(2) और अनुच्छेद 217(1) के तहत, राष्ट्रपति संविधान द्वारा निर्दिष्ट अनिवार्य परामर्श के बाद न्यायाधीशों की नियुक्ति करता है।",
+            "1993 के दूसरे न्यायाधीश मामले ने परामर्श का अर्थ सहमति के रूप में निकाला, जिससे न्यायपालिका को राजनीतिक पक्षपात से बचाने के लिए कॉलेजियम की स्थापना हुई।",
+            "सर्वोच्च न्यायालय ने न्यायिक स्वतंत्रता की रक्षा के लिए 2015 में 99वें संविधान संशोधन और राष्ट्रीय न्यायिक नियुक्ति आयोग को अमान्य कर दिया था।"
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "In which year did the Supreme Court deliver the Second Judges Case ruling which established the collegium system?",
+              "options": [
+                "1981",
+                "1993",
+                "1998",
+                "2015"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "quiz",
+          "questions": [
+            {
+              "question": "सर्वोच्च न्यायालय ने किस वर्ष दूसरे न्यायाधीश मामले का निर्णय दिया था जिसने कॉलेजियम प्रणाली की स्थापना की?",
+              "options": [
+                "1981",
+                "1993",
+                "1998",
+                "2015"
+              ],
+              "answer": 1
             }
           ]
         }

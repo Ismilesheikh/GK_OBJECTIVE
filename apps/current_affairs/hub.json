@@ -1,20 +1,35 @@
 {
-  "updated": "26 Dec 2026, 12:25",
+  "updated": "27 Dec 2026, 13:27",
+  "updated_hi": "27 दिसंबर 2026, 13:27",
   "daily": [
     {
+      "title": "27 December 2026",
+      "title_hi": "27 दिसंबर 2026",
+      "preview_hi": "मन की बात की 141वीं कड़ी के मुख्य बिंदु",
+      "count": 7,
+      "preview": "Highlights of the 141st Episode of Mann Ki Baat",
+      "link": "bundles/daily/2026-12-27.json"
+    },
+    {
       "title": "26 December 2026",
+      "title_hi": "26 दिसंबर 2026",
+      "preview_hi": "26 दिसंबर 2026 के लिए पर्यावरण पर दैनिक यूपीएससी स्टैटिक क्विज की घोषणा",
       "count": 10,
       "preview": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
       "link": "bundles/daily/2026-12-26.json"
     },
     {
       "title": "25 December 2026",
+      "title_hi": "25 दिसंबर 2026",
+      "preview_hi": "अजीम प्रेमजी इंदिरा गांधी शांति पुरस्कार 2026 के लिए चयनित",
       "count": 19,
       "preview": "Azim Premji Named for Indira Gandhi Peace Prize 2026",
       "link": "bundles/daily/2026-12-25.json"
     },
     {
       "title": "20 December 2026",
+      "title_hi": "20 दिसंबर 2026",
+      "preview_hi": "इंसाइट्स साप्ताहिक निबंध चुनौतियाँ 2026",
       "count": 1,
       "preview": "Insights Weekly Essay Challenges 2026",
       "link": "bundles/daily/2026-12-20.json"
@@ -23,23 +38,69 @@
   "monthly": [
     {
       "title": "December 2026",
-      "count": 39,
-      "preview": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
+      "title_hi": "दिसंबर 2026",
+      "preview_hi": "मन की बात की 141वीं कड़ी के मुख्य बिंदु",
+      "count": 46,
+      "preview": "Highlights of the 141st Episode of Mann Ki Baat",
       "link": "bundles/monthly/2026-12.json"
     },
     {
       "title": "November 2026",
+      "title_hi": "नवंबर 2026",
+      "preview_hi": "वित्त वर्ष 2026-27 की दूसरी तिमाही में भारत की जीडीपी वृद्धि दर 7.9 प्रतिशत दर्ज की गई",
       "count": 23,
       "preview": "India Records 7.9 Percent GDP Growth in Q2 of FY 2026-27",
       "link": "bundles/monthly/2026-11.json"
+    },
+    {
+      "title": "October 2026",
+      "title_hi": "अक्टूबर 2026",
+      "preview_hi": "भारत ने सरदार वल्लभभाई पटेल की 151वीं जयंती राष्ट्रीय एकता दिवस के रूप में मनाई",
+      "count": 9,
+      "preview": "India Observes 151st Birth Anniversary of Sardar Vallabhbhai Patel as National Unity Day",
+      "link": "bundles/monthly/2026-10.json"
+    },
+    {
+      "title": "December 2025",
+      "title_hi": "दिसंबर 2025",
+      "preview_hi": "जाम्बिया में दुनिया की सबसे पुरानी लकड़ी की संरचना की खोज हुई",
+      "count": 21,
+      "preview": "World's Oldest Wooden Structure Discovered in Zambia",
+      "link": "bundles/monthly/2025-12.json"
+    },
+    {
+      "title": "November 2025",
+      "title_hi": "नवंबर 2025",
+      "preview_hi": "24 से 30 नवंबर 2025 के लिए साप्ताहिक करेंट अफेयर्स संकलन",
+      "count": 21,
+      "preview": "Weekly Current Affairs Compilation for November 24 to 30, 2025",
+      "link": "bundles/monthly/2025-11.json"
+    },
+    {
+      "title": "October 2025",
+      "title_hi": "अक्टूबर 2025",
+      "preview_hi": "भारत में छोटे किसानों को सशक्त बनाने के लिए SMART-CROP पहल शुरू की गई",
+      "count": 22,
+      "preview": "SMART-CROP Initiative Launched to Empower Smallholder Farmers in India",
+      "link": "bundles/monthly/2025-10.json"
     }
   ],
   "yearly": [
     {
       "title": "2026",
-      "count": 62,
-      "preview": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
+      "title_hi": "2026",
+      "preview_hi": "मन की बात की 141वीं कड़ी के मुख्य बिंदु",
+      "count": 78,
+      "preview": "Highlights of the 141st Episode of Mann Ki Baat",
       "link": "bundles/yearly/2026.json"
+    },
+    {
+      "title": "2025",
+      "title_hi": "2025",
+      "preview_hi": "जाम्बिया में दुनिया की सबसे पुरानी लकड़ी की संरचना की खोज हुई",
+      "count": 64,
+      "preview": "World's Oldest Wooden Structure Discovered in Zambia",
+      "link": "bundles/yearly/2025.json"
     }
   ]
 }

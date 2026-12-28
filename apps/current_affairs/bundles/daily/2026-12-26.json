@@ -1,5 +1,535 @@
 [
   {
+    "title_en": "India Secures New Geographical Indication Recognitions in 2026",
+    "title_hi": "भारत को 2026 में नए भौगोलिक संकेत (GI) मान्यताएं प्राप्त हुईं",
+    "category": "National",
+    "summary_en": [
+      "India obtained several important Geographical Indication recognitions in 2026 across various sectors including agriculture, handicrafts, textiles, and food items.",
+      "The GI registration process in the country is managed by the Geographical Indications Registry under the Department for Promotion of Industry and Internal Trade.",
+      "Gujarat received GI tags for Unjha Cumin and Unjha Fennel in March 2026, while Ambaji Mohanthal earned its certificate in October 2026.",
+      "Haryana achieved its first GI-recognised fruit with Sirsa Kinnow receiving certification on 28 March 2026.",
+      "Himachal Pradesh successfully secured GI recognition for eight traditional items, spanning wild berries, white maize, and metal art."
+    ],
+    "summary_hi": [
+      "भारत ने कृषि, हस्तशिल्प, वस्त्र और खाद्य पदार्थों जैसे विभिन्न क्षेत्रों में 2026 में कई महत्वपूर्ण भौगोलिक संकेत (जीआई) मान्यताएं प्राप्त कीं।",
+      "देश में जीआई पंजीकरण प्रक्रिया उद्योग और आंतरिक व्यापार संवर्धन विभाग के तहत भौगोलिक संकेत रजिस्ट्री द्वारा प्रबंधित की जाती है।",
+      "गुजरात को मार्च 2026 में ऊंझा जीरा और ऊंझा सौंफ के लिए जीआई टैग मिले, जबकि अंबाजी मोहनथाल ने अक्टूबर 2026 में अपना प्रमाण पत्र अर्जित किया।",
+      "हरियाणा ने 28 मार्च 2026 को सिर सिरसा किन्नू को प्रमाण पत्र मिलने के साथ अपना पहला जीआई-मान्यता प्राप्त फल हासिल किया।",
+      "हिमाचल प्रदेश ने जंगली जामुन, सफेद मक्का और धातु कला सहित आठ पारंपरिक वस्तुओं के लिए सफलतापूर्वक जीआई मान्यता सुरक्षित की।"
+    ],
+    "mcq_question_en": "When was the GI certificate issued for Sirsa Kinnow, marking Haryana's first GI-recognised fruit?",
+    "mcq_options_en": [
+      "March 2026",
+      "28 March 2026",
+      "October 2026",
+      "March 2025"
+    ],
+    "mcq_question_hi": "सिरसा किन्नू के लिए जीआई प्रमाण पत्र कब जारी किया गया था, जो हरियाणा का पहला जीआई-मान्यता प्राप्त फल है?",
+    "mcq_options_hi": [
+      "मार्च 2026",
+      "28 मार्च 2026",
+      "अक्टूबर 2026",
+      "मार्च 2025"
+    ],
+    "mcq_answer": "28 March 2026",
+    "id": "762a460712e43f53",
+    "date": "2026-12-26",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "28 मार्च 2026"
+  },
+  {
+    "title_en": "Delhi Chief Minister Rolls Out Vayo Anand Scheme to Support Elderly Welfare",
+    "title_hi": "दिल्ली की मुख्यमंत्री ने बुजुर्गों के कल्याण के लिए वयो आनंद योजना की शुरुआत की",
+    "category": "State",
+    "summary_en": [
+      "Delhi Chief Minister Rekha Gupta rolled out the Vayo Anand Scheme on 26 December 2026 to foster social connection and active health among senior citizens.",
+      "Managed by the Department of Social Welfare, the programme grants eligible elderly recreation centres ₹2.40 lakh every year, amounting to ₹20,000 per month.",
+      "A government amendment on 21 December 2026 lowered the mandatory senior member count from 200 down to 80 individuals aged 60 and above.",
+      "Centres can utilise the funds for rent, utilities, indoor games, medical camps, furniture, newspapers, and refreshments."
+    ],
+    "summary_hi": [
+      "दिल्ली की मुख्यमंत्री रेखा गुप्ता ने वरिष्ठ नागरिकों में सामाजिक जुड़ाव और सक्रिय स्वास्थ्य को बढ़ावा देने के लिए 26 दिसंबर 2026 को वयो आनंद योजना शुरू की।",
+      "समाज कल्याण विभाग द्वारा प्रबंधित, यह कार्यक्रम पात्र बुजुर्ग मनोरंजन केंद्रों को प्रति वर्ष ₹2.40 लाख का अनुदान देता है, जो प्रति माह ₹20,000 के बराबर है।",
+      "21 दिसंबर 2026 के एक सरकारी संशोधन ने 60 वर्ष और उससे अधिक आयु के वरिष्ठ सदस्यों की अनिवार्य संख्या को 200 से घटाकर 80 कर दिया।",
+      "केंद्र इन फंडों का उपयोग किराए, उपयोगिताओं, इनडोर खेलों, चिकित्सा शिविरों, फर्नीचर, समाचार पत्रों और जलपान के लिए कर सकते हैं।"
+    ],
+    "mcq_question_en": "What is the annual financial assistance provided to eligible recreation centres under the Vayo Anand Scheme?",
+    "mcq_options_en": [
+      "₹1.20 lakh",
+      "₹2.00 lakh",
+      "₹2.40 lakh",
+      "₹3.00 lakh"
+    ],
+    "mcq_question_hi": "वयो आनंद योजना के तहत पात्र मनोरंजन केंद्रों को प्रदान की जाने वाली वार्षिक वित्तीय सहायता कितनी है?",
+    "mcq_options_hi": [
+      "₹1.20 लाख",
+      "₹2.00 लाख",
+      "₹2.40 लाख",
+      "₹3.00 लाख"
+    ],
+    "mcq_answer": "₹2.40 lakh",
+    "id": "7dd5d8283b32d39a",
+    "date": "2026-12-26",
+    "category_hi": "राज्य",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "₹2.40 लाख"
+  },
+  {
+    "title_en": "New Book Analyzes the Rise of Pakistan's Military Leader Asim Munir",
+    "title_hi": "पाकिस्तान के सैन्य नेता आसिम मुनीर के उत्थान पर नई पुस्तक",
+    "category": "International",
+    "summary_en": [
+      "A newly published book examines the ascent of Pakistan's Field Marshal Asim Munir, detailing his grip on domestic politics and foreign policy.",
+      "Authored by former R&AW officer Rana Banerji and published by Juggernaut Books, the 256-page book is priced at ₹799 and released on 14 December 2026.",
+      "The publication traces Munir's journey from military intelligence to becoming Army Chief in November 2022, Field Marshal in May 2025, and Chief of Defence Forces in December 2025.",
+      "It argues that the military confrontation between India and Pakistan in May 2025, following the Pahalgam terror attack, elevated Munir's public profile and solidified his authority."
+    ],
+    "summary_hi": [
+      "एक नई प्रकाशित पुस्तक पाकिस्तान के फील्ड मार्शल आसिम मुनीर के उभार का परीक्षण करती है, जिसमें घरेलू राजनीति और विदेश नीति पर उनकी पकड़ का विवरण दिया गया है।",
+      "पूर्व आरएंडएडब्ल्यू अधिकारी राणा बनर्जी द्वारा लिखित और जुगनोट बुक्स द्वारा प्रकाशित 256 पृष्ठों वाली इस पुस्तक की कीमत ₹799 है और इसे 14 दिसंबर 2026 को जारी किया गया था।",
+      "यह पुस्तक मुनीर के सैन्य खुफिया विभाग से लेकर नवंबर 2022 में सेना प्रमुख, मई 2025 में फील्ड मार्शल और दिसंबर 2025 में चीफ ऑफ डिफेंस फोर्सेस बनने तक के सफर का पता लगाती है।",
+      "इसमें तर्क दिया गया है कि 22 अप्रैल 2025 के पहलगाम आतंकवादी हमले के बाद मई 2025 में भारत और पाकिस्तान के बीच सैन्य टकराव ने मुनीर के सार्वजनिक रसूख को बढ़ाया और उनके अधिकार को मजबूत किया।"
+    ],
+    "mcq_question_en": "Who is the author of the book titled 'Asim Munir’s Power Play: The Rise of Pakistan’s Most Ambitious General'?",
+    "mcq_options_en": [
+      "Imran Khan",
+      "Rana Banerji",
+      "Ayub Khan",
+      "Asim Munir"
+    ],
+    "mcq_question_hi": "'आसिम मुनीर पॉवर प्ले: द राइज ऑफ पाकिस्तान मोस्ट एम्बिशियस जनरल' नामक पुस्तक के लेखक कौन हैं?",
+    "mcq_options_hi": [
+      "इमरान खान",
+      "राणा बनर्जी",
+      "अयूब खान",
+      "आसिम मुनीर"
+    ],
+    "mcq_answer": "Rana Banerji",
+    "id": "275907a0deedfc42",
+    "date": "2026-12-26",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "राणा बनर्जी"
+  },
+  {
+    "title_en": "Bihar Secures GI Tags for Bathua Mango and Malbhog Rice",
+    "title_hi": "बिहार ने बथुआ आम और मलबोग चावल के लिए जीआई टैग हासिल किया",
+    "category": "State",
+    "summary_en": [
+      "Bathua Aam from Samastipur and Malbhog Rice from Bhagalpur were awarded GI tags on December 24, 2026.",
+      "Bihar Agricultural University, Sabour, assisted farmers and producer groups in securing the recognition from the Chennai GI Registry.",
+      "Bathua Aam is a late-season mango ripening between late September and early October, while Malbhog Rice is a traditional aromatic variety used in dishes like kheer and pulao."
+    ],
+    "summary_hi": [
+      "समस्तीपुर के बथुआ आम और भागलपुर के मलबोग चावल को 24 दिसंबर 2026 को जीआई टैग प्रदान किया गया।",
+      "बिहार कृषि विश्वविद्यालय, सबौर ने चेन्नई जीआई रजिस्ट्री से मान्यता प्राप्त करने में किसानों और उत्पादक समूहों की सहायता की।",
+      "बथुआ आम एक देर से पकने वाला आम है जो सितंबर के अंत से अक्टूबर की शुरुआत के बीच पकता है, जबकि मलबोग चावल एक पारंपरिक सुगंधित किस्म है जिसका उपयोग खीर और पुलाव जैसे व्यंजनों में किया जाता है।"
+    ],
+    "mcq_question_en": "When were the GI tags granted to Bathua Aam and Malbhog Rice?",
+    "mcq_options_en": [
+      "24 December 2026",
+      "15 September 2003",
+      "24 December 2024",
+      "15 September 2026"
+    ],
+    "mcq_question_hi": "बथुआ आम और मलबोग चावल को जीआई टैग कब प्रदान किए गए थे?",
+    "mcq_options_hi": [
+      "24 दिसंबर 2026",
+      "15 सितंबर 2003",
+      "24 दिसंबर 2024",
+      "15 सितंबर 2026"
+    ],
+    "mcq_answer": "24 December 2026",
+    "id": "aa51e3e6c2c6a186",
+    "date": "2026-12-26",
+    "category_hi": "राज्य",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "24 दिसंबर 2026"
+  },
+  {
+    "title_en": "India Proposes Cross-Platform Messaging and Portability Rules",
+    "title_hi": "भारत ने क्रॉस-प्लेटफ़ॉर्म मैसेजिंग और पोर्टेबिलिटी नियमों का प्रस्ताव रखा",
+    "category": "Technology",
+    "summary_en": [
+      "The Ministry of Electronics and Information Technology issued a consultation paper on online safety regarding Online Communication Service Providers on 24 December 2026.",
+      "The draft proposes interoperability, allowing users on different applications like WhatsApp and Zoho's Arattai to communicate directly.",
+      "The framework suggests messaging app portability similar to telecom mobile number portability to ease switching between platforms.",
+      "It also introduces measures for user verification, removal of fake profiles, grievance redressal, and cooperation with law enforcement.",
+      "These guidelines are currently open for public feedback until 31 January 2027 and are not yet finalized regulations."
+    ],
+    "summary_hi": [
+      "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय ने 24 दिसंबर 2026 को ऑनलाइन संचार सेवा प्रदाताओं पर ऑनलाइन सुरक्षा पर एक परामर्श पत्र जारी किया।",
+      "प्रस्ताव में इंटरऑपरेबिलिटी का सुझाव दिया गया है, जिससे व्हाट्सएप और ज़ोहो के अट्टाई जैसे विभिन्न अनुप्रयोगों के उपयोगकर्ता सीधे संवाद कर सकें।",
+      "यह ढांचा प्लेटफार्मों के बीच स्विच करना आसान बनाने के लिए दूरसंचार मोबाइल नंबर पोर्टेबिलिटी के समान मैसेजिंग ऐप पोर्टेबिलिटी का सुझाव देता है।",
+      "यह उपयोगकर्ता सत्यापन, फर्जी प्रोफाइल हटाने, शिकायत निवारण और कानून प्रवर्तन के साथ सहयोग के उपाय भी पेश करता है।",
+      "ये दिशा-निर्देश वर्तमान में 31 जनवरी 2027 तक सार्वजनिक प्रतिक्रिया के लिए खुले हैं और अभी तक अंतिम नियम नहीं हैं।"
+    ],
+    "mcq_question_en": "By which date can the public submit comments on the MeitY consultation paper released on 24 December 2026?",
+    "mcq_options_en": [
+      "31 January 2027",
+      "15 January 2027",
+      "28 February 2027",
+      "31 December 2026"
+    ],
+    "mcq_question_hi": "24 दिसंबर 2026 को जारी MeitY परामर्श पत्र पर जनता किस तारीख तक अपनी प्रतिक्रिया भेज सकती है?",
+    "mcq_options_hi": [
+      "31 जनवरी 2027",
+      "15 जनवरी 2027",
+      "28 फरवरी 2027",
+      "31 दिसंबर 2026"
+    ],
+    "mcq_answer": "31 January 2027",
+    "id": "509515451f5c59a0",
+    "date": "2026-12-26",
+    "category_hi": "Technology",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "31 जनवरी 2027"
+  },
+  {
+    "title_en": "Union Cabinet Clears Updated Model Bilateral Investment Treaty 2026",
+    "title_hi": "केंद्रीय मंत्रिमंडल ने अद्यतन मॉडल द्विपक्षीय निवेश संधि 2026 को मंजूरी दी",
+    "category": "National",
+    "summary_en": [
+      "Prime Minister Narendra Modi led the Union Cabinet in approving a revised Model Bilateral Investment Treaty on 24 December 2026.",
+      "The new framework supersedes the 2015 version to steer future treaty talks and investment chapters in trade pacts.",
+      "It aims to boost foreign direct investment by accelerating dispute resolution while preserving state regulatory powers.",
+      "The updated model permits negotiating a shorter local remedy period down to one year and extends post-termination protection to ten years."
+    ],
+    "summary_hi": [
+      "प्रधान मंत्री नरेंद्र मोदी के नेतृत्व में केंद्रीय मंत्रिमंडल ने 24 दिसंबर 2026 को एक संशोधित मॉडल द्विपक्षीय निवेश संधि को मंजूरी दी।",
+      "नया ढांचा भविष्य की संधि वार्ताओं और व्यापार समझौतों में निवेश अध्यायों का मार्गदर्शन करने के लिए 2015 के संस्करण का स्थान लेता है।",
+      "इसका उद्देश्य विवाद समाधान में तेजी लाकर और राज्य की नियामक शक्तियों को सुरक्षित रखते हुए प्रत्यक्ष विदेशी निवेश को बढ़ावा देना है।",
+      "अद्यतन मॉडल स्थानीय उपायों की अवधि को घटाकर एक वर्ष करने की अनुमति देता है और समाप्ति के बाद की सुरक्षा को दस वर्ष तक बढ़ाता है।"
+    ],
+    "mcq_question_en": "What is the proposed post-termination protection period for existing investments under the revised Model BIT 2026?",
+    "mcq_options_en": [
+      "1 year",
+      "5 years",
+      "10 years",
+      "15 years"
+    ],
+    "mcq_question_hi": "संशोधित मॉडल बीआईटी 2026 के तहत मौजूदा निवेश के लिए समाप्ति के बाद की प्रस्तावित सुरक्षा अवधि क्या है?",
+    "mcq_options_hi": [
+      "1 year",
+      "5 years",
+      "10 years",
+      "15 years"
+    ],
+    "mcq_answer": "10 years",
+    "id": "d818467ad1dea9ce",
+    "date": "2026-12-26",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "10 years"
+  },
+  {
+    "title_en": "Union Government Launches One Pensioner, One Portal Scheme",
+    "title_hi": "केंद्र सरकार ने वन पेंशनर, वन पोर्टल योजना की शुरुआत की",
+    "category": "National",
+    "summary_en": [
+      "Union Minister Dr. Jitendra Singh launched the One Pensioner, One Portal scheme on 25 December 2026, marking Good Governance Day.",
+      "The Central Sector Scheme has an outlay of ₹83 crore and will be implemented from 2026–27 to 2030–31.",
+      "It integrates pension services for Central Civil Ministries and Departments, including Railways and Defence, providing a unique user ID and single sign-on.",
+      "The platform leverages Artificial Intelligence and Bhashini to offer voice-based support in all 22 Scheduled Indian Languages."
+    ],
+    "summary_hi": [
+      "केंद्रीय मंत्री डॉ. जितेंद्र सिंह ने सुशासन दिवस के अवसर पर 25 दिसंबर 2026 को वन पेंशनर, वन पोर्टल योजना की शुरुआत की।",
+      "₹83 करोड़ की इस केंद्रीय क्षेत्र की योजना को 2026–27 से 2030–31 तक क्रियान्वित किया जाएगा।",
+      "यह रेलवे और रक्षा सहित केंद्रीय नागरिक मंत्रालयों और विभागों की पेंशन सेवाओं को एकीकृत करती है, जिससे एक अद्वितीय यूजर आईडी और सिंगल साइन-ऑन मिलता है।",
+      "यह मंच सभी 22 अनुसूचित भारतीय भाषाओं में आवाज-आधारित सहायता प्रदान करने के लिए आर्टिफिशियल इंटेलिजेंस और भाषणि का लाभ उठाता है।"
+    ],
+    "mcq_question_en": "What is the total financial outlay of the One Pensioner, One Portal Central Sector Scheme?",
+    "mcq_options_en": [
+      "₹50 crore",
+      "₹83 crore",
+      "₹100 crore",
+      "₹150 crore"
+    ],
+    "mcq_question_hi": "वन पेंशनर, One Portal केंद्रीय क्षेत्र की योजना का कुल वित्तीय परिव्यय कितना है?",
+    "mcq_options_hi": [
+      "₹50 करोड़",
+      "₹83 करोड़",
+      "₹100 करोड़",
+      "₹150 करोड़"
+    ],
+    "mcq_answer": "₹83 crore",
+    "id": "9cf1eb3a08092093",
+    "date": "2026-12-26",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "₹83 करोड़"
+  },
+  {
+    "title_en": "Indian Banks Face Pressure as Credit Growth Outpaces Deposits",
+    "title_hi": "क्रेडिट वृद्धि जमा से आगे निकलने के कारण भारतीय बैंकों पर दबाव बढ़ा",
+    "category": "Economy",
+    "summary_en": [
+      "As per RBI figures for the fortnight ending 15 December 2026, bank credit expanded by 19.5% year-on-year to reach ₹235.44 lakh crore.",
+      "During the same period, deposit growth stood at 16.2% year-on-year with total deposits amounting to ₹280.50 lakh crore.",
+      "Within this fortnight, total deposits declined by ₹2.86 lakh crore while loans advanced by ₹55,096 crore.",
+      "The ongoing trend pushed the credit-deposit ratio of the banking system to a historic high of approximately 83.9%."
+    ],
+    "summary_hi": [
+      "15 दिसंबर 2026 को समाप्त पखवाड़े के लिए आरबीआई के आंकड़ों के अनुसार, बैंक क्रेडिट सालाना आधार पर 19.5% बढ़कर ₹235.44 लाख करोड़ हो गया।",
+      "इसी अवधि के दौरान, कुल जमा राशि ₹280.50 लाख करोड़ के साथ सालाना आधार पर 16.2% रही।",
+      "इस पखवाड़े के भीतर, कुल जमा राशि में ₹2.86 lakh crore की गिरावट आई जबकि ऋण में ₹55,096 crore की वृद्धि हुई।",
+      "इस निरंतर प्रवृत्ति ने बैंकिंग प्रणाली के क्रेडिट-डिपॉजिट अनुपात को लगभग 83.9% के ऐतिहासिक उच्चतम स्तर पर धकेल दिया।"
+    ],
+    "mcq_question_en": "What was the credit-deposit ratio of the Indian banking system in the fortnight ended 15 December 2026?",
+    "mcq_options_en": [
+      "About 83.9%",
+      "About 16.2%",
+      "About 19.5%",
+      "About 20.3%"
+    ],
+    "mcq_question_hi": "15 दिसंबर 2026 को समाप्त पखवाड़े में भारतीय बैंकिंग प्रणाली का क्रेडिट-डिपॉजिट अनुपात कितना था?",
+    "mcq_options_hi": [
+      "लगभग 83.9%",
+      "लगभग 16.2%",
+      "लगभग 19.5%",
+      "लगभग 20.3%"
+    ],
+    "mcq_answer": "About 83.9%",
+    "id": "20088476cf8efacc",
+    "date": "2026-12-26",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "लगभग 83.9%"
+  },
+  {
+    "title_en": "Amit Shah Unveils Lachit Borphukan Statue at Neemuch CRPF Centre",
+    "title_hi": "अमित शाह ने नीमच सीआरपीएफ केंद्र में लचित बोरफुकन की प्रतिमा का अनावरण किया",
+    "category": "National",
+    "summary_en": [
+      "Union Home Minister Amit Shah revealed a monument dedicated to the 17th-century Ahom commander Lachit Borphukan on 25 December 2026 at the CRPF Group Centre located in Neemuch, Madhya Pradesh.",
+      "The entire facility was officially renamed as the Veer Lachit Borphukan CRPF Group Centre during the ceremony.",
+      "Prominent attendees included Madhya Pradesh Chief Minister Mohan Yadav, Assam Chief Minister Himanta Biswa Sarma, and CRPF Director General G.P. Singh.",
+      "Lachit Borphukan is historically celebrated for his leadership and bravery in defending the Ahom realm against the Mughals, notably triumphing at the Battle of Saraighat in 1671.",
+      "The Neemuch installation aims to introduce the military heritage of Northeast India and the Ahom general to broader audiences, particularly in North India."
+    ],
+    "summary_hi": [
+      "केंद्रीय गृह मंत्री अमित शाह ने 25 दिसंबर 2026 को मध्य प्रदेश के नीमच स्थित सीआरपीएफ ग्रुप सेंटर में 17वीं सदी के अहोम सेनापति लचित बोरफुकन की प्रतिमा का अनावरण किया।",
+      "समारोह के दौरान इस पूरे परिसर का नाम बदलकर वीर लचित बोरफुकन सीआरपीएफ ग्रुप सेंटर करने की घोषणा की गई।",
+      "इस अवसर पर मध्य प्रदेश के मुख्यमंत्री मोहन यादव, असम के मुख्यमंत्री हिमंत बिस्वा सरमा और सीआरपीएफ महानिदेशक जी.पी. सिंह उपस्थित थे।",
+      "लचित बोरफुकन को 17वीं शताब्दी में मुगलों के खिलाफ अहोम साम्राज्य की रक्षा करने में उनके साहस और नेतृत्व के लिए जाना जाता है, विशेष रूप से 1671 के सरायघाट के युद्ध में उनकी जीत के लिए।",
+      "नीमच में स्थापित इस प्रतिमा का उद्देश्य उत्तर पूर्व के सैन्य इतिहास और लचित बोरफुकन की गाथा को विशेष रूप से उत्तर भारत में अधिक से अधिक लोगों तक पहुंचाना है।"
+    ],
+    "mcq_question_en": "On which date was the statue of Lachit Borphukan unveiled by Amit Shah in Neemuch, Madhya Pradesh?",
+    "mcq_options_en": [
+      "24 November 2022",
+      "25 December 2026",
+      "27 July 1939",
+      "1671"
+    ],
+    "mcq_question_hi": "मध्य प्रदेश के नीमच में अमित शाह द्वारा लचित बोरफुकन की प्रतिमा का अनावरण किस तिथि को किया गया था?",
+    "mcq_options_hi": [
+      "24 नवंबर 2022",
+      "25 दिसंबर 2026",
+      "27 जुलाई 1939",
+      "1671"
+    ],
+    "mcq_answer": "25 December 2026",
+    "id": "f6529dd5a755e686",
+    "date": "2026-12-26",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "25 दिसंबर 2026"
+  },
+  {
+    "title_en": "India Reaches Record 51.69 GW Renewable Energy Capacity Addition in 2026",
+    "title_hi": "भारत ने 2026 में 51.69 गीगावाट अक्षय ऊर्जा क्षमता जोड़ने का रिकॉर्ड बनाया",
+    "category": "Science",
+    "summary_en": [
+      "During the first eleven months of 2026, the nation incorporated a historic 51.69 GW of green energy capacity, marking the highest annual addition ever.",
+      "Solar power led the expansion by contributing 44.73 GW, while wind power added 5.26 GW during the same timeframe.",
+      "By November 2026, the cumulative installed renewable energy capacity reached 309.70 GW, with overall non-fossil fuel capacity touching 318.48 GW.",
+      "India advanced to the third spot globally in total renewable energy capacity, securing the third rank in solar and fourth rank in wind."
+    ],
+    "summary_hi": [
+      "वर्ष 2026 के पहले ग्यारह महीनों के दौरान देश ने ऐतिहासिक 51.69 गीगावाट हरित ऊर्जा क्षमता शामिल की, जो अब तक की सबसे अधिक वार्षिक वृद्धि है।",
+      "सौर ऊर्जा ने 44.73 गीगावाट का योगदान देकर इस विस्तार का नेतृत्व किया, जबकि पवन ऊर्जा ने इसी अवधि में 5.26 गीगावाट की वृद्धि की।",
+      "नवंबर 2026 तक संचयी स्थापित अक्षय ऊर्जा क्षमता 309.70 गीगावाट तक पहुंच गई, और कुल गैर-जीवाश्म ईंधन क्षमता 318.48 गीगावाट हो गई।",
+      "कुल अक्षय ऊर्जा क्षमता में भारत वैश्विक स्तर पर तीसरे स्थान पर पहुंच गया, जिसमें सौर ऊर्जा में तीसरा और पवन ऊर्जा में चौथा स्थान हासिल हुआ।"
+    ],
+    "mcq_question_en": "What was India's total installed renewable energy capacity by November 2026?",
+    "mcq_options_en": [
+      "309.70 GW",
+      "318.48 GW",
+      "51.69 GW",
+      "569.35 GW"
+    ],
+    "mcq_question_hi": "नवंबर 2026 तक भारत की कुल स्थापित अक्षय ऊर्जा क्षमता कितनी थी?",
+    "mcq_options_hi": [
+      "309.70 गीगावाट",
+      "318.48 गीगावाट",
+      "51.69 गीगावाट",
+      "569.35 गीगावाट"
+    ],
+    "mcq_answer": "309.70 GW",
+    "id": "5fc512298e1fca44",
+    "date": "2026-12-26",
+    "category_hi": "विज्ञान",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "309.70 गीगावाट"
+  },
+  {
+    "title_en": "India Foreign Exchange Reserves Drop to $700.869 Billion",
+    "title_hi": "भारत का विदेशी मुद्रा भंडार घटकर 700.869 अरब डॉलर हुआ",
+    "category": "Economy",
+    "summary_en": [
+      "India's forex reserves decreased by $1.173 billion to settle at $700.869 billion for the week ending 18 December 2026.",
+      "The primary driver behind the reduction was a $2.089 billion decrease in gold reserves.",
+      "Foreign Currency Assets expanded by $920 million, reaching $584.629 billion as the largest segment of the reserves.",
+      "The all-time peak for the country's reserves was recorded at $785.7 billion during the week ending 4 September 2026."
+    ],
+    "summary_hi": [
+      "18 दिसंबर 2026 को समाप्त सप्ताह के लिए भारत का विदेशी मुद्रा भंडार 1.173 अरब डॉलर घटकर 700.869 अरब डॉलर पर आ गया।",
+      "इस गिरावट का मुख्य कारण स्वर्ण भंडार में 2.089 अरब डॉलर की कमी होना था।",
+      "विदेशी मुद्रा परिसंपत्तियां 920 मिलियन डॉलर बढ़कर 584.629 अरब डॉलर हो गईं, जो भंडार का सबसे बड़ा हिस्सा है।",
+      "देश के विदेशी मुद्रा भंडार का अब तक का उच्चतम स्तर 4 सितंबर 2026 को समाप्त सप्ताह के दौरान 785.7 अरब डॉलर दर्ज किया गया था।"
+    ],
+    "mcq_question_en": "What was the total value of India's foreign exchange reserves as of 18 December 2026?",
+    "mcq_options_en": [
+      "$584.629 billion",
+      "$700.869 billion",
+      "$785.7 billion",
+      "$93.289 billion"
+    ],
+    "mcq_question_hi": "18 दिसंबर 2026 तक भारत के विदेशी मुद्रा भंडार का कुल मूल्य कितना था?",
+    "mcq_options_hi": [
+      "584.629 अरब डॉलर",
+      "700.869 अरब डॉलर",
+      "785.7 अरब डॉलर",
+      "93.289 अरब डॉलर"
+    ],
+    "mcq_answer": "$700.869 billion",
+    "id": "66e76e1f7f6264b9",
+    "date": "2026-12-26",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "700.869 अरब डॉलर"
+  },
+  {
+    "title_en": "West Bengal Introduces Atal Krishak Samman Nidhi Scheme for Farmers",
+    "title_hi": "पश्चिम बंगाल ने किसानों के लिए अटल कृषक सम्मान निधि योजना शुरू की",
+    "category": "State",
+    "summary_en": [
+      "Chief Minister Suvendu Adhikari rolled out the Atal Krishak Samman Nidhi Scheme in Katwa, Purba Bardhaman on 25 December 2026.",
+      "The initiative has a total allocation of ₹1,610 crore to assist over 33 lakh farmers through Direct Benefit Transfer.",
+      "Landholders possessing under 40 decimals outside PM-KISAN receive ₹4,000, whereas those with more than 40 decimals get ₹6,000 annually.",
+      "Beneficiaries of PM-KISAN are provided an additional state top-up of ₹3,000, bringing their total yearly support to ₹9,000."
+    ],
+    "summary_hi": [
+      "मुख्यमंत्री सुवेंदु अधिकारी ने 25 दिसंबर 2026 को पूर्वी बर्दवान के कटवा में अटल कृषक सम्मान निधि योजना की शुरुआत की।",
+      "प्रत्यक्ष लाभ हस्तांतरण के माध्यम से 33 लाख से अधिक किसानों की सहायता के लिए इस पहल का कुल आवंटन ₹1,610 करोड़ है।",
+      "पीएम-किसान से बाहर 40 डिसमिल से कम भूमि वाले धारकों को ₹4,000 और 40 डिसमिल से अधिक भूमि वालों को सालाना ₹6,000 मिलते हैं।",
+      "पीएम-किसान लाभार्थियों को ₹3,000 का अतिरिक्त राज्य टॉप-अप दिया जाता है, जिससे उनकी कुल वार्षिक सहायता ₹9,000 हो जाती है।"
+    ],
+    "mcq_question_en": "What is the total financial allocation announced for the Atal Krishak Samman Nidhi Scheme when it was launched on 25 December 2026?",
+    "mcq_options_en": [
+      "₹1,000 crore",
+      "₹1,610 crore",
+      "₹3,000 crore",
+      "₹6,000 crore"
+    ],
+    "mcq_question_hi": "25 दिसंबर 2026 को शुरू की गई अटल कृषक सम्मान निधि योजना के लिए कुल वित्तीय आवंटन की घोषणा कितनी की गई है?",
+    "mcq_options_hi": [
+      "₹1,000 crore",
+      "₹1,610 crore",
+      "₹3,000 crore",
+      "₹6,000 crore"
+    ],
+    "mcq_answer": "₹1,610 crore",
+    "id": "1cab8e63625149c8",
+    "date": "2026-12-26",
+    "category_hi": "राज्य",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "₹1,610 crore"
+  },
+  {
+    "title_en": "Exam Insights on Ancient Indian Mathematical Heritage and National Mathematics Day",
+    "title_hi": "प्राचीन भारतीय गणितीय विरासत और राष्ट्रीय गणित दिवस पर परीक्षा उपयोगी नोट्स",
+    "category": "National",
+    "summary_en": [
+      "National Mathematics Day is observed annually on December 22 to mark the birth anniversary of Srinivasa Ramanujan.",
+      "Ancient Indian mathematical traditions successfully integrated theoretical innovation with practical societal needs, spanning from Vedic Sulbasutras to the works of Aryabhata and Brahmagupta.",
+      "Brahmagupta formulated arithmetic rules for zero and signed numbers in his 628 CE work Brahmasphutasiddhanta.",
+      "Aryabhata introduced the Kuttaka method in Aryabhatiya in 499 CE to solve linear indeterminate equations and computed pi as 3.1416.",
+      "The Baudhayana Sulbasutra established geometric principles equivalent to the Pythagorean theorem, while Pingalas Chandahshastra used combinatorial methods for Sanskrit prosody."
+    ],
+    "summary_hi": [
+      "श्रीनिवास रामानुजन की जयंती को चिह्नित करने के लिए प्रतिवर्ष 22 दिसंबर को राष्ट्रीय गणित दिवस मनाया जाता है.",
+      "वैदिक शुल्बसूत्रों से लेकर आर्यभट्ट और ब्रह्मगुप्त के कार्यों तक, प्राचीन भारतीय गणितीय परंपराओं ने सैद्धांतिक नवाचार को व्यावहारिक सामाजिक आवश्यकताओं के साथ सफलतापूर्वक एकीकृत किया.",
+      "ब्रह्मगुप्त ने अपने 628 ईस्वी के ग्रंथ ब्रह्मस्फुटसिद्धान्त में शून्य और धनात्मक तथा ऋणात्मक संख्याओं के लिए अंकगणितीय नियमों को तैयार किया.",
+      "आर्यभट्ट ने 499 ईस्वी में रचित आर्यभटीय में रैखिक अनिश्चित समीकरणों को हल करने के लिए कुट्टक पद्धति प्रस्तुत की और पाई का लगभग मान 3.1416 निकाला.",
+      "बोधायन शुल्बसूत्र ने पाइथागोरस प्रमेय के समतुल्य ज्यामितीय सिद्धांतों को स्थापित किया, जबकि पिंगल के छंदशास्त्र ने संस्कृत छंदशास्त्र के लिए संयोजकीय विधियों का उपयोग किया."
+    ],
+    "mcq_question_en": "On which date is National Mathematics Day observed to commemorate the birth anniversary of Srinivasa Ramanujan?",
+    "mcq_options_en": [
+      "December 20",
+      "December 21",
+      "December 22",
+      "December 25"
+    ],
+    "mcq_question_hi": "श्रीनिवास रामानुजन की जयंती के उपलक्ष्य में राष्ट्रीय गणित दिवस किस तिथि को मनाया जाता है?",
+    "mcq_options_hi": [
+      "20 दिसंबर",
+      "21 दिसंबर",
+      "22 दिसंबर",
+      "25 दिसंबर"
+    ],
+    "mcq_answer": "December 22",
+    "id": "88e4bcadc0e8747d",
+    "date": "2026-12-26",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "22 दिसंबर"
+  },
+  {
+    "title_en": "Understanding Cultural Adaptation and Globalisation in Indian Society",
+    "title_hi": "भारतीय समाज में सांस्कृतिक अनुकूलन और वैश्वीकरण को समझना",
+    "category": "National",
+    "summary_en": [
+      "Indian society has a long-standing tradition of embracing external cultural elements through selective adaptation instead of total assimilation.",
+      "Tribal Christians in Jharkhand celebrate Christmas by incorporating regional Sadri and Kurukh carols along with the traditional mandar drum.",
+      "Urdu emerged from the blend of native Indo-Aryan vernaculars with Persian, Arabic, and Turkic tongues.",
+      "Indo-Islamic structures such as Fatehpur Sikri merge Islamic designs with indigenous pillars, chhatris, and decorative motifs.",
+      "The Christmas cake tradition in Thalassery, Kerala, was modified in the late nineteenth century using regional inputs like toddy.",
+      "Hindustani classical music grew out of the fusion between native musical heritage and Persian as well as Central Asian elements.",
+      "Multinational fast-food brands in India customize their menus by introducing vegetarian and paneer-based items to suit domestic tastes."
+    ],
+    "summary_hi": [
+      "भारतीय समाज में पूर्ण आत्मसात करने के बजाय चयनात्मक अनुकूलन के माध्यम से बाहरी सांस्कृतिक तत्वों को अपनाने की दीर्घकालिक परंपरा रही है।",
+      "झारखंड में आदिवासी ईसाई पारंपरिक मांदर वाद्य यंत्र के साथ क्षेत्रीय सादड़ी और कुरुख कैरल को शामिल करके क्रिसमस मनाते हैं।",
+      "उर्दू का विकास स्थानीय इंडो-आर्य भाषाओं और फारसी, अरबी तथा तुर्की भाषाई प्रभावों के मेल से हुआ है।",
+      "फतेहपुर सीकरी जैसी इंडो-इस्लामिक वास्तुकला इस्लामी डिजाइनों को स्वदेशी खंभों, छत्रियों और अलंकृत परंपराओं के साथ जोड़ती है।",
+      "केरल के थालास्सरी में क्रिसमस केक की परंपरा को उन्नीसवीं सदी के अंत में ताड़ी सहित स्थानीय स्तर पर उपलब्ध सामग्रियों का उपयोग करके ढाला गया था।",
+      "हिंदुस्तानी शास्त्रीय संगीत का विकास स्वदेशी संगीत परंपराओं और फारसी तथा मध्य एशियाई प्रभावों के बीच मेलजोल से हुआ है।",
+      "भारत में अंतरराष्ट्रीय फास्ट-फूड श्रृंखलाएं घरेलू स्वाद के अनुसार शाकाहारी और पनीर आधारित उत्पादों की पेशकश करके अपने मेनू को ढालती हैं।"
+    ],
+    "mcq_question_en": "In which location was the Christmas cake tradition adapted using local ingredients like toddy in the late nineteenth century?",
+    "mcq_options_en": [
+      "Thalassery, Kerala",
+      "Fatehpur Sikri, Uttar Pradesh",
+      "Ranchi, Jharkhand",
+      "New Delhi"
+    ],
+    "mcq_question_hi": "उन्नीसवीं सदी के अंत में किस स्थान पर ताड़ी जैसी स्थानीय सामग्री का उपयोग करके क्रिसमस केक की परंपरा को अनुकूलित किया गया था?",
+    "mcq_options_hi": [
+      "थालास्सरी, केरल",
+      "फतेहपुर सीकरी, उत्तर प्रदेश",
+      "रांची, झारखंड",
+      "नई दिल्ली"
+    ],
+    "mcq_answer": "Thalassery, Kerala",
+    "id": "625c683707bcf6b6",
+    "date": "2026-12-26",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "26 दिसंबर 2026",
+    "mcq_answer_hi": "थालास्सरी, केरल"
+  },
+  {
     "title_en": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
     "title_hi": "26 दिसंबर 2026 के लिए पर्यावरण पर दैनिक यूपीएससी स्टैटिक क्विज की घोषणा",
     "category": "National",

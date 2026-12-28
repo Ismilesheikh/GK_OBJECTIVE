@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-27 13:27:42",
+  "last_updated": "2026-12-28 12:11:20",
   "latest_month": "2026-12",
-  "total_files": 6,
+  "total_files": 8,
   "items": [
     {
       "month": "2026-12",
@@ -19,7 +19,19 @@
       "month": "2026-10",
       "month_hi": "अक्टूबर 2026",
       "file": "2026/10-2026.json",
-      "count": 9
+      "count": 21
+    },
+    {
+      "month": "2026-02",
+      "month_hi": "फ़रवरी 2026",
+      "file": "2026/02-2026.json",
+      "count": 41
+    },
+    {
+      "month": "2026-01",
+      "month_hi": "जनवरी 2026",
+      "file": "2026/01-2026.json",
+      "count": 54
     },
     {
       "month": "2025-12",

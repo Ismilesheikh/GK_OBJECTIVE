@@ -1,7 +1,15 @@
 {
-  "updated": "27 Dec 2026, 13:27",
-  "updated_hi": "27 दिसंबर 2026, 13:27",
+  "updated": "28 Dec 2026, 12:25",
+  "updated_hi": "28 दिसंबर 2026, 12:25",
   "daily": [
+    {
+      "title": "28 December 2026",
+      "title_hi": "28 दिसंबर 2026",
+      "preview_hi": "राष्ट्रीय वीर बाल दिवस 2026 भारत मंडपम में आयोजित",
+      "count": 17,
+      "preview": "National Veer Baal Diwas 2026 Hosted at Bharat Mandapam",
+      "link": "bundles/daily/2026-12-28.json"
+    },
     {
       "title": "27 December 2026",
       "title_hi": "27 दिसंबर 2026",
@@ -13,9 +21,9 @@
     {
       "title": "26 December 2026",
       "title_hi": "26 दिसंबर 2026",
-      "preview_hi": "26 दिसंबर 2026 के लिए पर्यावरण पर दैनिक यूपीएससी स्टैटिक क्विज की घोषणा",
-      "count": 10,
-      "preview": "Daily UPSC Static Quiz on Environment Announced for 26 December 2026",
+      "preview_hi": "भारत को 2026 में नए भौगोलिक संकेत (GI) मान्यताएं प्राप्त हुईं",
+      "count": 24,
+      "preview": "India Secures New Geographical Indication Recognitions in 2026",
       "link": "bundles/daily/2026-12-26.json"
     },
     {
@@ -39,9 +47,9 @@
     {
       "title": "December 2026",
       "title_hi": "दिसंबर 2026",
-      "preview_hi": "मन की बात की 141वीं कड़ी के मुख्य बिंदु",
-      "count": 46,
-      "preview": "Highlights of the 141st Episode of Mann Ki Baat",
+      "preview_hi": "राष्ट्रीय वीर बाल दिवस 2026 भारत मंडपम में आयोजित",
+      "count": 77,
+      "preview": "National Veer Baal Diwas 2026 Hosted at Bharat Mandapam",
       "link": "bundles/monthly/2026-12.json"
     },
     {
@@ -55,10 +63,26 @@
     {
       "title": "October 2026",
       "title_hi": "अक्टूबर 2026",
-      "preview_hi": "भारत ने सरदार वल्लभभाई पटेल की 151वीं जयंती राष्ट्रीय एकता दिवस के रूप में मनाई",
-      "count": 9,
-      "preview": "India Observes 151st Birth Anniversary of Sardar Vallabhbhai Patel as National Unity Day",
+      "preview_hi": "सांची के बौद्ध स्मारकों का ऐतिहासिक विवरण",
+      "count": 21,
+      "preview": "Historical Overview of the Buddhist Monuments at Sanchi",
       "link": "bundles/monthly/2026-10.json"
+    },
+    {
+      "title": "February 2026",
+      "title_hi": "फ़रवरी 2026",
+      "preview_hi": "केंद्रीय बजट 2026-27 में कृषि के लिए भारत-विस्तार एआई टूल का प्रस्ताव",
+      "count": 41,
+      "preview": "Union Budget 2026-27 Proposes Bharat-VISTAAR AI Tool for Agriculture",
+      "link": "bundles/monthly/2026-02.json"
+    },
+    {
+      "title": "January 2026",
+      "title_hi": "जनवरी 2026",
+      "preview_hi": "भारत की पहली 3D फ्लेक्स एqueous एंजियोग्राफी",
+      "count": 54,
+      "preview": "India's First 3D Flex Aqueous Angiography",
+      "link": "bundles/monthly/2026-01.json"
     },
     {
       "title": "December 2025",
@@ -89,9 +113,9 @@
     {
       "title": "2026",
       "title_hi": "2026",
-      "preview_hi": "मन की बात की 141वीं कड़ी के मुख्य बिंदु",
-      "count": 78,
-      "preview": "Highlights of the 141st Episode of Mann Ki Baat",
+      "preview_hi": "राष्ट्रीय वीर बाल दिवस 2026 भारत मंडपम में आयोजित",
+      "count": 216,
+      "preview": "National Veer Baal Diwas 2026 Hosted at Bharat Mandapam",
       "link": "bundles/yearly/2026.json"
     },
     {

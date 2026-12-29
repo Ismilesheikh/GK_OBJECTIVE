@@ -1,13 +1,13 @@
 {
-  "updated": "28 Dec 2026, 12:25",
-  "updated_hi": "28 दिसंबर 2026, 12:25",
+  "updated": "29 Dec 2026, 13:06",
+  "updated_hi": "29 दिसंबर 2026, 13:06",
   "daily": [
     {
       "title": "28 December 2026",
       "title_hi": "28 दिसंबर 2026",
-      "preview_hi": "राष्ट्रीय वीर बाल दिवस 2026 भारत मंडपम में आयोजित",
-      "count": 17,
-      "preview": "National Veer Baal Diwas 2026 Hosted at Bharat Mandapam",
+      "preview_hi": "राष्ट्रपति मुर्मू ने नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार प्रदान किए",
+      "count": 51,
+      "preview": "President Murmu Confers the 7th National Water Awards in New Delhi",
       "link": "bundles/daily/2026-12-28.json"
     },
     {
@@ -47,9 +47,9 @@
     {
       "title": "December 2026",
       "title_hi": "दिसंबर 2026",
-      "preview_hi": "राष्ट्रीय वीर बाल दिवस 2026 भारत मंडपम में आयोजित",
-      "count": 77,
-      "preview": "National Veer Baal Diwas 2026 Hosted at Bharat Mandapam",
+      "preview_hi": "राष्ट्रपति मुर्मू ने नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार प्रदान किए",
+      "count": 111,
+      "preview": "President Murmu Confers the 7th National Water Awards in New Delhi",
       "link": "bundles/monthly/2026-12.json"
     },
     {
@@ -67,6 +67,14 @@
       "count": 21,
       "preview": "Historical Overview of the Buddhist Monuments at Sanchi",
       "link": "bundles/monthly/2026-10.json"
+    },
+    {
+      "title": "March 2026",
+      "title_hi": "मार्च 2026",
+      "preview_hi": "मेघालय में मेनिगोकोकल संक्रमण एडवाइजरी",
+      "count": 53,
+      "preview": "Meningococcal Infection Advisory in Meghalaya",
+      "link": "bundles/monthly/2026-03.json"
     },
     {
       "title": "February 2026",
@@ -113,9 +121,9 @@
     {
       "title": "2026",
       "title_hi": "2026",
-      "preview_hi": "राष्ट्रीय वीर बाल दिवस 2026 भारत मंडपम में आयोजित",
-      "count": 216,
-      "preview": "National Veer Baal Diwas 2026 Hosted at Bharat Mandapam",
+      "preview_hi": "राष्ट्रपति मुर्मू ने नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार प्रदान किए",
+      "count": 303,
+      "preview": "President Murmu Confers the 7th National Water Awards in New Delhi",
       "link": "bundles/yearly/2026.json"
     },
     {

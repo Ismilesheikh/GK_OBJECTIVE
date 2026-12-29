@@ -7,9 +7,9 @@
       "title_hi": "28 दिसंबर 2026",
       "type": "daily",
       "date": "2026-12-28",
-      "count": 17,
-      "preview": "National Veer Baal Diwas 2026 Hosted at Bharat Mandapam",
-      "preview_hi": "राष्ट्रीय वीर बाल दिवस 2026 भारत मंडपम में आयोजित",
+      "count": 51,
+      "preview": "President Murmu Confers the 7th National Water Awards in New Delhi",
+      "preview_hi": "राष्ट्रपति मुर्मू ने नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार प्रदान किए",
       "link": "2026/12/28-12-2026.json"
     },
     {
@@ -81,6 +81,16 @@
       "preview": "Historical Overview of the Buddhist Monuments at Sanchi",
       "preview_hi": "सांची के बौद्ध स्मारकों का ऐतिहासिक विवरण",
       "link": "2026/10-2026.json"
+    },
+    {
+      "title": "March 2026",
+      "title_hi": "मार्च 2026",
+      "type": "monthly",
+      "date": "2026-03",
+      "count": 53,
+      "preview": "Meningococcal Infection Advisory in Meghalaya",
+      "preview_hi": "मेघालय में मेनिगोकोकल संक्रमण एडवाइजरी",
+      "link": "2026/03-2026.json"
     },
     {
       "title": "February 2026",

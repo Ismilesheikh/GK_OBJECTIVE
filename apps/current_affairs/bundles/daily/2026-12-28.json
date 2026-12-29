@@ -1,5 +1,1295 @@
 [
   {
+    "title_en": "President Murmu Confers the 7th National Water Awards in New Delhi",
+    "title_hi": "राष्ट्रपति मुर्मू ने नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार प्रदान किए",
+    "category": "Awards",
+    "summary_en": [
+      "President Droupadi Murmu handed out the 7th National Water Awards for the year 2025 at Vigyan Bhawan in New Delhi on December 28, 2026.",
+      "A total of 69 recipients across various divisions were honored for their conservation efforts and resource administration.",
+      "Uttar Pradesh secured the first rank in the Water Resource Management category, followed by Haryana and Gujarat.",
+      "Tamil Nadu claimed the top spot under the Jal Jeevan Mission, while Andhra Pradesh led the Jal Sanchay Jan Bhagidari segment.",
+      "Union Jal Shakti Minister C. R. Patil along with Ministers of State Raj Bhushan Choudhary and V. Somanna were present at the event.",
+      "The President advocated for water-conscious development planning, digital tracking of industrial wastewater, and combining heritage conservation methods with modern tech."
+    ],
+    "summary_hi": [
+      "राष्ट्रपति द्रौपदी मुर्मू ने 28 दिसंबर 2026 को नई दिल्ली के विज्ञान भवन में वर्ष 2025 के लिए 7वें राष्ट्रीय जल पुरस्कार प्रदान किए।",
+      "संरक्षण के प्रयासों और संसाधन प्रशासन के लिए विभिन्न श्रेणियों में कुल 69 विजेताओं को सम्मानित किया गया।",
+      "उत्तर प्रदेश ने जल संसाधन प्रबंधन श्रेणी में प्रथम स्थान प्राप्त किया, जिसके बाद हरियाणा और गुजरात का स्थान रहा।",
+      "तमिलनाडु ने जल जीवन मिशन के तहत शीर्ष स्थान हासिल किया, जबकि आंध्र प्रदेश ने जल संचय जन भागीदारी खंड का नेतृत्व किया।",
+      "समारोह में केंद्रीय जल शक्ति मंत्री सी. आर. पाटिल के साथ राज्य मंत्री राज भूषण चौधरी और वी. सोमन्ना उपस्थित थे।",
+      "राष्ट्रपति ने जल-सचेत विकास योजना, औद्योगिक अपशिष्ट जल की डिजिटल ट्रैकिंग और आधुनिक तकनीक के साथ पारंपरिक संरक्षण विधियों को संयोजित करने की वकालत की।"
+    ],
+    "mcq_question_en": "Which state secured the first position in the Water Resource Management category at the 7th National Water Awards?",
+    "mcq_options_en": [
+      "Haryana",
+      "Uttar Pradesh",
+      "Tamil Nadu",
+      "Andhra Pradesh"
+    ],
+    "mcq_question_hi": "7वें राष्ट्रीय जल पुरस्कार में जल संसाधन प्रबंधन श्रेणी में किस राज्य ने प्रथम स्थान प्राप्त किया?",
+    "mcq_options_hi": [
+      "हरियाणा",
+      "उत्तर प्रदेश",
+      "तमिलनाडु",
+      "आंध्र प्रदेश"
+    ],
+    "mcq_answer": "Uttar Pradesh",
+    "id": "e788803d46e93cbf",
+    "date": "2026-12-28",
+    "category_hi": "पुरस्कार",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "उत्तर प्रदेश"
+  },
+  {
+    "title_en": "Hubble Space Telescope Detects Magnetic Siphoning of Hydrogen from Exoplanet to Star",
+    "title_hi": "हबल अंतरिक्ष दूरबीन ने एक्सोप्लैनेट से तारे की ओर हाइड्रोजन के चुंबकीय साइफनिंग का पता लगाया",
+    "category": "Science",
+    "summary_en": [
+      "NASA's Hubble Space Telescope has identified hydrogen venting from the young Neptune-sized exoplanet DS Tucanae A b and streaming back toward its parent star, DS Tucanae A.",
+      "Scientists published these findings in Nature Astronomy on December 24, 2026, terming the redirection of gas by the stellar magnetic field as magnetic siphoning.",
+      "Located about 140 light-years away and discovered in 2019 by TESS, the exoplanet orbits within 13 million kilometres of its star every eight days.",
+      "Ultraviolet measurements and high-resolution spectrograph tracking revealed gas travelling toward the star at speeds between 100 and 400 kilometres per second.",
+      "The research team, headed by Leonardo dos Santos, calculates an atmospheric loss rate surpassing four Earth masses per billion years for the planet."
+    ],
+    "summary_hi": [
+      "नासा के हबल स्पेस टेलीस्कोप ने युवा नेपच्यून के आकार के एक्सोप्लैनेट डीएस टुकानै ए बी से हाइड्रोजन के रिसाव और इसके मूल तारे डीएस टुकानै ए की ओर वापस लौटने की पहचान की है।",
+      "वैज्ञानिकों ने 24 दिसंबर 2026 को नेचर एस्ट्रोनॉमी में इन निष्कर्षों को प्रकाशित किया, और तारकीय चुंबकीय क्षेत्र द्वारा गैस के पुनर्निर्देशन को चुंबकीय साइफनिंग कहा।",
+      "लगभग 140 प्रकाश वर्ष दूर स्थित और 2019 में टीईएसएस द्वारा खोजा गया, यह एक्सोप्लैनेट हर आठ दिनों में अपने तारे से 13 मिलियन किलोमीटर से कम की दूरी पर चक्कर लगाता है।",
+      "पराबैंगनी माप और उच्च-रिज़ॉल्यूशन स्पेक्ट्रोग्राफ ट्रैकिंग से पता चला कि गैस 100 से 400 किलोमीटर प्रति सेकंड की गति से तारे की ओर यात्रा कर रही है।",
+      "लियोनार्डो डोस सैंटोस के नेतृत्व में अनुसंधान दल ने ग्रह के लिए प्रति अरब वर्ष चार पृथ्वी द्रव्यमान से अधिक की वायुमंडलीय हानि दर की गणना की है।"
+    ],
+    "mcq_question_en": "Which exoplanet was observed by Hubble experiencing hydrogen flowing back to its host star through magnetic siphoning?",
+    "mcq_options_en": [
+      "DS Tucanae A b",
+      "Kepler-22b",
+      "WASP-12b",
+      "TRAPPIST-1e"
+    ],
+    "mcq_question_hi": "चुंबकीय साइफनिंग के माध्यम से अपने मूल तारे पर वापस बहने वाले हाइड्रोजन का अनुभव करने वाले किस एक्सोप्लैनेट को हबल द्वारा देखा गया था?",
+    "mcq_options_hi": [
+      "डीएस टुकानै ए बी",
+      "केपलर-22बी",
+      "वास्प-12बी",
+      "ट्रैपिस्ट-1ई"
+    ],
+    "mcq_answer": "DS Tucanae A b",
+    "id": "98fcea2e40f0c303",
+    "date": "2026-12-28",
+    "category_hi": "विज्ञान",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "डीएस टुकानै ए बी"
+  },
+  {
+    "title_en": "Captain Smit Machchhar Honoured with Gujarat Bravery Award",
+    "title_hi": "कैप्टन स्मित मच्छार को गुजरात वीरता पुरस्कार से सम्मानित किया गया",
+    "category": "Awards",
+    "summary_en": [
+      "Flydubai pilot Captain Smit Machchhar received the Vishisht Gujarat Garima Samman at the Chief Minister’s residence in Gandhinagar.",
+      "The recognition came with a citation, a memento, and a cash prize of 25 lakh rupees for his bravery during a security threat on a Dubai to Tel Aviv flight.",
+      "Chief Minister Bhupendra Patel, Deputy Chief Minister Harsh Sanghavi, and Additional Chief Secretary Anju Sharma were present at the event.",
+      "He was also felicitated separately by the Sachidanand Seva Samaj Trust in Koba, Gandhinagar, receiving another 25 lakh rupees in the presence of Governor Acharya Devvrat and Swami Sachchidananda.",
+      "On September 30, Machchhar managed the cockpit crisis on Flydubai Flight FZ1073 after being attacked by the first officer, eventually landing safely in Tabuk, Saudi Arabia."
+    ],
+    "summary_hi": [
+      "फ्लाईदुबई के पायलट कैप्टन स्मित मच्छार को गांधीनगर में मुख्यमंत्री आवास पर विशिष्ट गुजरात गरिमा सम्मान से नवाजा गया।",
+      "दुबई से तेल अवीव जाने वाली उड़ान के दौरान सुरक्षा खतरे के समय उनकी बहादुरी के लिए उन्हें एक प्रशस्ति पत्र, एक स्मृति चिन्ह और 25 लाख रुपये की नकद राशि प्रदान की गई।",
+      "इस समारोह में मुख्यमंत्री भूपेंद्र पटेल, उपमुख्यमंत्री हर्ष संघवी और अपर मुख्य सचिव अंजू शर्मा उपस्थित थे।",
+      "गांधीनगर के कोबा में सच्चिदानंद सेवा समाज ट्रस्ट द्वारा राज्यपाल आचार्य देवव्रत और स्वामी सच्चिदानंद की उपस्थिति में उन्हें अलग से सम्मानित किया गया और एक अन्य 25 लाख रुपये का पुरस्कार दिया गया।",
+      "30 सितंबर को, फ्लाईदुबई की उड़ान FZ1073 के कॉकपिट में सह-पायलट द्वारा हमला किए जाने के बावजूद मच्छार ने संकट को संभाला और सऊदी अरब के ताबूक में विमान को सुरक्षित उतारा।"
+    ],
+    "mcq_question_en": "Which cash reward was presented to Captain Smit Machchhar at the Chief Minister's residence in Gandhinagar?",
+    "mcq_options_en": [
+      "10 lakh rupees",
+      "25 lakh rupees",
+      "50 lakh rupees",
+      "1 crore rupees"
+    ],
+    "mcq_question_hi": "गांधीनगर में मुख्यमंत्री आवास पर कैप्टन स्मित मच्छार को कितनी नकद राशि का पुरस्कार प्रदान किया गया था?",
+    "mcq_options_hi": [
+      "10 लाख रुपये",
+      "25 लाख रुपये",
+      "50 लाख रुपये",
+      "1 करोड़ रुपये"
+    ],
+    "mcq_answer": "25 lakh rupees",
+    "id": "26416bdfbe4a21dd",
+    "date": "2026-12-28",
+    "category_hi": "पुरस्कार",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "25 लाख रुपये"
+  },
+  {
+    "title_en": "Pakistan Ranks Sixth on 2026 Global Conflict Index",
+    "title_hi": "पाकिस्तान 2026 के वैश्विक संघर्ष सूचकांक में छठे स्थान पर",
+    "category": "International",
+    "summary_en": [
+      "Pakistan secured the sixth position among the most conflict-impacted nations globally in the 2026 Conflict Index published by the Armed Conflict Location & Event Data Project (ACLED).",
+      "The evaluation period spanned political violence recorded between December 1, 2025, and November 30, 2026.",
+      "Pakistan recorded 7,636 conflict-related fatalities, placing it seventh in terms of deadliness.",
+      "The nation experienced 1,959 events targeting civilians, positioning it tenth for danger to civilians.",
+      "Roughly 27% of the population, amounting to about 68.5 million residents, faced exposure to violence."
+    ],
+    "summary_hi": [
+      "आर्म्ड कॉन्फ्लिक्ट लोकेशन एंड इवेंट डेटा प्रोजेक्ट (ACLED) द्वारा जारी 2026 कॉन्फ्लिक्ट इंडेक्स में पाकिस्तान दुनिया भर के सबसे अधिक संघर्ष से प्रभावित देशों में छठे स्थान पर रहा।",
+      "इस मूल्यांकन की अवधि 1 दिसंबर 2025 से 30 नवंबर 2026 के बीच दर्ज की गई राजनीतिक हिंसा पर आधारित थी।",
+      "घातकता के मामले में सातवें स्थान पर रहते हुए पाकिस्तान में संघर्ष से जुड़ी 7,636 मौतें दर्ज की गईं।",
+      "नागरिकों को निशाना बनाने वाली 1,959 घटनाएं हुईं, जिससे नागरिकों के लिए खतरे के मामले में यह दसवें स्थान पर रहा।",
+      "लगभग 27% आबादी, यानी लगभग 68.5 मिलियन लोग, हिंसा के संपर्क में आए।"
+    ],
+    "mcq_question_en": "What rank did Pakistan achieve in the 2026 Conflict Index released by ACLED?",
+    "mcq_options_en": [
+      "Fourth",
+      "Fifth",
+      "Sixth",
+      "Seventh"
+    ],
+    "mcq_question_hi": "ACLED द्वारा जारी 2026 कॉन्फ्लिक्ट इंडेक्स में पाकिस्तान ने कौन सा स्थान प्राप्त किया?",
+    "mcq_options_hi": [
+      "चौथा",
+      "पाँचवाँ",
+      "छठा",
+      "सातवाँ"
+    ],
+    "mcq_answer": "Sixth",
+    "id": "ae03e9832539b4ae",
+    "date": "2026-12-28",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "छठा"
+  },
+  {
+    "title_en": "Cuba Severs Ties with the United States Following Havana Port Strikes",
+    "title_hi": "हवाना बंदरगाह पर हमलों के बाद क्यूबा ने संयुक्त राज्य अमेरिका से संबंध तोड़े",
+    "category": "International",
+    "summary_en": [
+      "Cuba broke off diplomatic ties with the United States and instructed American diplomats to depart following overnight attacks on a military facility located at the port of Havana.",
+      "Cuban Foreign Minister Bruno Rodríguez Parrilla cautioned that any future hostility would be met with a military reaction.",
+      "Havana will additionally halt acceptance of flights carrying deportees originating from the United States.",
+      "US President Donald Trump stated that 32 precision bombs were dropped and asserted that the assault demolished the naval shipyard in Havana.",
+      "Bilateral relations worsened in January 2026 after American forces detained Venezuelan President and Cuban ally Nicolás Maduro, prompting a subsequent US fuel blockade and tariff order on oil suppliers."
+    ],
+    "summary_hi": [
+      "हवाना बंदरगाह पर स्थित एक सैन्य सुविधा पर रात्रिकालीन हमलों के बाद क्यूबा ने संयुक्त राज्य अमेरिका के साथ राजनयिक संबंध तोड़ लिए और अमेरिकी राजनयिकों को जाने का आदेश दिया।",
+      "क्यूबा के विदेश मंत्री ब्रूनो रोड्रिग्ज पारिला ने चेतावनी दी कि किसी भी तरह की और आक्रामकता का सैन्य जवाब दिया जाएगा।",
+      "क्यूबा संयुक्त राज्य अमेरिका से निर्वासित लोगों को लेकर आने वाली उड़ानों को स्वीकार करना भी बंद कर देगा।",
+      "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प ने कहा कि 32 सटीक बम गिराए गए थे और दावा किया कि हमलों ने हवाना के नौसैनिक शिपयार्ड को नष्ट कर दिया।",
+      "जनवरी 2026 में अमेरिकी बलों द्वारा वेनेजुएला के राष्ट्रपति और क्यूबा के सहयोगी निकोलस मादुरो को पकड़े जाने के बाद द्विपक्षीय संबंध खराब हो गए, जिसके बाद अमेरिकी ईंधन नाकाबंदी और तेल आपूर्तिकर्ताओं पर टैरिफ आदेश आया।"
+    ],
+    "mcq_question_en": "How many precision bombs did United States President Donald Trump state were dropped on Havana's port?",
+    "mcq_options_en": [
+      "16",
+      "24",
+      "32",
+      "64"
+    ],
+    "mcq_question_hi": "संयुक्त राज्य अमेरिका के राष्ट्रपति डोनाल्ड ट्रम्प ने हवाना के बंदरगाह पर कितने सटीक बम गिराए जाने की बात कही?",
+    "mcq_options_hi": [
+      "16",
+      "24",
+      "32",
+      "64"
+    ],
+    "mcq_answer": "32",
+    "id": "e2e94d2cb4f8adff",
+    "date": "2026-12-28",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "32"
+  },
+  {
+    "title_en": "Sambhar Festival 2026 Commences in Rajasthan",
+    "title_hi": "राजस्थान में सांभर महोत्सव 2026 की शुरुआत हुई",
+    "category": "State",
+    "summary_en": [
+      "The five-day Sambhar Festival 2026 commenced at Sambhar Lake in Rajasthan on 25 December with a town procession.",
+      "Attractions for visitors include parasailing, paramotoring, camel-cart rides, horse riding, folk acts, and a laser and sound show at Devyani Sarovar.",
+      "Events featured a heritage walk on 26 December, a Jaipur to Sambhar cycling tour and stargazing on 27 December, and musical performances by Farhan Sabri and Kiran Bajwa.",
+      "Sambhar Lake is the Thar Desert's largest playa, fed by streams like Rupangarh, Mendha, Kharian, and Khandel, and divided by a 5.1-km sandstone dam.",
+      "Designated a Ramsar site in 1990, the lake serves as a winter habitat for Greater and Lesser Flamingos."
+    ],
+    "summary_hi": [
+      "राजस्थान में सांभर झील पर पांच दिवसीय सांभर महोत्सव 2026 की शुरुआत 25 दिसंबर को एक नगर जुलूस के साथ हुई।",
+      "आगंतुकों के लिए आकर्षणों में पैरासेलिंग, पैरामोटरिंग, ऊंटगाड़ी की सवारी, घुड़सवारी, लोक प्रस्तुतियां और देवयानी सरोवर पर लेजर एवं साउंड शो शामिल हैं।",
+      "कार्यक्रमों में 26 दिसंबर को हेरिटेज वॉक, 27 दिसंबर को जयपुर से सांभर तक साइकिल यात्रा और स्टारगेजिंग तथा फरहान साबरी और किरण बाजवा के संगीत कार्यक्रम शामिल हैं।",
+      "सांभर झील थार मरुस्थल की सबसे बड़ी प्लाया है, जिसमें रूपनगढ़, मेंढा, खारीन और खंडेल जैसी नदियां पानी लाती हैं और यह 5.1 किलोमीटर लंबे बलुआ पत्थर के बांध से बंटी हुई है।",
+      "वर्ष 1990 में रामसर स्थल घोषित यह झील ग्रेटर और लेसर फ्लेमिंगो जैसे प्रवासी पक्षियों का शीतकालीन आवास है।"
+    ],
+    "mcq_question_en": "In which year did Sambhar Salt Lake get designated as a Ramsar site?",
+    "mcq_options_en": [
+      "1985",
+      "1990",
+      "1995",
+      "2000"
+    ],
+    "mcq_question_hi": "सांभर सॉल्ट झील को किस वर्ष रामसर स्थल के रूप में नामित किया गया था?",
+    "mcq_options_hi": [
+      "1985",
+      "1990",
+      "1995",
+      "2000"
+    ],
+    "mcq_answer": "1990",
+    "id": "cdde151619a587fb",
+    "date": "2026-12-28",
+    "category_hi": "राज्य",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "1990"
+  },
+  {
+    "title_en": "LockBit 3.0 Ransomware Disrupts BESCOM Solar Platform",
+    "title_hi": "लॉकबिट 3.0 रैंसमवेयर ने बेस्कॉम के सोलर प्लेटफॉर्म को बाधित किया",
+    "category": "State",
+    "summary_en": [
+      "A LockBit 3.0 ransomware attack hit the Distributed Solar Photovoltaic application server of Bangalore Electricity Supply Company Limited, which was hosted on Microsoft Azure.",
+      "The malicious actors encrypted server files along with the MySQL 8.0 database, modified their extensions, and dropped a ransom note, knocking the BESCOM website and application offline.",
+      "Bengaluru Central Cyber Economic and Narcotics Crime police filed an FIR under Sections 66 and 66(C) of the Information Technology Act, 2000.",
+      "BESCOM notified CERT-In and the National Cyber Crime Reporting Portal about the security breach, while law enforcement agencies launched an investigation."
+    ],
+    "summary_hi": [
+      "बेंगलुरु बिजली आपूर्ति कंपनी लिमिटेड के वितरित सौर फोटोवोल्टिक एप्लिकेशन सर्वर पर एक लॉकबिट 3.0 रैंसमवेयर हमला हुआ, जिसे माइक्रोसॉफ्ट एज़्योर पर होस्ट किया गया था।",
+      "दुर्भावनापूर्ण अभिनेताओं ने MySQL 8.0 डेटाबेस के साथ सर्वर फ़ाइलों को एन्क्रिप्ट किया, उनके एक्सटेंशन को संशोधित किया, और एक फिरौती नोट छोड़ा, जिससे बेस्कॉम वेबसाइट और एप्लिकेशन ऑफ़लाइन हो गए।",
+      "बेंगलुरु सेंट्रल साइबर इकोनॉमिक एंड नर्कोटिक्स क्राइम पुलिस ने सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 66 और 66(C) के तहत प्राथमिकी दर्ज की।",
+      "बेस्कॉम ने सुरक्षा उल्लंघन के बारे में CERT-In और राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल को सूचित किया, जबकि कानून प्रवर्तन एजेंसियों ने जांच शुरू कर दी।"
+    ],
+    "mcq_question_en": "Which ransomware variant targeted the BESCOM Distributed Solar Photovoltaic application server?",
+    "mcq_options_en": [
+      "LockBit 2.0",
+      "LockBit 3.0",
+      "WannaCry",
+      "BlackCat"
+    ],
+    "mcq_question_hi": "किस रैंसमवेयर संस्करण ने बेस्कॉम वितरित सौर फोटोवोल्टिक एप्लिकेशन सर्वर को लक्षित किया?",
+    "mcq_options_hi": [
+      "लॉकबिट 2.0",
+      "लॉकबिट 3.0",
+      "वानाक्राई",
+      "ब्लैककैट"
+    ],
+    "mcq_answer": "LockBit 3.0",
+    "id": "c21b72b93ec3a29e",
+    "date": "2026-12-28",
+    "category_hi": "राज्य",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "लॉकबिट 3.0"
+  },
+  {
+    "title_en": "Punjab Secures Historic Gold at Senior Women's National Hockey Championship",
+    "title_hi": "पंजाब ने सीनियर महिला राष्ट्रीय हॉकी चैंपियनशिप में ऐतिहासिक स्वर्ण पदक जीता",
+    "category": "Sports",
+    "summary_en": [
+      "Punjab secured a 1-0 victory over Odisha in the championship match of the 16th Hockey India Senior Women's National Championship.",
+      "International athlete Rajwinder Kaur netted the decisive goal during the 38th minute, while Udita served as the captain of the squad.",
+      "This triumph marks Punjab's initial gold medal in the tournament since the formation of Hockey India in 2009, and their first national women's hockey gold since 1978.",
+      "Historically, Punjab earned a silver medal in 2016 and a bronze medal in 2021."
+    ],
+    "summary_hi": [
+      "पंजाब ने 16वीं हॉकी इंडिया सीनियर महिला राष्ट्रीय चैंपियनशिप के खिताबी मुकाबले में ओडिशा को 1-0 से शिकस्त दी।",
+      "अंतर्राष्ट्रीय खिलाड़ी राजविंदर कौर ने 38वें मिनट में निर्णायक गोल दागा, जबकि उदिता टीम की कप्तान थीं।",
+      "यह जीत 2009 में हॉकी इंडिया की स्थापना के बाद से इस टूर्नामेंट में पंजाब का पहला स्वर्ण पदक है और 1978 के बाद से भारतीय महिला हॉकी में पंजाब का पहला स्वर्ण है।",
+      "इससे पहले पंजाब ने 2016 में रजत पदक और 2021 में कांस्य पदक हासिल किया था।"
+    ],
+    "mcq_question_en": "Who scored the winning goal for Punjab in the final of the 16th Hockey India Senior Women's National Championship?",
+    "mcq_options_en": [
+      "Suraj Lata Devi",
+      "Udita",
+      "Rajwinder Kaur",
+      "Pushpa Prasad"
+    ],
+    "mcq_question_hi": "16वीं हॉकी इंडिया सीनियर महिला राष्ट्रीय चैंपियनशिप के फाइनल में पंजाब के लिए विजयी गोल किसने किया?",
+    "mcq_options_hi": [
+      "सूरज लता देवी",
+      "उदिता",
+      "राजविंदर कौर",
+      "पुष्पा प्रसाद"
+    ],
+    "mcq_answer": "Rajwinder Kaur",
+    "id": "e720d562aea2b726",
+    "date": "2026-12-28",
+    "category_hi": "खेल",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "राजविंदर कौर"
+  },
+  {
+    "title_en": "Amur Falcons Spotted in Kozhikode and Kannur Districts of Kerala",
+    "title_hi": "केरल के कोझिकोड और कन्नूर जिलों में अमूर बाज़ देखे गए",
+    "category": "State",
+    "summary_en": [
+      "Amur Falcons were observed in Kozhikode and at Madayippara in Kannur district prior to December 27, 2026.",
+      "These migratory birds travel from northeastern Asia to southern Africa, with some individuals traversing Kerala.",
+      "During migration, they feed on insects like termites, dragonflies, and grasshoppers to build fat reserves.",
+      "They are capable of flying over 3,000 kilometres across the Arabian Sea non-stop from India to Africa.",
+      "The species holds a Least Concern status on the IUCN Red List and is protected under Schedule I of Indian wildlife laws."
+    ],
+    "summary_hi": [
+      "27 दिसंबर 2026 से पहले कोझिकोड और कन्नूर जिले के मडयिप्पारा में अमूर बाज़ देखे गए।",
+      "ये प्रवासी पक्षी पूर्वोत्तर एशिया से दक्षिणी अफ्रीका की यात्रा करते हैं, और कुछ पक्षी केरल से गुजरते हैं।",
+      "प्रवासन के दौरान, वे वसा भंडार बढ़ाने के लिए दीमक, ड्रैगनफ्लाइज़ और टिड्डियों जैसे कीड़ों का शिकार करते हैं।",
+      "वे भारत से अफ्रीका की अपनी यात्रा के दौरान अरब सागर के ऊपर बिना रुके 3,000 किलोमीटर से अधिक उड़ सकते हैं।",
+      "इस प्रजाति को आईयूसीएन रेड लिस्ट में न्यूनतम चिंताजनक (Least Concern) के रूप में सूचीबद्ध किया गया है और इसे भारतीय वन्यजीव संरक्षण कानून के तहत अनुसूची I का संरक्षण प्राप्त है।"
+    ],
+    "mcq_question_en": "How many kilometres can Amur Falcons fly non-stop over the Arabian Sea during their journey from India to Africa?",
+    "mcq_options_en": [
+      "More than 1,000 kilometres",
+      "More than 2,000 kilometres",
+      "More than 3,000 kilometres",
+      "More than 4,000 kilometres"
+    ],
+    "mcq_question_hi": "भारत से अफ्रीका की यात्रा के दौरान अमूर बाज़ अरब सागर के ऊपर बिना रुके कितने किलोमीटर से अधिक उड़ सकते हैं?",
+    "mcq_options_hi": [
+      "1,000 किलोमीटर से अधिक",
+      "2,000 किलोमीटर से अधिक",
+      "3,000 किलोमीटर से अधिक",
+      "4,000 किलोमीटर से अधिक"
+    ],
+    "mcq_answer": "More than 3,000 kilometres",
+    "id": "0e5a8261cd7f7b10",
+    "date": "2026-12-28",
+    "category_hi": "राज्य",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "3,000 किलोमीटर से अधिक"
+  },
+  {
+    "title_en": "Shimla-Jutogh Cantonment Board and Chamba Honoured with National Water Awards",
+    "title_hi": "शिमला-जुतोग छावनी बोर्ड और चंबा को राष्ट्रीय जल पुरस्कार से सम्मानित किया गया",
+    "category": "National",
+    "summary_en": [
+      "The 7th National Water Awards, 2025 placed the Shimla-Jutogh Cantonment Board at the top spot for the North East Zone and Hilly States within the Best Urban Local Body section.",
+      "Chamba district earned the Jal Sanchay Jan Bhagidari (JSJB) 2.0 Award under Category 2 for the North East Zone and Hilly Region.",
+      "The recognition comes with a cash reward of Rs 1 crore, and the presentation ceremony will take place in New Delhi on December 28."
+    ],
+    "summary_hi": [
+      "7वें राष्ट्रीय जल पुरस्कार, 2025 में सर्वश्रेष्ठ शहरी स्थानीय निकाय श्रेणी के तहत उत्तर पूर्व क्षेत्र और पहाड़ी राज्यों में शिमला-जुतोग छावनी बोर्ड ने पहला स्थान हासिल किया।",
+      "चंबा जिले को उत्तर पूर्व क्षेत्र और पहाड़ी क्षेत्र को कवर करने वाली श्रेणी 2 में जल संचय जन भागीदारी (जेएसजेबी) 2.0 पुरस्कार के लिए चुना गया।",
+      "इस चयन के साथ 1 करोड़ रुपये का वित्तीय प्रोत्साहन मिलता है, और पुरस्कार 28 दिसंबर को नई दिल्ली में प्रदान किए जाने हैं।"
+    ],
+    "mcq_question_en": "Which financial incentive is associated with Chamba district being selected for the Jal Sanchay Jan Bhagidari 2.0 Award?",
+    "mcq_options_en": [
+      "Rs 50 lakh",
+      "Rs 1 crore",
+      "Rs 2 crore",
+      "Rs 5 crore"
+    ],
+    "mcq_question_hi": "जल संचय जन भागीदारी 2.0 पुरस्कार के लिए चंबा जिले के चयन के साथ कौन सा वित्तीय प्रोत्साहन जुड़ा हुआ है?",
+    "mcq_options_hi": [
+      "50 लाख रुपये",
+      "1 करोड़ रुपये",
+      "2 करोड़ रुपये",
+      "5 करोड़ रुपये"
+    ],
+    "mcq_answer": "Rs 1 crore",
+    "id": "7cbc0a145db15239",
+    "date": "2026-12-28",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "1 करोड़ रुपये"
+  },
+  {
+    "title_en": "Over 100 Vultures Documented in Dholpur-Karauli Tiger Reserve",
+    "title_hi": "धौलपुर-करौली टाइगर रिजर्व में 100 से अधिक गिद्ध दर्ज किए गए",
+    "category": "State",
+    "summary_en": [
+      "An avian census in the Damoh forest sector of Rajasthan's Dholpur-Karauli Tiger Reserve documented a count exceeding 100 vultures residing among the rocky hills, where active nesting sites were also discovered.",
+      "Seven distinct vulture varieties were identified, comprising the Indian vulture, Eurasian griffon, Himalayan griffon, white-rumped vulture, red-headed vulture, Egyptian vulture, and cinereous vulture, with Indian and Egyptian species actively nesting.",
+      "Fewer humans and curbs on livestock grazing, combined with leftover predator kills from tigers, have created a favorable habitat, while authorities weigh establishing a testing lab to screen animal remains for toxins.",
+      "Veterinary diclofenac remains a major hazard as its presence in livestock carcasses leads to kidney failure in vultures, prompting India's 2006 ban on its veterinary application after models linked tiny contamination rates to population collapses."
+    ],
+    "summary_hi": [
+      "राजस्थान के धौलपुर-करौली टाइगर रिजर्व के दामोह वन क्षेत्र में किए गए एक सर्वेक्षण में पथरीली पहाड़ियों के बीच 100 से अधिक गिद्ध दर्ज किए गए, जहां सक्रिय घोंसले भी पाए गए।",
+      "सात अलग-अलग प्रजातियों की पहचान की गई, जिनमें भारतीय गिद्ध, यूरेशियाई ग्रिफ़ॉन, हिमालयी ग्रिफ़ॉन, श्वेत-पृष्ठ गिद्ध, लाल सिर वाला गिद्ध, मिस्र का गिद्ध और सिनेरियस गिद्ध शामिल हैं, जिनमें भारतीय और मिस्र के गिद्धों ने घोंसले बनाए हैं।",
+      "कम मानवीय हस्तक्षेप, पशु चराई पर रोक और बाघों के शिकार के अवशेषों ने एक अनुकूल आवास प्रदान किया है, जबकि अधिकारी विषाक्त पदार्थों के लिए पशु शवों की जांच हेतु एक प्रयोगशाला स्थापित करने पर विचार कर रहे हैं।",
+      "पशु चिकित्सा में उपयोग होने वाली डिक्लोफेनाक एक बड़ा खतरा है क्योंकि पशुओं के शवों में इसकी मौजूदगी से गिद्धों में गुर्दे की विफलता होती है, जिसके चलते भारत ने 2006 में इसके पशु चिकित्सा उपयोग पर प्रतिबंध लगा दिया था।"
+    ],
+    "mcq_question_en": "In which year did India ban the veterinary use of diclofenac to protect vulture populations?",
+    "mcq_options_en": [
+      "2004",
+      "2006",
+      "2010",
+      "2014"
+    ],
+    "mcq_question_hi": "गिद्धों की आबादी की रक्षा के लिए भारत ने किस वर्ष डिक्लोफेनाक के पशु चिकित्सा उपयोग पर प्रतिबंध लगाया था?",
+    "mcq_options_hi": [
+      "2004",
+      "2006",
+      "2010",
+      "2014"
+    ],
+    "mcq_answer": "2006",
+    "id": "da44c7b64f5c16ef",
+    "date": "2026-12-28",
+    "category_hi": "राज्य",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "2006"
+  },
+  {
+    "title_en": "Madhya Pradesh Announces UCC Rollout for January 2027",
+    "title_hi": "मध्य प्रदेश ने जनवरी 2027 से यूसीसी लागू करने की घोषणा की",
+    "category": "State",
+    "summary_en": [
+      "Madhya Pradesh will officially enforce the Uniform Civil Code starting 1 January 2027, following a government announcement made on 27 December 2026.",
+      "The state legislative assembly cleared the legislation on 21 July 2026, and President Droupadi Murmu granted her assent in December 2026.",
+      "The administration has also designated the years 2027 and 2028 as the Years of Women and Youth.",
+      "The enacted legislation addresses matters concerning marriage, divorce, succession, inheritance, and adoption, while banning polygamy."
+    ],
+    "summary_hi": [
+      "मध्य प्रदेश सरकार द्वारा 27 दिसंबर 2026 को की गई घोषणा के अनुसार, राज्य में 1 जनवरी 2027 से समान नागरिक संहिता (यूसीसी) लागू की जाएगी।",
+      "राज्य विधानसभा ने 21 जुलाई 2026 को इस विधेयक को पारित किया था, और राष्ट्रपति द्रौपदी मुर्मू ने दिसंबर 2026 में इसे मंजूरी प्रदान की।",
+      "प्रशासन ने वर्ष 2027 और 2028 को महिला और युवा वर्ष के रूप में मनाने का निर्णय भी लिया है।",
+      "यह नया कानून विवाह, तलाक, उत्तराधिकार, वसीयत और गोद लेने से जुड़े मामलों को नियंत्रित करता है तथा बहुविवाह पर रोक लगाता है।"
+    ],
+    "mcq_question_en": "When is Madhya Pradesh scheduled to implement the Uniform Civil Code?",
+    "mcq_options_en": [
+      "1 January 2026",
+      "1 January 2027",
+      "21 July 2026",
+      "27 December 2026"
+    ],
+    "mcq_question_hi": "मध्य प्रदेश में समान नागरिक संहिता कब लागू होने वाली है?",
+    "mcq_options_hi": [
+      "1 जनवरी 2026",
+      "1 जनवरी 2027",
+      "21 जुलाई 2026",
+      "27 दिसंबर 2026"
+    ],
+    "mcq_answer": "1 January 2027",
+    "id": "fa702c42dd583271",
+    "date": "2026-12-28",
+    "category_hi": "राज्य",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "1 जनवरी 2027"
+  },
+  {
+    "title_en": "Report Details U.S. Military Strikes Across Nine Nations Since January 2025",
+    "title_hi": "जनवरी 2025 से नौ देशों में अमेरिकी सैन्य हमलों का विवरण रिपोर्ट में सामने आया",
+    "category": "International",
+    "summary_en": [
+      "A report published on December 28th, 2026, by Clash Report indicated that the United States engaged in lethal ground strikes across nine different nations following the commencement of President Donald Trump’s second term on January 20, 2025.",
+      "The nine countries identified in the assessment comprised Somalia, Yemen, Syria, Iraq, Iran, Nigeria, Venezuela, Ecuador, and Cuba, excluding maritime attacks in international waters.",
+      "Key actions included counterterrorism missions in Africa and the Middle East, operations against Houthi forces in Yemen, strikes on Iranian nuclear and military sites, and interventions in Latin America such as the capture of Venezuelan President Nicolás Maduro in January 2026."
+    ],
+    "summary_hi": [
+      "क्लैश रिपोर्ट द्वारा 28 दिसंबर 2026 को जारी एक रिपोर्ट के अनुसार, राष्ट्रपति डोनाल्ड ट्रम्प का दूसरा कार्यकाल 20 जनवरी 2025 को शुरू होने के बाद संयुक्त राष्ट्र ने नौ अलग-अलग देशों में घातक जमीनी हमले किए।",
+      "इस आकलन में पहचाने गए नौ देश सोमालिया, यमन, सीरिया, इराक, ईरान, नाइजीरिया, वेनेजुएला, इक्वाडोर और क्यूबा थे, जिसमें अंतर्राष्ट्रीय जलक्षेत्र में जहाजों पर हुए हमले शामिल नहीं थे।",
+      "प्रमुख कार्रवाइयों में अफ्रीका और मध्य पूर्व में आतंकवाद विरोधी अभियान, यमन में हौथी बलों के खिलाफ सैन्य अभियान, ईरानी परमाणु और सैन्य स्थलों पर हमले, तथा जनवरी 2026 में वेनेजुएला के राष्ट्रपति निकोलस मादुरो की गिरफ्तारी जैसे लैटिन अमेरिका के हस्तक्षेप शामिल थे।"
+    ],
+    "mcq_question_en": "According to the report released on December 28th, 2026, in how many countries on land did the U.S. conduct lethal strikes since January 2025?",
+    "mcq_options_en": [
+      "7 countries",
+      "9 countries",
+      "11 countries",
+      "5 countries"
+    ],
+    "mcq_question_hi": "28 दिसंबर 2026 को जारी रिपोर्ट के अनुसार, जनवरी 2025 से अमेरिका ने जमीन पर कितने देशों में घातक हमले किए?",
+    "mcq_options_hi": [
+      "7 देश",
+      "9 देश",
+      "11 देश",
+      "5 देश"
+    ],
+    "mcq_answer": "9 countries",
+    "id": "3423604f897c0e2a",
+    "date": "2026-12-28",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "9 देश"
+  },
+  {
+    "title_en": "Geographical and Strategic Overview of Cuba",
+    "title_hi": "क्यूबा का भौगोलिक और रणनीतिक अवलोकन",
+    "category": "International",
+    "summary_en": [
+      "Cuba is situated in the Caribbean Sea where it meets the Gulf of Mexico and the Atlantic Ocean, functioning as the largest island in the Caribbean.",
+      "Havana serves as both the capital and the largest metropolis of the Republic of Cuba.",
+      "The nation spans approximately 110,860 square kilometres, with Pico Turquino standing as its highest point at 1,974 metres.",
+      "Guantanamo Bay houses a US naval base operating under a long-term lease, though the region remains under Cuban sovereignty."
+    ],
+    "summary_hi": [
+      "क्यूबा कैरेबियन सागर में स्थित है जहां यह मेक्सिको की खाड़ी और अटलांटिक महासागर से मिलता है, और यह कैरेबियन का सबसे बड़ा द्वीप है।",
+      "हवाना क्यूबा गणराज्य की राजधानी और सबसे बड़ा महानगर दोनों के रूप में कार्य करता है।",
+      "इस देश का क्षेत्रफल लगभग 110,860 वर्ग किलोमीटर है, और पिको तुर्किनो 1,974 मीटर की ऊंचाई के साथ इसका सबसे ऊंचा बिंदु है।",
+      "गुआंतानामो खाड़ी में एक अमेरिकी नौसेना अड्डा है जो दीर्घकालिक पट्टे पर संचालित होता है, हालांकि यह क्षेत्र क्यूबा की संप्रभुता के अधीन है।"
+    ],
+    "mcq_question_en": "What is the highest point of Cuba?",
+    "mcq_options_en": [
+      "Pico Turquino",
+      "Mount Guantanamo",
+      "Havana Peak",
+      "Sierra Maestra"
+    ],
+    "mcq_question_hi": "क्यूबा का सबसे ऊंचा बिंदु कौन सा है?",
+    "mcq_options_hi": [
+      "पिको तुर्किनो",
+      "माउंट गुआंतानामो",
+      "हवाना पीक",
+      "सिएरा माएस्ट्रा"
+    ],
+    "mcq_answer": "Pico Turquino",
+    "id": "1940a864aaabb4a3",
+    "date": "2026-12-28",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "पिको तुर्किनो"
+  },
+  {
+    "title_en": "Second Edition of Assam Youth Games 2027 Kicks Off in Dibrugarh",
+    "title_hi": "डिब्रूगढ़ में असम यूथ गेम्स 2027 के दूसरे संस्करण का शुभारंभ",
+    "category": "Sports",
+    "summary_en": [
+      "The official rollout of the second Assam Youth Games 2027 took place at the Dibrugarh District Sports Association Ground in Assam, with Olympic medallist and boxer Lovlina Borgohain designated as the brand ambassador.",
+      "The tournament is scheduled from January 18th to 25th, 2027, featuring 39 disciplines spread across six districts namely Dibrugarh, Tinsukia, Duliajan, Naharkatia, Chabua, and Sivasagar.",
+      "Union Minister Sarbananda Sonowal attended as the chief guest and released the official theme song, while 'Dibru', inspired by the feral horse of Dibru Saikhowa National Park, was revealed as the mascot.",
+      "Organized by the Assam Olympic Association and the state government and hosted by the Dibrugarh District Sports Association, the initiative seeks to foster grassroots talent and develop the region into a sports hub."
+    ],
+    "summary_hi": [
+      "असम के डिब्रूगढ़ जिला खेल संघ मैदान में दूसरे असम यूथ गेम्स 2027 की आधिकारिक शुरुआत हुई, जिसमें ओलंपिक पदक विजेता और मुक्केबाज लवलीना Borgohain को ब्रांड एंबेसडर बनाया गया है।",
+      "यह प्रतियोगिता 18 से 25 जनवरी 2027 तक आयोजित होगी, जिसमें डिब्रूगढ़, तिनसुकिया, डुलियाजान, नाहरकटिया, चाबुआ और शिवसागर सहित छह जिलों में 39 खेल स्पर्धाएं आयोजित की जाएंगी।",
+      "केंद्रीय मंत्री सर्बानंद सोनोवाल ने मुख्य अतिथि के रूप में शिरकत कर आधिकारिक थीम गीत लॉन्च किया, जबकि डिब्रू-साइखोवा राष्ट्रीय उद्यान के जंगली घोड़े पर आधारित 'डिब्रू' को आधिकारिक शुभंकर घोषित किया गया।",
+      "असम ओलंपिक एसोसिएशन और राज्य सरकार के सहयोग से आयोजित तथा डिब्रूगढ़ जिला खेल संघ द्वारा मेजबानी किए जाने वाले इस आयोजन का उद्देश्य जमीनी स्तर पर प्रतिभाओं को बढ़ावा देना है।"
+    ],
+    "mcq_question_en": "Who is the brand ambassador for the Assam Youth Games 2027?",
+    "mcq_options_en": [
+      "Hima Das",
+      "Lovlina Borgohain",
+      "MC Mary Kom",
+      "Mirabai Chanu"
+    ],
+    "mcq_question_hi": "असम यूथ गेम्स 2027 के लिए ब्रांड एंबेसडर किसे बनाया गया है?",
+    "mcq_options_hi": [
+      "हिमा दास",
+      "लवलीना बोरगोहाईं",
+      "एमसी मैरीकॉम",
+      "मीराबाई चानू"
+    ],
+    "mcq_answer": "Lovlina Borgohain",
+    "id": "6ddb76866994a1bf",
+    "date": "2026-12-28",
+    "category_hi": "खेल",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "लवलीना बोरगोहाईं"
+  },
+  {
+    "title_en": "Second Edition of Sunrise Festival to be Held in Arunachal Pradesh",
+    "title_hi": "अरुणाचल प्रदेश में सूर्योदय महोत्सव के दूसरे संस्करण का आयोजन किया जाएगा",
+    "category": "State",
+    "summary_en": [
+      "The Sunrise Festival 2.0 is scheduled from December 30, 2026, to January 1, 2027.",
+      "It will take place at Dong Valley in the Anjaw district of Arunachal Pradesh, near Walong.",
+      "The three-day event aims to boost cultural, nature-based, and sustainable tourism in the region.",
+      "Dong Valley is situated in the Eastern Himalayas along the Lohit River and is inhabited by the Meyor tribe.",
+      "The inaugural edition of the festival took place from December 29, 2025, to January 2, 2026."
+    ],
+    "summary_hi": [
+      "सूर्योदय महोत्सव 2.0 का आयोजन 30 दिसंबर 2026 से 1 जनवरी 2027 तक निर्धारित है।",
+      "यह वालोंग के पास अरुणाचल प्रदेश के अनजॉ जिले की डोंग घाटी में आयोजित किया जाएगा।",
+      "इस तीन दिवसीय कार्यक्रम का उद्देश्य क्षेत्र में सांस्कृतिक, प्रकृति-आधारित और टिकाऊ पर्यटन को बढ़ावा देना है।",
+      "डोंग घाटी लोहित नदी के तट पर पूर्वी हिमालय में स्थित है और यहां मेयोर जनजाति निवास करती है।",
+      "इस महोत्सव का पहला संस्करण 29 दिसंबर 2025 से 2 जनवरी 2026 तक आयोजित किया गया था।"
+    ],
+    "mcq_question_en": "Where is the Dong Valley, the location for the Sunrise Festival 2.0, situated?",
+    "mcq_options_en": [
+      "Anjaw district, Arunachal Pradesh",
+      "Tawang district, Arunachal Pradesh",
+      "West Kameng district, Arunachal Pradesh",
+      "Lower Subansiri district, Arunachal Pradesh"
+    ],
+    "mcq_question_hi": "सूर्योदय महोत्सव 2.0 के लिए निर्धारित स्थल डोंग घाटी कहाँ स्थित है?",
+    "mcq_options_hi": [
+      "अनजॉ जिला, अरुणाचल प्रदेश",
+      "तवांग जिला, अरुणाचल प्रदेश",
+      "पश्चिम कामेंग जिला, अरुणाचल प्रदेश",
+      "निचली सुबनसिरी जिला, अरुणाचल प्रदेश"
+    ],
+    "mcq_answer": "Anjaw district, Arunachal Pradesh",
+    "id": "2bfb751b053e8d82",
+    "date": "2026-12-28",
+    "category_hi": "राज्य",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "अनजॉ जिला, अरुणाचल प्रदेश"
+  },
+  {
+    "title_en": "Gujarat Government Felicitates Pilot Capt Smit Machchhar with Vishisht Gujarat Garima Samman",
+    "title_hi": "गुजरात सरकार ने पायलट कैप्टन स्मित मच्छार को विशिष्ट गुजरात गरिमा सम्मान से सम्मानित किया",
+    "category": "State",
+    "summary_en": [
+      "On 27 December 2026, the Gujarat government felicitated Flydubai pilot Capt Smit Machchhar with the Vishisht Gujarat Garima Samman at the CM residence in Gandhinagar.",
+      "Chief Minister Shri Bhupendra Patel and Deputy Chief Minister Shri Harsh Sanghavi presented him with a citation, a memento, and a cash prize of Rs 25 lakh.",
+      "He was honored for displaying exemplary courage and presence of mind during a serious cockpit attack by his co-pilot on a Dubai to Tel Aviv flight in September 2026.",
+      "Capt Machchhar was additionally felicitated by the Sachchidananda Seva Samaj Trust at Koba near Gandhinagar, in the presence of Gujarat Governor Shri Acharya Devvrat and Swami Sachchidananda, receiving another cash award of Rs 25 lakh."
+    ],
+    "summary_hi": [
+      "27 दिसंबर 2026 को गुजरात सरकार ने गांधीनगर में सीएम आवास पर फ्लाईदुबई के पायलट कैप्टन स्मित मच्छार को विशिष्ट गुजरात गरिमा सम्मान से सम्मानित किया।",
+      "मुख्यमंत्री श्री भूपेंद्र पटेल और उपमुख्यमंत्री श्री हर्ष संघवी ने उन्हें एक प्रशस्ति पत्र, एक स्मृति चिन्ह और 25 लाख रुपये का नकद पुरस्कार प्रदान किया।",
+      "सितंबर 2026 में दुबई से तेल अवीव की उड़ान के दौरान सह-पायलट द्वारा कॉकपिट में किए गए गंभीर हमले के समय उनके द्वारा दिखाई गई अनुकरणीय वीरता और सूझबूझ के लिए उन्हें सम्मानित किया गया।",
+      "कैप्टन मच्छार को गांधीनगर के पास कोबा में सच्चिदानंद सेवा समाज ट्रस्ट द्वारा भी सम्मानित किया गया, जहां गुजरात के राज्यपाल श्री आचार्य देवव्रत और स्वामी सच्चिदानंद की उपस्थिति में उन्हें 25 लाख रुपये का एक और नकद पुरस्कार दिया गया।"
+    ],
+    "mcq_question_en": "Which award was presented to Capt Smit Machchhar by the Government of Gujarat on 27 December 2026?",
+    "mcq_options_en": [
+      "Vishisht Gujarat Garima Samman",
+      "Gujarat Gaurav Puraskar",
+      "Sardar Patel National Award",
+      "Viraat Gujarat Samman"
+    ],
+    "mcq_question_hi": "27 दिसंबर 2026 को गुजरात सरकार द्वारा कैप्टन स्मित मच्छार को कौन सा पुरस्कार प्रदान किया गया था?",
+    "mcq_options_hi": [
+      "विशिष्ट गुजरात गरिमा सम्मान",
+      "गुजरात गौरव पुरस्कार",
+      "सरदार पटेल राष्ट्रीय पुरस्कार",
+      "विराट गुजरात सम्मान"
+    ],
+    "mcq_answer": "Vishisht Gujarat Garima Samman",
+    "id": "81d5751f23a37904",
+    "date": "2026-12-28",
+    "category_hi": "राज्य",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "विशिष्ट गुजरात गरिमा सम्मान"
+  },
+  {
+    "title_en": "Overview of Historical and Current US-Cuba Relations",
+    "title_hi": "अमेरिका-क्यूबा संबंधों के इतिहास और वर्तमान का अवलोकन",
+    "category": "International",
+    "summary_en": [
+      "Political friction between Washington and Havana intensified after Fidel Castro seized power during the 1959 Cuban Revolution and nationalized American enterprises.",
+      "The United States enacted a trade embargo in the early 1960s and severed diplomatic ties following major Cold War flashpoints like the Bay of Pigs invasion and the 1962 Cuban Missile Crisis.",
+      "Diplomatic ties were restored in 2015 under President Barack Obama, but subsequent administrations rolled back measures and applied renewed economic and military pressure through 2026."
+    ],
+    "summary_hi": [
+      "1959 कीक्यूबा क्रांति के दौरान फिदेल कास्त्रो के सत्ता संभालने और अमेरिकी उद्यमों का राष्ट्रीयकरण करने के बाद वाशिंगटन और हवाना के बीच राजनीतिक तनाव बढ़ गया।",
+      "संयुक्त राज्य अमेरिका ने 1960 के दशक की शुरुआत में व्यापार प्रतिबंध लगाए और बे ऑफ पिग्ज आक्रमण तथा 1962 के क्यूबा मिसाइल संकट जैसे शीत युद्ध के प्रमुख मोर्चों के बाद राजनयिक संबंध तोड़ दिए।",
+      "राष्ट्रपति बराक ओबामा के कार्यकाल में 2015 में राजनयिक संबंध बहाल किए गए थे, लेकिन बाद के प्रशासनों ने इन उपायों को वापस ले लिया और 2026 तक नए सिरे से आर्थिक तथा सैन्य दबाव डाला।"
+    ],
+    "mcq_question_en": "In which year did the Cuban Revolution successfully overthrow the government of Fulgencio Batista?",
+    "mcq_options_en": [
+      "1952",
+      "1959",
+      "1961",
+      "1962"
+    ],
+    "mcq_question_hi": "क्यूबा क्रांति ने किस वर्ष फुल्गेन्सियो बतिस्ता की सरकार का सफलतापूर्वक तख्तापलट किया था?",
+    "mcq_options_hi": [
+      "1952",
+      "1959",
+      "1961",
+      "1962"
+    ],
+    "mcq_answer": "1959",
+    "id": "c96250b5302ee20b",
+    "date": "2026-12-28",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "1959"
+  },
+  {
+    "title_en": "Chimpanzee Becomes First of Its Kind to Receive Pacemaker Implant",
+    "title_hi": "पेसमेकर प्रत्यारोपण प्राप्त करने वाला चिम्पांजी बना अपनी तरह का पहला जीव",
+    "category": "Science",
+    "summary_en": [
+      "A 35-year-old male chimpanzee named Roger became the first of his species to undergo a successful pacemaker procedure on 1st August 2026.",
+      "The surgery was conducted in Florida, USA, by a collaborative team of veterinary and human heart specialists.",
+      "Roger was suffering from a life-threatening cardiac issue known as complete heart block.",
+      "Medical professionals utilized a tiny leadless pacemaker to prevent any damage from the animal's active grooming habits.",
+      "Following a quick and successful operation, he has safely returned to his troop at the Save the Chimps sanctuary."
+    ],
+    "summary_hi": [
+      "रोजर नामक 35 वर्षीय नर चिम्पांजी 1 अगस्त 2026 को सफल पेसमेकर प्रक्रिया से गुजरने वाला अपनी प्रजाति का पहला जीव बन गया है।",
+      "यह सर्जरी संयुक्त रूप से पशु चिकित्सा और मानव हृदय विशेषज्ञों की एक टीम द्वारा संयुक्त राज्य अमेरिका के फ्लोरिडा में की गई थी।",
+      "रोजर पूर्ण हृदय अवरोध (कम्पलीट हार्ट ब्लॉक) नामक एक गंभीर हृदय स्थिति से पीड़ित था।",
+      "चिकित्सकों ने जानवर की सक्रिय रूप से संवारने की आदतों से होने वाले नुकसान को रोकने के लिए एक छोटे बिना तारों वाले (लीडलैस) पेसमेकर का उपयोग किया।",
+      "एक त्वरित और सफल ऑपरेशन के बाद, वह सुरक्षित रूप से सेव द चिम्प्स अभयारण्य में अपने समूह में वापस लौट आया है।"
+    ],
+    "mcq_question_en": "On which date did Roger the chimpanzee successfully undergo the historic pacemaker surgery?",
+    "mcq_options_en": [
+      "1st August 2026",
+      "15th July 2026",
+      "1st August 2022",
+      "10th August 2026"
+    ],
+    "mcq_question_hi": "चिम्पांजी रोजर की ऐतिहासिक पेसमेकर सर्जरी किस तारीख को सफलतापूर्वक संपन्न हुई थी?",
+    "mcq_options_hi": [
+      "1 अगस्त 2026",
+      "15 जुलाई 2026",
+      "1 अगस्त 2022",
+      "10 अगस्त 2026"
+    ],
+    "mcq_answer": "1st August 2026",
+    "id": "4edeb8db29d5d5d9",
+    "date": "2026-12-28",
+    "category_hi": "विज्ञान",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "1 अगस्त 2026"
+  },
+  {
+    "title_en": "Karnataka Introduces Digital Platform for Transferable Development Rights",
+    "title_hi": "कर्नाटक ने हस्तांतरणीय विकास अधिकारों के लिए डिजिटल प्लेटफॉर्म पेश किया",
+    "category": "State",
+    "summary_en": [
+      "On 27 December, 2026, the Chief Minister of Karnataka, D K Shivakumar, unveiled an online exchange platform for Transferable Development Rights known as e-DRC/e-TDR.",
+      "This system aims to establish a transparent marketplace for trading Development Rights Certificates, connecting landowners who sacrifice their land for public infrastructure projects with potential buyers.",
+      "Karnataka asserts it is the pioneer state in the nation to introduce such a digital exchange.",
+      "Initially, the platform covers the Greater Bengaluru Authority and Bengaluru Development Authority, with future expansions planned for the Bangalore Metropolitan Region Development Authority and other urban centers.",
+      "As of 25 Dec 2026, the portal hosted 123 active certificates representing roughly 4.7 lakh square meters of accessible development rights."
+    ],
+    "summary_hi": [
+      "27 दिसंबर 2026 को, कर्नाटक के मुख्यमंत्री डी के शिवकुमार ने ई-डीआरसी/ई-टीडीआर नामक हस्तांतरणीय विकास अधिकारों के लिए एक ऑनलाइन एक्सचेंज प्लेटफॉर्म का अनावरण किया।",
+      "इस प्रणाली का उद्देश्य विकास अधिकार प्रमाण पत्र के व्यापार के लिए एक पारदर्शी बाजार स्थापित करना है, जो सार्वजनिक बुनियादी ढांचा परियोजनाओं के लिए अपनी भूमि का त्याग करने वाले भूस्वामियों को संभावित खरीदारों से जोड़ता है।",
+      "कर्नाटक का दावा है कि वह ऐसा डिजिटल एक्सचेंज शुरू करने वाला देश का पहला राज्य है।",
+      "शुरुआत में, यह प्लेटफॉर्म ग्रेटर बेंगलुरु अथॉरिटी और बेंगलुरु विकास प्राधिकरण को कवर करता है, जिसमें बेंगलुरु महानगर क्षेत्र विकास प्राधिकरण और अन्य शहरी केंद्रों के लिए भविष्य में विस्तार की योजना है।",
+      "25 दिसंबर 2026 तक, पोर्टल पर 123 सक्रिय प्रमाण पत्र मौजूद थे जो लगभग 4.7 लाख वर्ग मीटर सुलभ विकास अधिकारों का प्रतिनिधित्व करते हैं।"
+    ],
+    "mcq_question_en": "When was the e-DRC/e-TDR online exchange platform launched in Karnataka?",
+    "mcq_options_en": [
+      "25 December, 2026",
+      "27 December, 2026",
+      "31 December, 2026",
+      "26 January, 2027"
+    ],
+    "mcq_question_hi": "कर्नाटक में ई-डीआरसी/ई-टीडीआर ऑनलाइन एक्सचेंज प्लेटफॉर्म कब लॉन्च किया गया था?",
+    "mcq_options_hi": [
+      "25 दिसंबर, 2026",
+      "27 दिसंबर, 2026",
+      "31 दिसंबर, 2026",
+      "26 जनवरी, 2027"
+    ],
+    "mcq_answer": "27 December, 2026",
+    "id": "e73b26a38034878a",
+    "date": "2026-12-28",
+    "category_hi": "राज्य",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "27 दिसंबर, 2026"
+  },
+  {
+    "title_en": "Shafali Verma Becomes First Woman Cricketer to Score 1,000 T20I Runs in a Calendar Year",
+    "title_hi": "शफाली वर्मा कैलेंडर वर्ष में 1,000 टी20 अंतरराष्ट्रीय रन बनाने वाली पहली महिला क्रिकेटर बनीं",
+    "category": "Sports",
+    "summary_en": [
+      "Indian opener and vice-captain Shafali Verma became the first woman cricketer to accumulate 1,000 runs in Women's T20I matches within a single calendar year.",
+      "She achieved this milestone during the opening T20I against South Africa at Willowmoore Park in Benoni on December 26, 2026, scoring an unbeaten 61 runs from 45 balls.",
+      "Her total for the year reached 1,052 runs across 28 T20Is, guiding India to a five-wicket victory and a 1-0 lead in the series.",
+      "Shafali is also the fourth Indian cricketer overall across men's and women's T20Is to cross the 1,000-run mark in a calendar year."
+    ],
+    "summary_hi": [
+      "भारतीय ओपनर और उप-कप्तान शफाली वर्मा एक ही कैलेंडर वर्ष में महिला टी20 अंतरराष्ट्रीय मैचों में 1,000 रन बनाने वाली पहली महिला क्रिकेटर बन गई हैं।",
+      "उन्होंने यह उपलब्धि 26 दिसंबर 2026 को बेनोनी के विलोमूर पार्क में दक्षिण अफ्रीका के खिलाफ पहले टी20 मैच के दौरान 45 गेंदों में नाबाद 61 रन बनाकर हासिल की।",
+      "वर्ष के दौरान 28 टी20 मैचों में उनका कुल स्कोर 1,052 रन हो गया, जिससे भारत को पांच विकेट से जीत और श्रृंखला में 1-0 की बढ़त मिली।",
+      "शफाली पुरुष और महिला दोनों टी20 अंतरराष्ट्रीय मैचों में एक कैलेंडर वर्ष में 1,000 रन का आंकड़ा पार करने वाली कुल चौथी भारतीय क्रिकेटर भी हैं।"
+    ],
+    "mcq_question_en": "How many total T20I runs did Shafali Verma score in the year 2026 to set the record?",
+    "mcq_options_en": [
+      "1,000 runs",
+      "1,052 runs",
+      "1,164 runs",
+      "1,343 runs"
+    ],
+    "mcq_question_hi": "रिकॉर्ड बनाने के लिए शफाली वर्मा ने वर्ष 2026 में कुल कितने टी20 अंतरराष्ट्रीय रन बनाए?",
+    "mcq_options_hi": [
+      "1,000 रन",
+      "1,052 रन",
+      "1,164 रन",
+      "1,343 रन"
+    ],
+    "mcq_answer": "1,052 runs",
+    "id": "049c6b78ec018627",
+    "date": "2026-12-28",
+    "category_hi": "खेल",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "1,052 रन"
+  },
+  {
+    "title_en": "Vice President Launches Dweepotsav 2026 in Andaman and Nicobar Islands",
+    "title_hi": "उपराष्ट्रपति ने अंडमान और निकोबार द्वीप समूह में द्वीपोट्सव 2026 का उद्घाटन किया",
+    "category": "National",
+    "summary_en": [
+      "The Vice President of India launched the Island Tourism Festival Dweepotsav 2026 on December 27, 2026, at Sri Vijaya Puram.",
+      "The event aims to showcase the cultural heritage, natural landscapes, and tourism appeal of the union territory to global and local travelers.",
+      "Andaman and Nicobar Islands feature prominent attractions including Radhanagar Beach, Cellular Jail, and Barren Island, which hosts India's lone active volcano."
+    ],
+    "summary_hi": [
+      "भारत के उपराष्ट्रपति ने 27 दिसंबर 2026 को श्री विजयपुरम में द्वीपोट्सव 2026 द्वीप पर्यटन महोत्सव की शुरुआत की।",
+      "इस आयोजन का उद्देश्य केंद्र शासित प्रदेश की सांस्कृतिक विरासत, प्राकृतिक दृश्यों और पर्यटन आकर्षण को वैश्विक और स्थानीय यात्रियों के सामने प्रदर्शित करना है।",
+      "अंडमान और निकोबार द्वीप समूह में राधानगर बीच, सेलुलर जेल और बैरन द्वीप जैसे प्रमुख आकर्षण शामिल हैं, जहां भारत का एकमात्र सक्रिय ज्वालामुखी स्थित है।"
+    ],
+    "mcq_question_en": "Who inaugurated the Island Tourism Festival Dweepotsav 2026 on December 27, 2026?",
+    "mcq_options_en": [
+      "Prime Minister of India",
+      "Vice-President of India",
+      "Lieutenant Governor of Andaman and Nicobar",
+      "Tourism Minister of India"
+    ],
+    "mcq_question_hi": "27 दिसंबर 2026 को द्वीपोट्सव 2026 द्वीप पर्यटन महोत्सव का उद्घाटन किसने किया?",
+    "mcq_options_hi": [
+      "भारत के प्रधानमंत्री",
+      "भारत के उपराष्ट्रपति",
+      "अंडमान और निकोबार के उपराज्यपाल",
+      "भारत के पर्यटन मंत्री"
+    ],
+    "mcq_answer": "Vice-President of India",
+    "id": "3342090748b4aa47",
+    "date": "2026-12-28",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "भारत के उपराष्ट्रपति"
+  },
+  {
+    "title_en": "PM Modi Leads Sixth National Conference of Chief Secretaries in New Delhi",
+    "title_hi": "प्रधानमंत्री मोदी ने नई दिल्ली में छठे मुख्य सचिवों के राष्ट्रीय सम्मेलन की अध्यक्षता की",
+    "category": "National",
+    "summary_en": [
+      "Prime Minister Narendra Modi led the two-day Sixth National Conference of Chief Secretaries held in New Delhi on 26 and 27 December, 2026.",
+      "The meeting brought together top officials from the Centre, States, and Union Territories to boost national progress guided by cooperative federalism.",
+      "Discussions centered around matching state strategies with the Viksit Bharat @2047 goal, alongside better governance and economic growth.",
+      "The event focused on four core themes: Viksit Rajya for Viksit Bharat @2047, Mining for Economic Growth and Strengthening State Finances, Technology in Governance, and Accelerating Linear Infrastructure Projects.",
+      "The Prime Minister stressed various priorities including transforming Nasha Mukt Bharat into a Jan Andolan, boosting exports via Free Trade Agreements, and building international-standard tourism spots."
+    ],
+    "summary_hi": [
+      "प्रधान मंत्री नरेंद्र मोदी ने 26 और 27 दिसंबर, 2026 को नई दिल्ली में आयोजित दो दिवसीय छठे मुख्य सचिवों के राष्ट्रीय सम्मेलन का नेतृत्व किया।",
+      "इस बैठक में सहकारी संघवाद के मार्गदर्शन में राष्ट्रीय प्रगति को बढ़ावा देने के लिए केंद्र, राज्यों और केंद्र शासित प्रदेशों के शीर्ष अधिकारियों को एक साथ लाया गया।",
+      "चर्चाएँ बेहतर शासन और आर्थिक विकास के साथ-साथ विकसित भारत @2047 लक्ष्य के साथ राज्य की रणनीतियों के मिलान पर केंद्रित थीं।",
+      "इस कार्यक्रम में चार मुख्य विषयों पर ध्यान केंद्रित किया गया: विकसित भारत @2047 के लिए विकसित राज्य, आर्थिक विकास के लिए खनन और राज्य के वित्त को मजबूत करना, शासन में प्रौद्योगिकी, और रैखिक बुनियादी ढांचा परियोजनाओं में तेजी लाना।",
+      "प्रधान मंत्री ने नशा मुक्त भारत को जन आंदोलन के रूप में बदलने, मुक्त व्यापार समझौतों के माध्यम से निर्यात को बढ़ावा देने और अंतरराष्ट्रीय स्तर के पर्यटन स्थलों के निर्माण सहित विभिन्न प्राथमिकताओं पर जोर दिया।"
+    ],
+    "mcq_question_en": "Where was the Sixth National Conference of Chief Secretaries held?",
+    "mcq_options_en": [
+      "Dharamshala",
+      "New Delhi",
+      "Mumbai",
+      "Bengaluru"
+    ],
+    "mcq_question_hi": "छठे मुख्य सचिवों का राष्ट्रीय सम्मेलन कहाँ आयोजित किया गया था?",
+    "mcq_options_hi": [
+      "धर्मशाला",
+      "नई दिल्ली",
+      "मुंबई",
+      "बेंगलुरु"
+    ],
+    "mcq_answer": "New Delhi",
+    "id": "3e23994e960f7324",
+    "date": "2026-12-28",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "नई दिल्ली"
+  },
+  {
+    "title_en": "Himanta Biswa Sarma Secures Third Successive Term as Badminton Association of India Chief",
+    "title_hi": "हिमंत बिस्वा सरमा ने लगातार तीसरे कार्यकाल के लिए बैडमिंटन एसोसिएशन ऑफ इंडिया के प्रमुख के रूप में जीत हासिल की",
+    "category": "Sports",
+    "summary_en": [
+      "Himanta Biswa Sarma secured his third consecutive term as President of the Badminton Association of India without opposition on 26 December 2026.",
+      "General Secretary Sanjay Mishra and Treasurer Arun Lakhani also kept their respective posts for the 2026 to 2030 term.",
+      "Former world champion P V Sindhu and former world No. 1 Kidambi Srikanth will serve as representatives of the Athletes Committee on the new executive body.",
+      "The 2026 BAI elections marked one of the initial association polls held under the National Sports Governance Act framework."
+    ],
+    "summary_hi": [
+      "हिमंत बिस्वा सरमा ने 26 दिसंबर 2026 को बिना किसी विरोध के लगातार तीसरे कार्यकाल के लिए बैडमिंटन एसोसिएशन ऑफ इंडिया के अध्यक्ष के रूप में जीत हासिल की।",
+      "महासचिव संजय मिश्रा और कोषाध्यक्ष अरुण लखानी ने भी 2026 से 2030 की अवधि के लिए अपने-अपने पद बरकरार रखे।",
+      "पूर्व विश्व चैंपियन पी.वी. सिंधु और पूर्व विश्व नंबर 1 किदांबी श्रीकांत नई कार्यकारी संस्था में एथलीट समिति के प्रतिनिधि के रूप में कार्य करेंगे।",
+      "2026 के बीＡआई चुनाव राष्ट्रीय खेल शासन अधिनियम के ढांचे के तहत आयोजित शुरुआती संघ चुनावों में से एक थे।"
+    ],
+    "mcq_question_en": "Who was re-elected unopposed as the President of the Badminton Association of India on 26 December 2026?",
+    "mcq_options_en": [
+      "Sanjay Mishra",
+      "Himanta Biswa Sarma",
+      "Arun Lakhani",
+      "Pullela Gopichand"
+    ],
+    "mcq_question_hi": "26 दिसंबर 2026 को बैडमिंटन एसोसिएशन ऑफ इंडिया के अध्यक्ष के रूप में निर्विरोध किसे पुनः चुना गया?",
+    "mcq_options_hi": [
+      "संजय मिश्रा",
+      "हिमंत बिस्वा सरमा",
+      "अरुण लखानी",
+      "पुलेला गोपीचंद"
+    ],
+    "mcq_answer": "Himanta Biswa Sarma",
+    "id": "a154ab456d4d90c9",
+    "date": "2026-12-28",
+    "category_hi": "खेल",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "हिमंत बिस्वा सरमा"
+  },
+  {
+    "title_en": "China Plans Tianwen-4 Mission to Jupiter and Callisto by 2030",
+    "title_hi": "चीन ने 2030 तक बृहस्पति और कैलिस्टो के लिए तियानवेन-4 मिशन की योजना बनाई",
+    "category": "Science",
+    "summary_en": [
+      "China National Space Administration aims to dispatch the Tianwen-4 mission near 2030 utilizing a Long March 5 launch vehicle.",
+      "The spacecraft structure includes an orbiter and a lander to investigate Jupiter and land softly on its moon Callisto.",
+      "The mission plans to reach the Jovian system by 2035 and attempt a landing on Callisto in 2038.",
+      "Gravity-assist assists from Venus and Earth will be utilized along the route to minimize fuel usage.",
+      "Scientific goals involve analyzing Callisto's surface makeup, geological history, magnetic field, and the origin of the Jovian system.",
+      "Callisto, spotted by Galileo Galilei in 1610, is the outer Galilean moon and might host a subsurface salty ocean."
+    ],
+    "summary_hi": [
+      "चीन राष्ट्रीय अंतरिक्ष प्रशासन का लक्ष्य लॉन्ग मार्च 5 प्रक्षेपण यान का उपयोग करके 2030 के आसपास तियानवेन-4 मिशन भेजना है।",
+      "अंतरिक्ष यान संरचना में बृहस्पति की जांच करने और इसके चंद्रमा कैलिस्टो पर सॉफ्ट लैंडिंग करने के लिए एक ऑर्बिटर और एक लैंडर शामिल हैं।",
+      "मिशन के 2035 तक जोवियन प्रणाली तक पहुंचने और 2038 में कैलिस्टो पर लैंडिंग का प्रयास करने की योजना है।",
+      "ईंधन की खपत को कम करने के लिए मार्ग के दौरान शुक्र और पृथ्वी की गुरुत्वाकर्षण-सहायता युद्धाभ्यास का उपयोग किया जाएगा।",
+      "वैज्ञानिक लक्ष्यों में कैलिस्टो की सतह की बनावट, भूवैज्ञानिक इतिहास, चुंबकीय क्षेत्र और जोवियन प्रणाली की उत्पत्ति का विश्लेषण करना शामिल है।",
+      "कैलिस्टो, जिसे 1610 में गैलीलियो गैलीली ने खोजा था, सबसे बाहरी गैलीलियन चंद्रमा है और इसके नीचे एक उपसतह नमकीन महासागर हो सकता है।"
+    ],
+    "mcq_question_en": "In which year is China's Tianwen-4 mission proposed to be launched?",
+    "mcq_options_en": [
+      "2025",
+      "2030",
+      "2035",
+      "2038"
+    ],
+    "mcq_question_hi": "चीन का तियानवेन-4 मिशन किस वर्ष लॉन्च करने का प्रस्ताव है?",
+    "mcq_options_hi": [
+      "2025",
+      "2030",
+      "2035",
+      "2038"
+    ],
+    "mcq_answer": "2030",
+    "id": "33747fa6578154e7",
+    "date": "2026-12-28",
+    "category_hi": "विज्ञान",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "2030"
+  },
+  {
+    "title_en": "Study Reveals Human-Wildlife Bond with Western Hoolock Gibbons in Assam",
+    "title_hi": "असम में पश्चिमी हूलॉक गिब्बन के साथ मानव-वन्यजीव संबंधों पर अध्ययन प्रकाश में आया",
+    "category": "Environment",
+    "summary_en": [
+      "Recent research in the journal Revue d'ethnoécologie focused on the coexistence of western hoolock gibbons and locals in Barekuri, a group of 25 villages located in Assam's Tinsukia district.",
+      "This primate is India's sole indigenous non-human ape, found natively in northeastern India, western Myanmar, and Bangladesh.",
+      "The species is classified as Endangered by the IUCN, listed under CITES Appendix I, and protected under Schedule I of the Wildlife Protection Act, 1972.",
+      "Hollongapar Gibbon Wildlife Sanctuary in Assam's Jorhat district covers about 20.98 square kilometers and is the country's only sanctuary named after gibbons."
+    ],
+    "summary_hi": [
+      "रेव्यू डी'एथनोएकोलोजी पत्रिका में प्रकाशित हालिया शोध असम के तिनसुकिया जिले के 25 गांवों के समूह बारेकुरी में पश्चिमी हूलॉक गिब्बन और स्थानीय लोगों के सह-अस्तित्व पर केंद्रित था।",
+      "यह प्राइमेट भारत का एकमात्र स्वदेशी गैर-मानव वानर है, जो मुख्य रूप से उत्तर पूर्व भारत, पश्चिमी म्यांमार और बांग्लादेश में पाया जाता है।",
+      "इस प्रजाति को IUCN द्वारा लुप्तप्राय के रूप में वर्गीकृत किया गया है, CITES परिशिष्ट I के तहत सूचीबद्ध किया गया है, और वन्यजीव संरक्षण अधिनियम, 1972 की अनुसूची I के तहत संरक्षित किया गया है।",
+      "असम के जोरहट जिले में स्थित हूलोंगपार गिब्बन वन्यजीव अभयारण्य लगभग 20.98 वर्ग किलोमीटर क्षेत्र में फैला है और यह देश का एकमात्र ऐसा अभयारण्य है जिसका नाम गिब्बन के नाम पर रखा गया है।"
+    ],
+    "mcq_question_en": "What is the conservation status of the Western Hoolock Gibbon according to the IUCN?",
+    "mcq_options_en": [
+      "Critically Endangered",
+      "Endangered",
+      "Vulnerable",
+      "Least Concern"
+    ],
+    "mcq_question_hi": "IUCN के अनुसार पश्चिमी हूलॉक गिब्बन की संरक्षण स्थिति क्या है?",
+    "mcq_options_hi": [
+      "अति संकटग्रस्त",
+      "संकटग्रस्त",
+      "सुभेद्य",
+      "कम चिंताजनक"
+    ],
+    "mcq_answer": "Endangered",
+    "id": "25969cd26dff3b62",
+    "date": "2026-12-28",
+    "category_hi": "Environment",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "संकटग्रस्त"
+  },
+  {
+    "title_en": "Gulf of Mannar and Thane Creek Top Coastal Protected Areas Assessment",
+    "title_hi": "मन्नार की खाड़ी और ठाणे क्रीक तटीय संरक्षित क्षेत्र मूल्यांकन में शीर्ष पर",
+    "category": "Environment",
+    "summary_en": [
+      "The Gulf of Mannar Marine National Park in Tamil Nadu and the Thane Creek Flamingo Wildlife Sanctuary in Maharashtra achieved the highest Management Effectiveness Evaluation score of 80.23% in the initial nationwide evaluation of coastal and marine protected areas.",
+      "India's first nationwide assessment evaluated 108 Coastal and Marine Protected Areas for the 2024 to 2026 period, recording a national average score of 71%.",
+      "The evaluation was conducted by the Wildlife Institute of India together with the Ministry of Environment, Forest and Climate Change and GIZ, following the IUCN-WCPA framework.",
+      "The Gulf of Mannar Marine National Park spans around 560 square kilometers across 21 uninhabited islands and adjacent marine waters, forming the core of South and Southeast Asia's first marine biosphere reserve established in 1989."
+    ],
+    "summary_hi": [
+      "तमिलनाडु में मन्नार की खाड़ी समुद्री राष्ट्रीय उद्यान और महाराष्ट्र में ठाणे क्रीक फ्लेमिंगो वन्यजीव अभयारण्य ने तटीय और समुद्री संरक्षित क्षेत्रों के पहले राष्ट्रव्यापी मूल्यांकन में 80.23% का उच्चतम प्रबंधन प्रभावशीलता मूल्यांकन स्कोर प्राप्त किया है।",
+      "भारत के पहले राष्ट्रव्यापी मूल्यांकन में 2024 से 2026 की अवधि के लिए 108 तटीय और समुद्री संरक्षित क्षेत्रों का आकलन किया गया, जिसमें राष्ट्रीय औसत स्कोर 71% दर्ज किया गया।",
+      "यह मूल्यांकन भारतीय वन्यजीव संस्थान द्वारा पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय तथा जीआईजेड के सहयोग से आईयूसीएन-डब्ल्यूसीपीए ढांचे के आधार पर किया गया था।",
+      "मन्नार की खाड़ी समुद्री राष्ट्रीय उद्यान 21 निर्जन द्वीपों और आसपास के समुद्री जल में लगभग 560 वर्ग किलोमीटर क्षेत्र में फैला है, जो 1989 में स्थापित दक्षिण और दक्षिण-पूर्व एशिया के पहले समुद्री बायोस्फीयर रिजर्व का मुख्य क्षेत्र बनाता है।"
+    ],
+    "mcq_question_en": "What was the highest Management Effectiveness Evaluation score achieved in India's first nationwide assessment of coastal and marine protected areas?",
+    "mcq_options_en": [
+      "71%",
+      "77.90%",
+      "80.23%",
+      "85.50%"
+    ],
+    "mcq_question_hi": "तटीय और समुद्री संरक्षित क्षेत्रों के भारत के पहले राष्ट्रव्यापी मूल्यांकन में प्राप्त उच्चतम प्रबंधन प्रभावशीलता मूल्यांकन स्कोर कितना था?",
+    "mcq_options_hi": [
+      "71%",
+      "77.90%",
+      "80.23%",
+      "85.50%"
+    ],
+    "mcq_answer": "80.23%",
+    "id": "710d074ccbec80a9",
+    "date": "2026-12-28",
+    "category_hi": "Environment",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "80.23%"
+  },
+  {
+    "title_en": "Great Nicobar Project Faces Allegations of Coercing Nicobarese Over Ancestral Lands",
+    "title_hi": "ग्रेट निकोबार परियोजना पर पैतृक भूमि के लिए निकोबारी समुदाय पर दबाव बनाने के आरोप",
+    "category": "Environment",
+    "summary_en": [
+      "The Tribal Council of Great and Little Nicobar stated that the local administration is forcing the Nicobarese population to surrender claims on their traditional village, Chingenh, for the ₹92,000-crore Great Nicobar Island Project.",
+      "The Andaman and Nicobar Islands Integrated Development Corporation (ANIIDCO) is leading the project, which has a financial layout between ₹72,000 and ₹92,000 crore.",
+      "The development footprint spans 166.10 sq. km, comprising 130.75 sq. km of forest land and 35.35 sq. km of revenue land.",
+      "Out of 84.10 sq. km overlapping the Tribal Reserve, 73.07 sq. km is planned for de-notification alongside 76.98 sq. km proposed as a compensatory tribal reserve.",
+      "The initiative includes four key elements: an International Container Transhipment Port at Galathea Bay, a Greenfield International Airport, a 450 MVA power plant, and an Integrated Township.",
+      "The region is inhabited by the Nicobarese tribe and the Shompen, a Particularly Vulnerable Tribal Group of 200–300 members protected under the Shompen Policy, 2015."
+    ],
+    "summary_hi": [
+      "ग्रेट और लिटिल निकोबार की ट्राइबल काउंसिल ने बताया कि स्थानीय प्रशासन ₹92,000-करोड़ की ग्रेट निकोबार द्वीप परियोजना के लिए निकोबारी आबादी को उनके पारंपरिक गांव चिंगेह से दावे छोड़ने के वास्ते मजबूर कर रहा है।",
+      "अंडमान और निकोबार द्वीप समूह एकीकृत विकास निगम (ANIIDCO) इस परियोजना का नेतृत्व कर रहा है, जिसका वित्तीय परिव्यय ₹72,000 से ₹92,000 करोड़ के बीच है।",
+      "इस विकास क्षेत्र का कुल क्षेत्रफल 166.10 वर्ग किमी है, जिसमें 130.75 वर्ग किमी वन भूमि और 35.35 वर्ग किमी राजस्व भूमि शामिल है।",
+      "आदिवासी रिजर्व से ओवरलैप होने वाले 84.10 वर्ग किमी में से, 73.07 वर्ग किमी को डी-नोटिफ़ाई करने का प्रस्ताव है और 76.98 वर्ग किमी को पूरक आदिवासी रिजर्व के रूप में प्रस्तावित किया गया है।",
+      "इस पहल में चार मुख्य घटक शामिल हैं: गैलथिया खाड़ी में एक अंतरराष्ट्रीय कंटेनर ट्रांसशिपमेंट पोर्ट, एक ग्रीनफील्ड अंतरराष्ट्रीय हवाई अड्डा, 450 एमवीए बिजली संयंत्र, और एक एकीकृत टाउनशिप।",
+      "इस क्षेत्र में निकोबारी जनजाति और शोम्पेन निवास करते हैं, जो 200-300 व्यक्तियों का एक विशेष रूप से संवेदनशील जनजातीय समूह (PVTG) है और शोम्पेन नीति, 2015 के तहत संरक्षित है।"
+    ],
+    "mcq_question_en": "What is the total land footprint of the Great Nicobar Island Project?",
+    "mcq_options_en": [
+      "130.75 sq. km",
+      "166.10 sq. km",
+      "84.10 sq. km",
+      "76.98 sq. km"
+    ],
+    "mcq_question_hi": "ग्रेट निकोबार द्वीप परियोजना का कुल भूमि पदचिह्न (land footprint) कितना है?",
+    "mcq_options_hi": [
+      "130.75 वर्ग किमी",
+      "166.10 वर्ग किमी",
+      "84.10 वर्ग किमी",
+      "76.98 वर्ग किमी"
+    ],
+    "mcq_answer": "166.10 sq. km",
+    "id": "124a59f9c4ff38e9",
+    "date": "2026-12-28",
+    "category_hi": "Environment",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "166.10 वर्ग किमी"
+  },
+  {
+    "title_en": "Centre Proposes Amendments to Railways Act, 1989 for High-Speed Corridors",
+    "title_hi": "केंद्र सरकार ने हाई-स्पीड कॉरिडोर के लिए रेलवे अधिनियम, 1989 में संशोधन का प्रस्ताव रखा",
+    "category": "Economy",
+    "summary_en": [
+      "The Central Government has suggested modifications to the Railways Act, 1989 to create an independent regulatory and safety system for high-speed rail networks, such as the bullet train initiative.",
+      "The draft legislation allows the Centre to define specific networks as notified railways, exempting them from certain existing rules and broadening the definition of railway infrastructure.",
+      "The National Investigation Agency is proposed to be empowered to probe grave crimes related to intentional sabotage or attempted sabotage of trains.",
+      "Fines for specific violations have been increased, including ₹2,000 for unauthorized removal of passenger items and ₹3,000 for intentional damage to coach fittings.",
+      "The Commission of Railway Safety operates as a statutory body under the Ministry of Civil Aviation from its headquarters in Lucknow, Uttar Pradesh."
+    ],
+    "summary_hi": [
+      "केंद्र सरकार ने बुलेट ट्रेन परियोजना जैसे हाई-स्पीड रेल नेटवर्क के लिए एक स्वतंत्र नियामक और सुरक्षा प्रणाली बनाने हेतु रेलवे अधिनियम, 1989 में बदलाव का सुझाव दिया है।",
+      "प्रस्तावित कानून केंद्र को विशिष्ट नेटवर्क को अधिसूचित रेलवे के रूप में नामित करने, उन्हें कुछ मौजूदा नियमों से छूट देने और रेलवे बुनियादी ढांचे की परिभाषा का विस्तार करने की अनुमति देता है।",
+      "ट्रेनों को जानबूझकर पटरी से उतारने या ऐसा प्रयास करने से संबंधित गंभीर अपराधों की जांच करने के लिए राष्ट्रीय जांच एजेंसी को अधिकार देने का प्रस्ताव है।",
+      "विशिष्ट उल्लंघनों के लिए जुर्माने बढ़ा दिए गए हैं, जिसमें यात्रियों के उपयोग की वस्तुओं को अनधिकृत रूप से हटाने पर 2,000 रुपये और कोच की फिटिंग को जानबूझकर नुकसान पहुंचाने पर 3,000 रुपये शामिल हैं।",
+      "रेलवे सुरक्षा आयोग लखनऊ, उत्तर प्रदेश में अपने मुख्यालय से नागरिक उड्डयन मंत्रालय के तहत एक वैधानिक निकाय के रूप में काम करता है।"
+    ],
+    "mcq_question_en": "What is the fine for intentional damage to railway coach fittings under the proposed amendments?",
+    "mcq_options_en": [
+      "₹1,000",
+      "₹2,000",
+      "₹3,000",
+      "₹5,000"
+    ],
+    "mcq_question_hi": "प्रस्तावित संशोधनों के तहत रेलवे कोच फिटिंग को जानबूझकर नुकसान पहुंचाने पर कितना जुर्माना है?",
+    "mcq_options_hi": [
+      "₹1,000",
+      "₹2,000",
+      "₹3,000",
+      "₹5,000"
+    ],
+    "mcq_answer": "₹3,000",
+    "id": "b5aa9e5af6dfb17f",
+    "date": "2026-12-28",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "₹3,000"
+  },
+  {
+    "title_en": "President Murmu Presents Pradhan Mantri Rashtriya Bal Puraskar 2026 on Veer Bal Diwas",
+    "title_hi": "वीर बाल दिवस पर राष्ट्रपति मुर्मू ने प्रदान किए प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026",
+    "category": "Awards",
+    "summary_en": [
+      "President Droupadi Murmu presented the Pradhan Mantri Rashtriya Bal Puraskar 2026 to 22 children representing 16 States and Union Territories on December 26, Veer Bal Diwas.",
+      "The accolade is among India's highest civilian recognitions for minors, acknowledging remarkable accomplishments and significant societal impact.",
+      "Administered by the Ministry of Women and Child Development, the annual distinction is presented by the nation's President.",
+      "Eligible applicants must be Indian residents between the ages of 5 and 18, with achievements attained during the preceding two years.",
+      "Each laureate receives a medal, certificate, and citation selected via the Rashtriya Puraskar Portal across fields including bravery, culture, environment, science, social service, and sports."
+    ],
+    "summary_hi": [
+      "राष्ट्रपति द्रौपदी मुर्मू ने 26 दिसंबर, वीर बाल दिवस के अवसर पर 16 राज्यों और केंद्र शासित प्रदेशों के 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 से सम्मानित किया।",
+      "यह सम्मान बच्चों के लिए देश के सर्वोच्च नागरिक सम्मानों में से एक है, जो असाधारण उपलब्धियों और समाज में उत्कृष्ट योगदान को मान्यता देता है।",
+      "महिला एवं बाल विकास मंत्रालय द्वारा संचालित यह वार्षिक पुरस्कार भारत के राष्ट्रपति द्वारा प्रदान किया जाता है।",
+      "योग्य आवेदक 5 वर्ष से अधिक और 18 वर्ष से कम आयु के भारतीय नागरिक होने चाहिए, जिनकी उपलब्धियां नामांकन की अंतिम तिथि से पिछले दो वर्षों के भीतर की होनी चाहिए।",
+      "प्रत्येक विजेता को वीरता, संस्कृति, पर्यावरण, विज्ञान, समाज सेवा और खेल जैसे क्षेत्रों में राष्ट्रीय पुरस्कार पोर्टल के माध्यम से चयनित होने पर एक पदक, प्रमाण पत्र और प्रशस्ति पत्र प्राप्त होता है।"
+    ],
+    "mcq_question_en": "How many children received the Pradhan Mantri Rashtriya Bal Puraskar 2026?",
+    "mcq_options_en": [
+      "20 children",
+      "22 children",
+      "25 children",
+      "16 children"
+    ],
+    "mcq_question_hi": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 कितने बच्चों को प्रदान किया गया?",
+    "mcq_options_hi": [
+      "20 बच्चे",
+      "22 बच्चे",
+      "25 बच्चे",
+      "16 बच्चे"
+    ],
+    "mcq_answer": "22 children",
+    "id": "c4bd355708123810",
+    "date": "2026-12-28",
+    "category_hi": "पुरस्कार",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "22 बच्चे"
+  },
+  {
+    "title_en": "Tarali Pumped Storage Project Sparks Debate on Energy Storage and Ecology in Maharashtra",
+    "title_hi": "महाराष्ट्र में ताराली पम्प्ड स्टोरेज प्रोजेक्ट ने ऊर्जा भंडारण और पारिस्थितिकी पर बहस छेड़ी",
+    "category": "National",
+    "summary_en": [
+      "The Tarali Pumped Storage Project controversy in Maharashtra brings to light the struggle between fulfilling India's energy storage demands and protecting the environment.",
+      "Pumped Hydro Storage relies on gravitational potential energy, pumping water to a higher reservoir using surplus power and releasing it via turbines when demand peaks.",
+      "India currently features 7.43 GW of operational pumped storage capacity, with 11 projects totaling 87 GW under development for launch from 2027 to 2029.",
+      "A government Viability Gap Funding scheme worth ₹17,500 crore supports grid-scale storage from 2026-27 to 2030-31, targeting 60 GWh for PHS, 30 GWh for BESS, and 2 GWh for emerging technologies."
+    ],
+    "summary_hi": [
+      "महाराष्ट्र में ताराली पम्प्ड स्टोरेज प्रोजेक्ट विवाद भारत की ऊर्जा भंडारण आवश्यकताओं को पूरा करने और पर्यावरण की रक्षा के बीच के संघर्ष को सामने लाता है।",
+      "पम्प्ड हाइड्रो स्टोरेज गुरुत्वाकर्षण स्थितिज ऊर्जा का उपयोग करता है, अतिरिक्त बिजली का उपयोग करके पानी को ऊपरी जलाशय में पंप करता है और मांग अधिक होने पर टर्बाइनों के माध्यम से इसे छोड़ता है।",
+      "भारत में वर्तमान में 7.43 गीगावाट की स्थापित पम्प्ड स्टोरेज क्षमता है, जिसमें 11 परियोजनाएं जिनकी संयुक्त क्षमता 87 गीगावाट है, 2027 से 2029 के बीच चालू होने के लिए निर्माणाधीन हैं।",
+      "एक सरकारी व्यवहार्यता अंतर वित्तपोषण योजना जिसकी कीमत ₹17,500 करोड़ है, 2026-27 से 2030-31 तक ग्रिड-पैमाने पर ऊर्जा भंडारण का समर्थन करती है, जिसमें PHS के लिए 60 GWh, BESS के लिए 30 GWh और उभरती प्रौद्योगिकियों के लिए 2 GWh का लक्ष्य है।"
+    ],
+    "mcq_question_en": "What is the total combined capacity of the 11 pumped storage projects currently under construction in India?",
+    "mcq_options_en": [
+      "7.43 GW",
+      "60 GW",
+      "87 GW",
+      "17,500 GW"
+    ],
+    "mcq_question_hi": "भारत में वर्तमान में निर्माणाधीन 11 पम्प्ड स्टोरेज परियोजनाओं की कुल संयुक्त क्षमता कितनी है?",
+    "mcq_options_hi": [
+      "7.43 गीगावाट",
+      "60 गीगावाट",
+      "87 गीगावाट",
+      "17,500 गीगावाट"
+    ],
+    "mcq_answer": "87 GW",
+    "id": "fa90a655c2b19a6d",
+    "date": "2026-12-28",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "87 गीगावाट"
+  },
+  {
+    "title_en": "Cybersecurity Vulnerabilities in Indian Banking Sector",
+    "title_hi": "भारतीय बैंकिंग क्षेत्र में साइबर सुरक्षा की कमज़ोरियां",
+    "category": "Economy",
+    "summary_en": [
+      "Recent cyber security breaches at major lenders like State Bank of India and Bank of Maharashtra have highlighted critical gaps in India's financial framework.",
+      "The Reserve Bank of India serves as the regulatory authority overseeing cybersecurity norms for financial institutions.",
+      "Bank of Maharashtra faced a fraudulent incident accounting for ₹92.54 crore via 1,113 illegal transfers.",
+      "Personal data concerning roughly 3,897 State Bank of India account holders was leaked onto the dark web.",
+      "Key digital security threats include phishing attacks, ransomware, DDoS incidents, and AI-driven cyber offenses."
+    ],
+    "summary_hi": [
+      "भारतीय स्टेट बैंक और बैंक ऑफ महाराष्ट्र जैसे प्रमुख ऋणदाताओं में हालिया साइबर सुरक्षा उल्लंघनों ने भारत के वित्तीय ढांचे में महत्वपूर्ण कमज़ोरियों को उजागर किया है।",
+      "भारतीय रिजर्व बैंक वित्तीय संस्थानों के लिए साइबर सुरक्षा मानदंडों की देखरेख करने वाला नियामक प्राधिकरण है।",
+      "बैंक ऑफ महाराष्ट्र को 1,113 अवैध हस्तांतरण के माध्यम से ₹92.54 करोड़ की धोखाधड़ी वाली घटना का सामना करना पड़ा।",
+      "भारतीय स्टेट बैंक के लगभग 3,897 खाताधारकों से संबंधित व्यक्तिगत डेटा डार्क वेब पर लीक हो गया था।",
+      "प्रमुख डिजिटल सुरक्षा खतरों में फ़िशिंग हमले, रैंसमवेयर, डीडीओएस घटनाएं और एआई-संचालित साइबर अपराध शामिल हैं।"
+    ],
+    "mcq_question_en": "How much financial fraud was reported by the Bank of Maharashtra through unauthorised transactions?",
+    "mcq_options_en": [
+      "₹52.34 crore",
+      "₹92.54 crore",
+      "₹113.00 crore",
+      "₹38.97 crore"
+    ],
+    "mcq_question_hi": "बैंक ऑफ महाराष्ट्र द्वारा अनधिकृत लेनदेन के माध्यम से कितने वित्तीय धोखाधड़ी की सूचना दी गई थी?",
+    "mcq_options_hi": [
+      "₹52.34 करोड़",
+      "₹92.54 करोड़",
+      "₹113.00 करोड़",
+      "₹38.97 करोड़"
+    ],
+    "mcq_answer": "₹92.54 crore",
+    "id": "bb91c5b12c6ddf23",
+    "date": "2026-12-28",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "₹92.54 करोड़"
+  },
+  {
+    "title_en": "Madras High Court Rules on Christian Community Reservation",
+    "title_hi": "मद्रास उच्च न्यायालय ने ईसाई समुदाय के आरक्षण पर निर्णय दिया",
+    "category": "National",
+    "summary_en": [
+      "In the 2026 G. Kodeeswaran v. State of Tamil Nadu case, the Madras High Court invalidated provisions that provided Backward Classes and Most Backward Classes reservation in state government jobs to certain Christian groups.",
+      "The court based its decision on the lack of sufficient proof regarding social backwardness and inadequate representation.",
+      "The Rohini Commission estimated that roughly 97 percent of Central OBC reservation advantages were utilized by about 25 percent of OBC castes and sub-castes.",
+      "Key judicial milestones include the Indra Sawhney Case of 1992, the M. Nagaraj Case of 2006, the Janhit Abhiyan Case of 2022, and the State of Punjab v. Davinder Singh Case of 2024."
+    ],
+    "summary_hi": [
+      "जी. कोडेश्वरन बनाम तमिलनाडु राज्य (2026) मामले में, मद्रास उच्च न्यायालय ने उन प्रावधानों को रद्द कर दिया जो कुछ ईसाई समूहों को राज्य सरकार की नौकरियों में पिछड़ा वर्ग और अति पिछड़ा वर्ग आरक्षण प्रदान करते थे।",
+      "न्यायलय ने अपना निर्णय सामाजिक पिछड़ेपन और अपर्याप्त प्रतिनिधित्व के संबंध में पर्याप्त प्रमाण के अभाव के आधार पर लिया।",
+      "रोहिणी आयोग के अनुमान के अनुसार, केंद्रीय ओबीसी आरक्षण के लगभग 97 प्रतिशत लाभों का उपयोग लगभग 25 प्रतिशत ओबीसी जातियों और उप-जातियों द्वारा किया गया था।",
+      "प्रमुख न्यायिक मील के पत्थरों में 1992 का इंदिरा साहनी मामला, 2006 का एम. नागराज मामला, 2022 का जनहित अभियान मामला और 2024 का पंजाब राज्य बनाम दविंदर सिंह मामला शामिल हैं।"
+    ],
+    "mcq_question_en": "In which judicial ruling did the Madras High Court strike down provisions granting BC and MBC reservation in State government employment to certain Christian communities?",
+    "mcq_options_en": [
+      "Indra Sawhney Case (1992)",
+      "G. Kodeeswaran v. State of Tamil Nadu (2026)",
+      "M. Nagaraj Case (2006)",
+      "Janhit Abhiyan Case (2022)"
+    ],
+    "mcq_question_hi": "किस न्यायिक निर्णय में मद्रास उच्च न्यायालय ने कुछ ईसाई समुदायों को राज्य सरकार के रोजगार में बीसी और एमबीसी आरक्षण प्रदान करने वाले प्रावधानों को रद्द कर दिया?",
+    "mcq_options_hi": [
+      "इंद्रा साहनी मामला (1992)",
+      "जी. कोडेश्वरन बनाम तमिलनाडु राज्य (2026)",
+      "एम. नागराज मामला (2006)",
+      "जनहित अभियान मामला (2022)"
+    ],
+    "mcq_answer": "G. Kodeeswaran v. State of Tamil Nadu (2026)",
+    "id": "625211f7f5d2c599",
+    "date": "2026-12-28",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "जी. कोडेश्वरन बनाम तमिलनाडु राज्य (2026)"
+  },
+  {
+    "title_en": "Evolution of Indian Dietary Habits and Social Values",
+    "title_hi": "भारतीय खान-पान की आदतों और सामाजिक मूल्यों का विकास",
+    "category": "National",
+    "summary_en": [
+      "Dietary practices in India are shifting due to urbanisation, globalisation, and socio-economic mobility, moving beyond mere nutrition to reflect changing cultural and social dynamics.",
+      "Consumerism has turned food into a symbol of social status, visible through the rising popularity of premium cafés and international dining chains among urban youth.",
+      "Individualism and convenience are reshaping households, with app-based food delivery and ready-to-eat meals accommodating personal autonomy and busy work schedules.",
+      "Cultural blending is evident through the widespread adoption of Indo-Chinese dishes and Indianised pizzas alongside traditional foods.",
+      "Increasing health consciousness and preventive healthcare awareness are driving a surge in the consumption of millet-based diets and low-sugar alternatives."
+    ],
+    "summary_hi": [
+      "शहरीकरण, वैश्वीकरण और सामाजिक-आर्थिक गतिशीलता के कारण भारत में खान-पान की प्रथाएं बदल रही हैं, जो केवल पोषण से आगे बढ़कर सांस्कृतिक और सामाजिक गतिशीलता को दर्शाती हैं।",
+      "उपभोगवाद ने भोजन को सामाजिक स्थिति का प्रतीक बना दिया है, जो शहरी युवाओं के बीच प्रीमियम कैफे और अंतरराष्ट्रीय डाइनिंग श्रृंखलाओं की बढ़ती लोकप्रियता में दिखाई देता है।",
+      "व्यक्तिवाद और सुविधा घरों के स्वरूप को बदल रहे हैं, जिसमें ऐप-आधारित फूड डिलीवरी और रेडी-टू-इेट भोजन व्यक्तिगत स्वायत्तता और व्यस्त कार्य शेड्यूल को पूरा करते हैं।",
+      "पारंपरिक भोजन के साथ-साथ इंडो-चाइनीज व्यंजनों और भारतीय पिज्जा को व्यापक रूप से अपनाने से सांस्कृतिक मिश्रण स्पष्ट होता है।",
+      "बढ़ती स्वास्थ्य सजगता और निवारक स्वास्थ्य देखभाल के प्रति जागरूकता बाजरा आधारित आहार और कम चीनी वाले विकल्पों की खपत में उछाल ला रही है।"
+    ],
+    "mcq_question_en": "Which factor is primarily reflected in the growing popularity of premium cafés and international restaurant chains among urban youth in India?",
+    "mcq_options_en": [
+      "Rise of consumerism and aspirational lifestyles",
+      "Decline of traditional agricultural practices",
+      "Strict government dietary regulations",
+      "Complete eradication of local cuisine"
+    ],
+    "mcq_question_hi": "भारत में शहरी युवाओं के बीच प्रीमियम कैफे और अंतरराष्ट्रीय रेस्तरां श्रृंखलाओं की बढ़ती लोकप्रियता में मुख्य रूप से किस कारक को दर्शाया जाता है?",
+    "mcq_options_hi": [
+      "उपभोगवाद का उदय और आकांक्षात्मक जीवन शैली",
+      "पारंपरिक कृषि प्रथाओं का पतन",
+      "सख्त सरकारी आहार संबंधी नियम",
+      "स्थानीय व्यंजनों का पूर्ण उन्मूलन"
+    ],
+    "mcq_answer": "Rise of consumerism and aspirational lifestyles",
+    "id": "121a495eacef40f7",
+    "date": "2026-12-28",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "28 दिसंबर 2026",
+    "mcq_answer_hi": "उपभोगवाद का उदय और आकांक्षात्मक जीवन शैली"
+  },
+  {
     "title_en": "National Veer Baal Diwas 2026 Hosted at Bharat Mandapam",
     "title_hi": "राष्ट्रीय वीर बाल दिवस 2026 भारत मंडपम में आयोजित",
     "category": "National Events",

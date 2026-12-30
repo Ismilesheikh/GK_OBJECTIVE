@@ -137,6 +137,24 @@
 "ncert/biology/bio15.json",
 "ncert/biology/bio16.json",
 "ncert/biology/bio17.json"
+],
+"gsc_title":[
+   "भोजन एवं पोषण",
+  "हमारे आसपास के पदार्थ",
+  "दैनिक जीवन में विज्ञान",
+  "प्राकृतिक संसाधन",
+  "पर्यावरण एवं प्रदूषण",
+  "वैज्ञानिक उपकरण एवं आविष्कार",
+  "अंतरिक्ष एवं सौरमंडल"
+],
+"gsc_content_link" :[],
+"gsc_massageLink":["https://ismilesheikh.github.io/GK_OBJECTIVE/apps/massage1.json"],
+"gsc_link":["ncert/general/gsc1.json",
+"ncert/general/gsc2.json",
+"ncert/general/gsc3.json",
+"ncert/general/gsc4.json",
+"ncert/general/gsc5.json",
+"ncert/general/gsc6.json",
+"ncert/general/gsc7.json"
 ]
-
 }]

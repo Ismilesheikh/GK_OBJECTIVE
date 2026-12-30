@@ -44,11 +44,6 @@
     {
       "type": "text",
       "data": "Which city was ranked as the safest city in India according to the Numbeo Safety Index 2026?\nA) Ahmedabad\nB) Jaipur\nC) Mangaluru\nD) Pune\n\nAnswer: Mangaluru"
-    },
-    {
-      "type": "text",
-      "data": "Source: BankExamsToday",
-      "url": "https://currentaffairs.bankexamstoday.com/2026/01/numbeo-safety-index-2026.html"
     }
   ]
 }

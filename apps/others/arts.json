@@ -14,7 +14,7 @@
 "आकाशवाणी एवं दूरदर्शन",
 "संचार के साधन"
 ],
-"arts_content" :[[{"type":"text","data":"This Page will be available soon as all objectives been Provided"},{"type":"text","data":"Click below for objectives"}],[],[],[],[],[],[],[],[],[]
+"arts_content_link" :[
 ],
 "massageLink":[
 "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message2.json",
@@ -26,7 +26,17 @@
 "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message2.json",
 "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message2.json",
 "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
-"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json"],
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/message1.json"
+],
 "arts_link":[
 "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/others/arts/arts1.json",
 "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/others/arts/arts2.json",

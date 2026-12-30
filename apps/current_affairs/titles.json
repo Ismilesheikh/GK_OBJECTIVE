@@ -3,6 +3,16 @@
   "title_hi": "करेंट अफेयर्स",
   "items": [
     {
+      "title": "29 December 2026",
+      "title_hi": "29 दिसंबर 2026",
+      "type": "daily",
+      "date": "2026-12-29",
+      "count": 27,
+      "preview": "RBI SACHET Portal and Deposit Regulation",
+      "preview_hi": "आरबीआई का सचेत पोर्टल और जमा विनियमन",
+      "link": "2026/12/29-12-2026.json"
+    },
+    {
       "title": "28 December 2026",
       "title_hi": "28 दिसंबर 2026",
       "type": "daily",
@@ -81,6 +91,16 @@
       "preview": "Historical Overview of the Buddhist Monuments at Sanchi",
       "preview_hi": "सांची के बौद्ध स्मारकों का ऐतिहासिक विवरण",
       "link": "2026/10-2026.json"
+    },
+    {
+      "title": "April 2026",
+      "title_hi": "अप्रैल 2026",
+      "type": "monthly",
+      "date": "2026-04",
+      "count": 53,
+      "preview": "Bonn Convention and Migratory Species Protection",
+      "preview_hi": "बॉन कन्वेंशन और प्रवासी प्रजाति संरक्षण",
+      "link": "2026/04-2026.json"
     },
     {
       "title": "March 2026",

@@ -1,7 +1,15 @@
 {
-  "updated": "29 Dec 2026, 13:06",
-  "updated_hi": "29 दिसंबर 2026, 13:06",
+  "updated": "30 Dec 2026, 11:23",
+  "updated_hi": "30 दिसंबर 2026, 11:23",
   "daily": [
+    {
+      "title": "29 December 2026",
+      "title_hi": "29 दिसंबर 2026",
+      "preview_hi": "आरबीआई का सचेत पोर्टल और जमा विनियमन",
+      "count": 27,
+      "preview": "RBI SACHET Portal and Deposit Regulation",
+      "link": "bundles/daily/2026-12-29.json"
+    },
     {
       "title": "28 December 2026",
       "title_hi": "28 दिसंबर 2026",
@@ -47,9 +55,9 @@
     {
       "title": "December 2026",
       "title_hi": "दिसंबर 2026",
-      "preview_hi": "राष्ट्रपति मुर्मू ने नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार प्रदान किए",
-      "count": 111,
-      "preview": "President Murmu Confers the 7th National Water Awards in New Delhi",
+      "preview_hi": "आरबीआई का सचेत पोर्टल और जमा विनियमन",
+      "count": 138,
+      "preview": "RBI SACHET Portal and Deposit Regulation",
       "link": "bundles/monthly/2026-12.json"
     },
     {
@@ -67,6 +75,14 @@
       "count": 21,
       "preview": "Historical Overview of the Buddhist Monuments at Sanchi",
       "link": "bundles/monthly/2026-10.json"
+    },
+    {
+      "title": "April 2026",
+      "title_hi": "अप्रैल 2026",
+      "preview_hi": "बॉन कन्वेंशन और प्रवासी प्रजाति संरक्षण",
+      "count": 53,
+      "preview": "Bonn Convention and Migratory Species Protection",
+      "link": "bundles/monthly/2026-04.json"
     },
     {
       "title": "March 2026",
@@ -121,9 +137,9 @@
     {
       "title": "2026",
       "title_hi": "2026",
-      "preview_hi": "राष्ट्रपति मुर्मू ने नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार प्रदान किए",
-      "count": 303,
-      "preview": "President Murmu Confers the 7th National Water Awards in New Delhi",
+      "preview_hi": "आरबीआई का सचेत पोर्टल और जमा विनियमन",
+      "count": 383,
+      "preview": "RBI SACHET Portal and Deposit Regulation",
       "link": "bundles/yearly/2026.json"
     },
     {

@@ -1,5 +1,1016 @@
 [
   {
+    "title_en": "RBI SACHET Portal and Deposit Regulation",
+    "title_hi": "आरबीआई का सचेत पोर्टल और जमा विनियमन",
+    "category": "Economy",
+    "summary_en": [
+      "The Reserve Bank of India launched the SACHET portal on August 4, 2016, to prevent illegal deposit collection.",
+      "Citizens can use the platform to verify if an entity is authorised to accept deposits and to report potential offences.",
+      "Between April and November 2026, the portal received 8,936 complaints regarding digital lending apps, a significant rise from previous years."
+    ],
+    "summary_hi": [
+      "भारतीय रिजर्व बैंक ने अवैध जमा संग्रह को रोकने के लिए 4 अगस्त 2016 को सचेत पोर्टल लॉन्च किया था।",
+      "नागरिक यह सत्यापित करने के लिए मंच का उपयोग कर सकते हैं कि कोई इकाई जमा स्वीकार करने के लिए अधिकृत है या नहीं और संभावित अपराधों की रिपोर्ट कर सकती है।",
+      "अप्रैल से नवंबर 2026 के बीच, पोर्टल को डिजिटल ऋण देने वाले ऐप्स के संबंध में 8,936 शिकायतें प्राप्त हुईं, जो पिछले वर्षों की तुलना में एक महत्वपूर्ण वृद्धि है।"
+    ],
+    "mcq_question_en": "On which date was the Reserve Bank of India's SACHET portal originally introduced?",
+    "mcq_options_en": [
+      "August 4, 2015",
+      "August 4, 2016",
+      "December 29, 2026",
+      "November 30, 2024"
+    ],
+    "mcq_question_hi": "भारतीय रिजर्व बैंक का सचेत पोर्टल मूल रूप से किस तारीख को शुरू किया गया था?",
+    "mcq_options_hi": [
+      "4 अगस्त 2015",
+      "4 अगस्त 2016",
+      "29 दिसंबर 2026",
+      "30 नवंबर 2024"
+    ],
+    "mcq_answer": "August 4, 2016",
+    "id": "3647b54fc61cf64c",
+    "date": "2026-12-29",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "4 अगस्त 2016"
+  },
+  {
+    "title_en": "Jayakwadi Bird Sanctuary and Eurasian Curlew Sighting",
+    "title_hi": "जयकवाड़ी पक्षी अभयारण्य और यूरेशियन कर्ल्यू की उपस्थिति",
+    "category": "Environment",
+    "summary_en": [
+      "Four Eurasian curlews and two golden plovers were recently spotted at the Jayakwadi Bird Sanctuary in Maharashtra.",
+      "The protected area is situated around the Nath Sagar reservoir built on the Godavari River close to Paithan.",
+      "The Eurasian curlew, scientifically known as Numenius arquata, is a migratory wader easily identified by its long and downward-curving beak."
+    ],
+    "summary_hi": [
+      "हाल ही में महाराष्ट्र के जयकवाड़ी पक्षी अभयारण्य में चार यूरेशियन कर्ल्यू और दो गोल्डन प्लोवर देखे गए।",
+      "संरक्षित क्षेत्र पैठण के पास गोदावरी नदी पर बने नाथ सागर जलाशय के चारों ओर स्थित है।",
+      "यूरेशियन कर्ल्यू, जिसे वैज्ञानिक रूप से नुमेनियस अर्क्वाटा के रूप में जाना जाता है, एक प्रवासी वाडर है जिसकी लंबी और नीचे की ओर मुड़ी हुई चोंच इसकी मुख्य पहचान है।"
+    ],
+    "mcq_question_en": "The Jayakwadi Bird Sanctuary is located in which Indian state?",
+    "mcq_options_en": [
+      "Gujarat",
+      "Karnataka",
+      "Tamil Nadu",
+      "Maharashtra"
+    ],
+    "mcq_question_hi": "जयकवाड़ी पक्षी अभयारण्य किस भारतीय राज्य में स्थित है?",
+    "mcq_options_hi": [
+      "गुजरात",
+      "कर्नाटक",
+      "तमिलनाडु",
+      "महाराष्ट्र"
+    ],
+    "mcq_answer": "Maharashtra",
+    "id": "acc2de70721199c8",
+    "date": "2026-12-29",
+    "category_hi": "Environment",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "महाराष्ट्र"
+  },
+  {
+    "title_en": "India's Wool Production Leaders in 2025-26",
+    "title_hi": "वर्ष 2025-26 में भारत का ऊन उत्पादन",
+    "category": "Economy",
+    "summary_en": [
+      "Rajasthan stood as the top wool-producing region in India, contributing 47.89% to the total national output in 2025-26.",
+      "Jammu and Kashmir followed closely behind, accounting for 22.78% of the production.",
+      "Gujarat, Maharashtra, and Himachal Pradesh contributed 6.55%, 4.74%, and 4.20% respectively, bringing the combined share of these top five regions to 86.16%."
+    ],
+    "summary_hi": [
+      "राजस्थान वर्ष 2025-26 में कुल राष्ट्रीय उत्पादन में 47.89% का योगदान देकर भारत में शीर्ष ऊन उत्पादक क्षेत्र के रूप में उभरा।",
+      "जम्मू और कश्मीर इसके बाद दूसरे स्थान पर रहा, जिसका उत्पादन में 22.78% हिस्सा था।",
+      "गुजरात, महाराष्ट्र और हिमाचल प्रदेश ने क्रमशः 6.55%, 4.74% और 4.20% का योगदान दिया, जिससे इन शीर्ष पांच क्षेत्रों की संयुक्त हिस्सेदारी 86.16% हो गई।"
+    ],
+    "mcq_question_en": "Which state contributed the highest share to India's total wool production during 2025-26?",
+    "mcq_options_en": [
+      "Jammu and Kashmir",
+      "Gujarat",
+      "Ladakh",
+      "Rajasthan"
+    ],
+    "mcq_question_hi": "वर्ष 2025-26 के दौरान भारत के कुल ऊन उत्पादन में किस राज्य ने सबसे अधिक योगदान दिया?",
+    "mcq_options_hi": [
+      "जम्मू और कश्मीर",
+      "गुजरात",
+      "लद्दाख",
+      "राजस्थान"
+    ],
+    "mcq_answer": "Rajasthan",
+    "id": "b79c7b35f5bc9ee2",
+    "date": "2026-12-29",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "राजस्थान"
+  },
+  {
+    "title_en": "Development of Homestays in Tribal Areas Scheme",
+    "title_hi": "आदिवासी क्षेत्रों में होमस्टे का विकास योजना",
+    "category": "Government Schemes",
+    "summary_en": [
+      "The Ministry of Tourism runs the Development of Homestays in Tribal Areas as part of the Swadesh Darshan 2.0 initiative.",
+      "It functions under the wider Dharti Aaba Janjatiya Gram Utkarsh Abhiyan and targets the creation of 1,000 homestays.",
+      "As of December 28, 2026, the ministry approved eight projects valued at ₹24.53 crore encompassing 495 homestays."
+    ],
+    "summary_hi": [
+      "पर्यटन मंत्रालय स्वदेश दर्शन 2.0 पहल के हिस्से के रूप में आदिवासी क्षेत्रों में होमस्टे के विकास का संचालन करता है।",
+      "यह व्यापक धरती आबा जनजातीय ग्राम उत्कर्ष अभियान के तहत काम करता है और इसका लक्ष्य 1,000 होमस्टे बनाना है।",
+      "28 दिसंबर 2026 तक, मंत्रालय ने 495 होमस्टे को कवर करते हुए ₹24.53 करोड़ की आठ परियोजनाओं को मंजूरी दी थी।"
+    ],
+    "mcq_question_en": "The Development of Homestays in Tribal Areas scheme operates as a sub-scheme under which broader program?",
+    "mcq_options_en": [
+      "Swadesh Darshan 2.0",
+      "PRASHAD",
+      "Dekho Apna Desh",
+      "UDAN"
+    ],
+    "mcq_question_hi": "आदिवासी क्षेत्रों में होमस्टे का विकास योजना किस व्यापक कार्यक्रम के तहत एक उप-योजना के रूप में संचालित होती है?",
+    "mcq_options_hi": [
+      "स्वदेश दर्शन 2.0",
+      "प्रसाद",
+      "देखो अपना देश",
+      "उड़ान"
+    ],
+    "mcq_answer": "Swadesh Darshan 2.0",
+    "id": "1f0fe9b127195d74",
+    "date": "2026-12-29",
+    "category_hi": "Government Schemes",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "स्वदेश दर्शन 2.0"
+  },
+  {
+    "title_en": "Captain Smit Machchhar Honoured with Vishisht Gujarat Garima Samman",
+    "title_hi": "कैप्टन स्मित मच्छार को विशिष्ट गुजरात गरिमा सम्मान से सम्मानित किया गया",
+    "category": "Awards and Honours",
+    "summary_en": [
+      "Captain Smit Machchhar, a flydubai pilot, received the Vishisht Gujarat Garima Samman from the Gujarat government.",
+      "He was honoured for safeguarding passengers on flight FZ1073 from Dubai to Tel Aviv in September 2026 despite suffering cockpit injuries.",
+      "Chief Minister Bhupendra Patel and Deputy Chief Minister Harsh Sanghavi felicitated him in Gandhinagar with a citation, memento, and ₹25 lakh."
+    ],
+    "summary_hi": [
+      "फ्लाईदुबई के पायलट कैप्टन स्मित मच्छार को गुजरात सरकार द्वारा विशिष्ट गुजरात गरिमा सम्मान प्राप्त हुआ।",
+      "उन्हें सितंबर 2026 में दुबई से तेल अवीव जाने वाली उड़ान FZ1073 पर कॉकपिट में चोट लगने के बावजूद यात्रियों की रक्षा करने के लिए सम्मानित किया गया।",
+      "मुख्यमंत्री भूपेंद्र पटेल और उपमुख्यमंत्री हर्ष संघवी ने गांधीनगर में एक प्रशस्ति पत्र, स्मृति चिन्ह और ₹25 लाख के साथ उनका अभिनंदन किया।"
+    ],
+    "mcq_question_en": "Which specific honour was awarded to Captain Smit Machchhar by the government of Gujarat?",
+    "mcq_options_en": [
+      "Gujarat Ratna Award",
+      "Vishisht Gujarat Garima Samman",
+      "Sardar Patel Award",
+      "Gujarat Gaurav Puraskar"
+    ],
+    "mcq_question_hi": "गुजरात सरकार द्वारा कैप्टन स्मित मच्छार को कौन सा विशिष्ट सम्मान प्रदान किया गया?",
+    "mcq_options_hi": [
+      "गुजरात रत्न पुरस्कार",
+      "विशिष्ट गुजरात गरिमा सम्मान",
+      "सरदार पटेल पुरस्कार",
+      "गुजरात गौरव पुरस्कार"
+    ],
+    "mcq_answer": "Vishisht Gujarat Garima Samman",
+    "id": "d59340dcf9364213",
+    "date": "2026-12-29",
+    "category_hi": "Awards and Honours",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "विशिष्ट गुजरात गरिमा सम्मान"
+  },
+  {
+    "title_en": "India Executes First TReDS Asset-Backed Securities Transaction",
+    "title_hi": "भारत ने पहले ट्रेड रिसीवेबल्स डिस्काउंटिंग सिस्टम एसेट-बैक्ड सिक्योरिटीज लेनदेन को निष्पादित किया",
+    "category": "Economy",
+    "summary_en": [
+      "India finalized its inaugural co-originated Asset-Backed Securities transaction involving TReDS-financed MSME receivables on 29 December 2026.",
+      "The milestone execution took place on the Receivables Exchange of India Limited platform, with Arth Padarth Factors and Finance Private Limited and Unity Small Finance Bank Limited acting as co-originators.",
+      "Neo Wealth invested in the securitised pool utilizing its Alternative Investment Fund.",
+      "This move fulfills a key proposal from the Union Budget 2026–27 aimed at boosting credit availability and institutional liquidity for MSMEs."
+    ],
+    "summary_hi": [
+      "भारत ने 29 दिसंबर 2026 को TReDS-वित्तपोषित MSME प्राप्यों से जुड़े अपने पहले सह-उत्पत्ति वाले एसेट-बैक्ड सिक्योरिटीज लेनदेन को अंतिम रूप दिया।",
+      "यह महत्वपूर्ण लेनदेन रिसीवेबल्स एक्सचेंज ऑफ इंडिया लिमिटेड प्लेटफॉर्म पर हुआ, जिसमें अर्थ पदार्थ फैक्टर्स एंड फाइनेंस प्राइवेट लिमिटेड और यूनिटी स्मॉल फाइनेंस बैंक लिमिटेड सह-उत्पादक के रूप में शामिल हुए।",
+      "नियो वेल्थ ने अपने वैकल्पिक निवेश कोष के माध्यम से प्रतिभूतिकृत पूल में निवेश किया।",
+      "यह पहल एमएसएमई के लिए ऋण उपलब्धता और संस्थागत तरलता को बढ़ावा देने के उद्देश्य से केंद्रीय बजट 2026-27 के एक प्रमुख प्रस्ताव को लागू करती है।"
+    ],
+    "mcq_question_en": "On which date was India's first co-originated Asset-Backed Securities transaction involving TReDS-financed MSME receivables executed?",
+    "mcq_options_en": [
+      "29 December 2026",
+      "15 January 2027",
+      "01 April 2026",
+      "31 December 2026"
+    ],
+    "mcq_question_hi": "TReDS-वित्तपोषित MSME प्राप्यों से जुड़े भारत के पहले सह-उत्पत्ति वाले एसेट-बैक्ड सिक्योरिटीज लेनदेन को किस तारीख को निष्पादित किया गया था?",
+    "mcq_options_hi": [
+      "29 दिसंबर 2026",
+      "15 जनवरी 2027",
+      "01 अप्रैल 2026",
+      "31 दिसंबर 2026"
+    ],
+    "mcq_answer": "29 December 2026",
+    "id": "fada6e308b43ff66",
+    "date": "2026-12-29",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "29 दिसंबर 2026"
+  },
+  {
+    "title_en": "Astana to Host the 48th FIDE Chess Olympiad in 2030",
+    "title_hi": "अस्ताना 2030 में 48वीं FIDE शतरंज ओलंपियाड की मेजबानी करेगा",
+    "category": "Sports",
+    "summary_en": [
+      "The 48th FIDE Chess Olympiad in 2030 has been awarded to Astana, the capital of Kazakhstan.",
+      "The approval was granted on 27 December 2026 at an online extraordinary General Assembly of the International Chess Federation through a secret ballot.",
+      "Kazakhstan received 113 votes in favor, while 48 votes were cast against and 10 members abstained.",
+      "Alongside the main tournament, the city will also host the FIDE Congress and the Chess Olympiad for People with Disabilities.",
+      "The winning proposal secured a guaranteed minimum budget of €20 million, backed by the government, the city administration, and Freedom Holding Corp."
+    ],
+    "summary_hi": [
+      "कजाखस्तान की राजधानी अस्ताना को 2030 में 48वें FIDE शतरंज ओलंपियाड की मेजबानी सौंपी गई है।",
+      "यह निर्णय अंतर्राष्ट्रीय शतरंज महासंघ की एक असाधारण ऑनलाइन आम सभा में 27 दिसंबर 2026 को गुप्त मतदान के माध्यम से लिया गया।",
+      "कजाखस्तान के प्रस्ताव को 113 वोट मिले, जबकि 48 वोट इसके खिलाफ पड़े और 10 सदस्य अनुपस्थित रहे।",
+      "मुख्य प्रतियोगिता के साथ-साथ यह शहर FIDE कांग्रेस और दिव्यांगजन शतरंज ओलंपियाड की भी मेजबानी करेगा।",
+      "इस सफल बोली के लिए सरकार, शहर प्रशासन और फ्रीडम होल्डिंग कॉर्प द्वारा समर्थित न्यूनतम €20 मिलियन का बजट सुनिश्चित किया गया है।"
+    ],
+    "mcq_question_en": "Which city was selected to host the 48th FIDE Chess Olympiad in 2030?",
+    "mcq_options_en": [
+      "Budapest",
+      "Samarkand",
+      "Astana",
+      "Lausanne"
+    ],
+    "mcq_question_hi": "2030 में 48वें FIDE शतरंज ओलंपियाड की मेजबानी के लिए किस शहर को चुना गया है?",
+    "mcq_options_hi": [
+      "बुडापेस्ट",
+      "समरकंद",
+      "अस्ताना",
+      "लुसाने"
+    ],
+    "mcq_answer": "Astana",
+    "id": "0b66b77a08b47355",
+    "date": "2026-12-29",
+    "category_hi": "खेल",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "अस्ताना"
+  },
+  {
+    "title_en": "Government Raises Freight Reimbursement to 40% for Micro and Small Enterprises Under LIFT Scheme",
+    "title_hi": "सरकार ने LIFT योजना के तहत सूक्ष्म और लघु उद्यमों के लिए माल ढुलाई प्रतिपूर्ति को बढ़ाकर 40% किया",
+    "category": "Economy",
+    "summary_en": [
+      "The Directorate General of Foreign Trade elevated the freight reimbursement cap from 30% to 40% for Micro and Small Enterprises under the LIFT initiative.",
+      "Medium enterprises will maintain the existing reimbursement rate of up to 30% of eligible freight expenses.",
+      "The maximum cumulative annual assistance is capped at ₹20 lakh per Import Export Code for each financial year.",
+      "The application workflow has been simplified into a single-stage online process through the Trade Connect portal.",
+      "Exporters must file their claims within 90 calendar days from the date of the Let Export Order generation."
+    ],
+    "summary_hi": [
+      "विदेश व्यापार महानिदेशालय ने LIFT पहल के तहत सूक्ष्म और लघु उद्यमों के लिए माल ढुलाई प्रतिपूर्ति की सीमा 30% से बढ़ाकर 40% कर दी है।",
+      "मध्यम उद्यम पात्र माल ढुलाई खर्च के 30% तक की मौजूदा प्रतिपूर्ति दर प्राप्त करना जारी रखेंगे।",
+      "प्रत्येक वित्तीय वर्ष के लिए प्रति आयात निर्यात कोड अधिकतम संचयी वार्षिक सहायता ₹20 लाख तक सीमित है।",
+      "ट्रेड कनेक्ट पोर्टल के माध्यम से आवेदन प्रक्रिया को एक एकल-चरण की ऑनलाइन प्रक्रिया में सरल बनाया गया है।",
+      "निर्यातक को लेट एक्सपोर्ट ऑर्डर जनरेट होने की तिथि से 90 कैलेंडर दिनों के भीतर अपने दावे प्रस्तुत करने होंगे।"
+    ],
+    "mcq_question_en": "What is the revised freight reimbursement percentage for Micro and Small Enterprises under the LIFT initiative?",
+    "mcq_options_en": [
+      "30%",
+      "40%",
+      "50%",
+      "60%"
+    ],
+    "mcq_question_hi": "LIFT पहल के तहत सूक्ष्म और लघु उद्यमों के लिए संशोधित माल ढुलाई प्रतिपूर्ति प्रतिशत क्या है?",
+    "mcq_options_hi": [
+      "30%",
+      "40%",
+      "50%",
+      "60%"
+    ],
+    "mcq_answer": "40%",
+    "id": "98da7505f2ccef53",
+    "date": "2026-12-29",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "40%"
+  },
+  {
+    "title_en": "Kylian Mbappé and Cristiano Ronaldo Honored at the 2026 Globe Soccer Awards in Dubai",
+    "title_hi": "दुबई में आयोजित 2026 ग्लोब सॉकर अवार्ड्स में किलियन म्बाप्पे और क्रिस्टियानो रोनाल्डो सम्मानित",
+    "category": "Sports",
+    "summary_en": [
+      "The Globe Soccer Awards event took place in Dubai on Monday, 28 December 2026.",
+      "Real Madrid and French team star Kylian Mbappé clinched the Best Player and Best Forward honors.",
+      "Cristiano Ronaldo was bestowed with ‘The Greatest’ award for his legendary football career, remaining just eight goals short of 1,000 career goals.",
+      "Barcelona's Lamine Yamal earned the Most Valuable Player of the Season title after contributing to Spain's 2026 FIFA World Cup win and Barcelona's La Liga success.",
+      "Paris Saint-Germain won Club of the Year, Vitinha secured Best Midfielder, Alexia Putellas took Best Women’s Player, and Didier Drogba received the Career Award."
+    ],
+    "summary_hi": [
+      "ग्लोब सॉकर अवार्ड्स समारोह सोमवार, 28 दिसंबर 2026 को दुबई में आयोजित किया गया था।",
+      "रियल मैड्रिड और फ्रांसीसी टीम के स्टार किलियन म्बाप्पे ने सर्वश्रेष्ठ खिलाड़ी और सर्वश्रेष्ठ फारवर्ड का सम्मान हासिल किया।",
+      "क्रिस्टियानो रोनाल्डो को उनके शानदार फुटबॉल करियर के लिए 'द ग्रेटेस्ट' पुरस्कार से नवाजा गया, और वह 1,000 करियर गोल के मील के पत्थर से केवल आठ गोल दूर थे।",
+      "बार्सिलोना के लैमिन यामल ने स्पेन की 2026 फीफा विश्व कप जीत और बार्सिलोना की ला लीगा सफलता में योगदान के बाद सीजन के सबसे मूल्यवान खिलाड़ी का खिताब जीता।",
+      "पेरिस सेंट-जर्मेन ने क्लब ऑफ द ईयर जीता, विटिना ने सर्वश्रेष्ठ मिडफील्डर हासिल किया, एलेक्सिया पुटेलस ने सर्वश्रेष्ठ महिला खिलाड़ी का पुरस्कार लिया, और डिडिएर ड्रोग्बा को करियर अवार्ड मिला।"
+    ],
+    "mcq_question_en": "Who received the prestigious 'The Greatest' award at the 2026 Globe Soccer Awards in Dubai?",
+    "mcq_options_en": [
+      "Kylian Mbappé",
+      "Cristiano Ronaldo",
+      "Lamine Yamal",
+      "Vitinha"
+    ],
+    "mcq_question_hi": "दुबई में 2026 ग्लोब सॉकर अवार्ड्स में प्रतिष्ठित 'द ग्रेटेस्ट' पुरस्कार किसे मिला?",
+    "mcq_options_hi": [
+      "किलियन म्बाप्पे",
+      "क्रिस्टियानो रोनाल्डो",
+      "लैमिन यामल",
+      "विटिना"
+    ],
+    "mcq_answer": "Cristiano Ronaldo",
+    "id": "9e5047eec9cb6744",
+    "date": "2026-12-29",
+    "category_hi": "खेल",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "क्रिस्टियानो रोनाल्डो"
+  },
+  {
+    "title_en": "MGCU Research Scholar Ram Pravesh Kumar Honored with Young Scientist Award",
+    "title_hi": "एमजीसीयू के शोध विद्वान राम प्रवेश कुमार को युवा वैज्ञानिक पुरस्कार से सम्मानित किया गया",
+    "category": "Science",
+    "summary_en": [
+      "Ram Pravesh Kumar, a zoology research scholar at Mahatma Gandhi Central University, earned the Young Scientist Award for his limnology research.",
+      "His study utilizes deep learning and artificial intelligence to recognize freshwater fish species located in East Champaran, Bihar.",
+      "The accolade was handed out at the Global Conference on Agricultural Research, Innovation and Sustainable Development 2026, hosted at Valmiki Tiger Reserve in Bihar from December 23 to 25, 2026."
+    ],
+    "summary_hi": [
+      "महात्मा गांधी केंद्रीय विश्वविद्यालय के प्राणीशास्त्र शोध विद्वान राम प्रवेश कुमार ने लिम्नोलॉजी में अपने शोध के लिए युवा वैज्ञानिक पुरस्कार प्राप्त किया है।",
+      "उनका अध्ययन बिहार के पूर्वी चंपारण में मीठे पानी की मछली प्रजातियों की पहचान करने के लिए कृत्रिम बुद्धिमत्ता और गहरे शिक्षण का उपयोग करता है।",
+      "यह सम्मान 23 से 25 दिसंबर 2026 तक बिहार के वाल्मीकि टाइगर रिजर्व में आयोजित कृषि अनुसंधान, नवाचार और सतत विकास पर वैश्विक सम्मेलन 2026 के दौरान प्रदान किया गया था।"
+    ],
+    "mcq_question_en": "Which technology does Ram Pravesh Kumar's award-winning research utilize for identifying freshwater fish species?",
+    "mcq_options_en": [
+      "Artificial Intelligence and deep learning",
+      "Remote sensing and satellite imaging",
+      "Blockchain and cloud computing",
+      "Geographic Information System"
+    ],
+    "mcq_question_hi": "मीठे पानी की मछली प्रजातियों की पहचान करने के लिए राम प्रवेश कुमार के पुरस्कार विजेता शोध में किस तकनीक का उपयोग किया जाता है?",
+    "mcq_options_hi": [
+      "कृत्रिम बुद्धिमत्ता और गहरे शिक्षण",
+      "सुदूर संवेदन और उपग्रह इमेजिंग",
+      "ब्लॉकचेन और क्लाउड कंप्यूटिंग",
+      "भौगोलिक सूचना प्रणाली"
+    ],
+    "mcq_answer": "Artificial Intelligence and deep learning",
+    "id": "a4aa93a23e9bead8",
+    "date": "2026-12-29",
+    "category_hi": "विज्ञान",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "कृत्रिम बुद्धिमत्ता और गहरे शिक्षण"
+  },
+  {
+    "title_en": "Vice Admiral Rahul Vilas Gokhale Takes Charge as Controller Personnel Services",
+    "title_hi": "वाइस एडमिरल राहुल विलास गोखले ने कॉर्रोलर पर्सनल सर्विसेज के रूप में कार्यभार संभाला",
+    "category": "National",
+    "summary_en": [
+      "Vice Admiral Rahul Vilas Gokhale took over as the Controller Personnel Services of the Indian Navy on 28 December 2026.",
+      "He specializes in Navigation and Direction and previously served as the Chief of Staff of the Western Naval Command.",
+      "He led the Western Fleet during Operation Sindoor, which involved the biggest naval deployment since 1971.",
+      "His career includes commanding vessels such as INS Khukri and INS Kolkata, along with serving as the Naval Advisor in Islamabad."
+    ],
+    "summary_hi": [
+      "वाइस एडमिरल राहुल विलास गोखले ने 28 दिसंबर 2026 को भारतीय नौसेना के कॉर्रोलर पर्सनल सर्विसेज का कार्यभार ग्रहण किया।",
+      "वह नेविगेशन और डायरेक्शन के विशेषज्ञ हैं और इससे पहले पश्चिमी नौसेना कमान के चीफ ऑफ स्टाफ के रूप में कार्यरत थे।",
+      "उन्होंने ऑपरेशन सिंदूर के दौरान पश्चिमी बेड़े का नेतृत्व किया, जिसमें 1971 के बाद से सबसे बड़ा नौसैनिक संचलन शामिल था।",
+      "उनके करियर में आईएनएस खुखरी और आईएनएस कोलकाता जैसे जहाजों की कमान संभालना तथा इस्लामाबाद में नौसेना सलाहकार के रूप में कार्य करना शामिल है।"
+    ],
+    "mcq_question_en": "When did Vice Admiral Rahul Vilas Gokhale assume charge as the Controller Personnel Services?",
+    "mcq_options_en": [
+      "28 December 2024",
+      "28 December 2025",
+      "28 December 2026",
+      "28 December 2027"
+    ],
+    "mcq_question_hi": "वाइस एडमिरल राहुल विलास गोखले ने कॉर्रोलर पर्सनल सर्विसेज के रूप में कब कार्यभार संभाला?",
+    "mcq_options_hi": [
+      "28 दिसंबर 2024",
+      "28 दिसंबर 2025",
+      "28 दिसंबर 2026",
+      "28 दिसंबर 2027"
+    ],
+    "mcq_answer": "28 December 2026",
+    "id": "c36c36b9fe224167",
+    "date": "2026-12-29",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "28 दिसंबर 2026"
+  },
+  {
+    "title_en": "Decline in Manipur State Animal Sangai Population Raises Conservation Alarms",
+    "title_hi": "मणिपुर के राज्य पशु संगाई की घटती आबादी ने चिंता बढ़ाई",
+    "category": "Environment",
+    "summary_en": [
+      "The wild population of Manipur's state animal, the Sangai, has dropped to 172 individuals in 2026 at Keibul Lamjao National Park.",
+      "Data indicates a decrease of over 33 percent over the last ten years, falling from 260 counted in 2016.",
+      "The Sangai Trust Foundation requested an autonomous scientific study and prompt state intervention to address the population drop.",
+      "Habitat threats include alterations to Loktak Lake water levels due to the Ithai Barrage and competition from 375 hog deer recorded in the 2026 census."
+    ],
+    "summary_hi": [
+      "मणिपुर के राज्य पशु संगाई की जंगली आबादी वर्ष 2026 में केइबुुल लामजाओ राष्ट्रीय उद्यान में घटकर 172 रह गई है।",
+      "आंकड़ों से पता चलता है कि पिछले दस वर्षों में आबादी में 33 प्रतिशत से अधिक की गिरावट आई है, जो 2016 में 260 थी।",
+      "संगाई ट्रस्ट फाउंडेशन ने आबादी में गिरावट के कारणों का पता लगाने के लिए एक स्वतंत्र वैज्ञानिक अध्ययन और त्वरित सरकारी हस्तक्षेप का आग्रह किया है।",
+      "आवास संबंधी खतरों में इथाई बैराज के कारण लोकतक झील के जल स्तर में बदलाव और 2026 की जनगणना में दर्ज 375 हॉग हिरणों से प्रतिस्पर्धा शामिल है।"
+    ],
+    "mcq_question_en": "What was the population of the Sangai deer in its natural habitat at Keibul Lamjao National Park in the year 2026?",
+    "mcq_options_en": [
+      "172",
+      "204",
+      "251",
+      "260"
+    ],
+    "mcq_question_hi": "वर्ष 2026 में केइबुुल लामजाओ राष्ट्रीय उद्यान में अपने प्राकृतिक आवास में संगाई हिरण की आबादी कितनी थी?",
+    "mcq_options_hi": [
+      "172",
+      "204",
+      "251",
+      "260"
+    ],
+    "mcq_answer": "172",
+    "id": "334e673355d4ce82",
+    "date": "2026-12-29",
+    "category_hi": "Environment",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "172"
+  },
+  {
+    "title_en": "ISRO Clears SpaDeX-02 and SpaDeX-03 Missions and Finishes Chandrayaan-4 Critical Design Review",
+    "title_hi": "भारतीय अंतरिक्ष अनुसंधान संगठन ने स्पाडेक्स-02 और स्पाडेक्स-03 मिशनों को मंजूरी दी और चंद्रयान-4 की क्रिटिकल डिजाइन रिव्यू पूरी की",
+    "category": "Science",
+    "summary_en": [
+      "The Department of Space released its 2026 achievements report on 25 December 2026.",
+      "ISRO sanctioned two follow-on missions, SpaDeX-02 and SpaDeX-03, to improve space docking techniques.",
+      "SpaDeX-02 will test docking in an elliptical orbit and sample transfer, serving as a precursor to Chandrayaan-4.",
+      "SpaDeX-03 focuses on pressurized circular orbit docking using an indigenous mechanism to support the Bharatiya Antariksh Station.",
+      "The Critical Design Review for the Chandrayaan-4 lunar sample-return mission has been successfully finished.",
+      "Chandrayaan-5, also known as LUPEX, is a collaborative lunar mission between ISRO and JAXA where ISRO builds the lander and JAXA builds the rover."
+    ],
+    "summary_hi": [
+      "अंतरिक्ष विभाग ने 25 दिसंबर 2026 को अपनी 2026 की उपलब्धियों की रिपोर्ट जारी की।",
+      "इसरो ने अंतरिक्ष में डॉकिंग तकनीकों को उन्नत करने के लिए दो आगामी मिशनों, स्पाडेक्स-02 और स्पाडेक्स-03 को मंजूरी दी है।",
+      "स्पाडेक्स-02 अण्डाकार कक्षा में डॉकिंग और नमूना स्थानांतरण का परीक्षण करेगा, जो चंद्रयान-4 के पूर्ववर्ती के रूप में कार्य करता है।",
+      "स्पाडेक्स-03 भारतीय अंतरिक्ष स्टेशन का समर्थन करने के लिए स्वदेशी तंत्र का उपयोग करके दबावयुक्त गोलाकार कक्षा डॉकिंग पर केंद्रित है।",
+      "चंद्रयान-4 चंद्र नमूना-वापसी मिशन के लिए क्रिटिकल डिजाइन रिव्यू को सफलतापूर्वक पूरा कर लिया गया है।",
+      "चंद्रयान-5, जिसे ल्यूपेक्स भी कहा जाता है, इसरो और जाक्सा के बीच एक संयुक्त चंद्र मिशन है जिसमें इसरो लैंडर और जाक्सा रोवर विकसित करेगा।"
+    ],
+    "mcq_question_en": "Which organization is partnering with ISRO for the Chandrayaan-5 (LUPEX) mission?",
+    "mcq_options_en": [
+      "NASA",
+      "JAXA",
+      "ESA",
+      "Roscosmos"
+    ],
+    "mcq_question_hi": "चंद्रयान-5 (ल्यूपेक्स) मिशन के लिए इसरो के साथ कौन सा संगठन साझेदारी कर रहा है?",
+    "mcq_options_hi": [
+      "नासा",
+      "जाक्सा",
+      "ईएसए",
+      "रॉसकॉस्मोस"
+    ],
+    "mcq_answer": "JAXA",
+    "id": "77f057cda8f1ca0e",
+    "date": "2026-12-29",
+    "category_hi": "विज्ञान",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "जाक्सा"
+  },
+  {
+    "title_en": "India Relaxes FDI Disclosure Norms for Entities Linked to Land-Border Nations",
+    "title_hi": "भारत ने थल सीमा वाले देशों से जुड़े उद्यमों के लिए एफडीआई प्रकटीकरण मानदंडों में ढील दी",
+    "category": "Economy",
+    "summary_en": [
+      "The Department for Promotion of Industry and Internal Trade (DPIIT) issued a revised Standard Operating Procedure (SOP) on 18 December 2026.",
+      "The disclosure requirements for certain overseas entities with minority ownership links to nations sharing a land border with India have been decreased from 25 to 17 items.",
+      "This regulatory adjustment is designed to cut compliance burdens, enhance the ease of doing business, and encourage foreign investments.",
+      "Exemptions from prior governmental approval continue to apply solely to eligible investments under the current FDI policy.",
+      "The updated norms ease reporting regarding beneficial ownership, management control rights, group structures, and private equity funds."
+    ],
+    "summary_hi": [
+      "उद्योग और आंतरिक व्यापार संवर्धन विभाग (DPIIT) ने 18 दिसंबर 2026 को एक संशोधित मानक संचालन प्रक्रिया (SOP) जारी की।",
+      "भारत के साथ थल सीमा साझा करने वाले देशों से अल्पसंख्यक स्वामित्व संबंध रखने वाले कुछ विदेशी उद्यमों के लिए प्रकटीकरण आवश्यकताओं को 25 से घटाकर 17 मदों कर दिया गया है।",
+      "इस विनियामक संशोधन का उद्देश्य अनुपालन के बोझ को कम करना, व्यवसाय को सुगम बनाना और विदेशी निवेश को बढ़ावा देना है।",
+      "पूर्व सरकारी अनुमोदन से छूट वर्तमान एफडीआई नीति के तहत केवल पात्र निवेशों पर लागू रहना जारी है।",
+      "अद्यतन मानदंड लाभकारी स्वामित्व, प्रबंधन नियंत्रण अधिकारों, समूह संरचनाओं और प्राइवेट इक्विटी फंड से संबंधित रिपोर्टिंग को आसान बनाते हैं।"
+    ],
+    "mcq_question_en": "How many disclosure items are required under the revised SOP issued by DPIIT on 18 December 2026?",
+    "mcq_options_en": [
+      "15",
+      "17",
+      "20",
+      "25"
+    ],
+    "mcq_question_hi": "18 दिसंबर 2026 को DPIIT द्वारा जारी संशोधित SOP के तहत कितनी प्रकटीकरण मदों की आवश्यकता है?",
+    "mcq_options_hi": [
+      "15",
+      "17",
+      "20",
+      "25"
+    ],
+    "mcq_answer": "17",
+    "id": "72242ef1570bf9f1",
+    "date": "2026-12-29",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "17"
+  },
+  {
+    "title_en": "Indian National Congress Observes 141st Foundation Day",
+    "title_hi": "भारतीय राष्ट्रीय कांग्रेस ने अपना 141वां स्थापना दिवस मनाया",
+    "category": "National",
+    "summary_en": [
+      "The Indian National Congress celebrated its 141st Foundation Day on 28 December 2026, marking its creation in 1885.",
+      "Senior leadership highlighted the party's historical role in the freedom struggle and reaffirmed dedication to democratic principles and social justice.",
+      "Established by Allan Octavian Hume, the party held its inaugural session in Bombay with 72 delegates, electing Womesh Chandra Bonnerjee as its first President."
+    ],
+    "summary_hi": [
+      "भारतीय राष्ट्रीय कांग्रेस ने 28 दिसंबर 2026 को अपना 141वां स्थापना दिवस मनाया, जो 1885 में इसकी स्थापना का प्रतीक है।",
+      "शीर्ष नेतृत्व ने स्वतंत्रता संग्राम में पार्टी की ऐतिहासिक भूमिका पर प्रकाश डाला और लोकतांत्रिक सिद्धांतों तथा सामाजिक न्याय के प्रति प्रतिबद्धता दोहराई।",
+      "एलन ऑक्टेवियन ह्यूम द्वारा स्थापित इस पार्टी ने बॉम्बे में 72 प्रतिनिधियों के साथ अपना पहला सत्र आयोजित किया और व्योमेश चंद्र बनर्जी को अपना पहला अध्यक्ष चुना।"
+    ],
+    "mcq_question_en": "Who was elected as the first President of the Indian National Congress during its inaugural session in 1885?",
+    "mcq_options_en": [
+      "Allan Octavian Hume",
+      "Womesh Chandra Bonnerjee",
+      "Dadabhai Naoroji",
+      "Gopal Krishna Gokhale"
+    ],
+    "mcq_question_hi": "1885 में अपने पहले सत्र के दौरान भारतीय राष्ट्रीय कांग्रेस के पहले अध्यक्ष के रूप में किसे चुना गया था?",
+    "mcq_options_hi": [
+      "एलन ऑक्टेवियन ह्यूम",
+      "व्योमेश चंद्र बनर्जी",
+      "दादाभाई नौरोजी",
+      "गोपाल कृष्ण गोखले"
+    ],
+    "mcq_answer": "Womesh Chandra Bonnerjee",
+    "id": "a1a83eea6b84ffff",
+    "date": "2026-12-29",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "व्योमेश चंद्र बनर्जी"
+  },
+  {
+    "title_en": "Renowned Historian and Gender Rights Activist Dr Meera Velayudhan Passes Away at 78",
+    "title_hi": "प्रसिद्ध इतिहासकार और महिला अधिकार कार्यकर्ता डॉ. मीरा वेलयुधान का 78 वर्ष की आयु में निधन",
+    "category": "National",
+    "summary_en": [
+      "Dr Meera Velayudhan, a prominent historian, social scientist, and women's rights advocate, breathed her last at the age of 78 in Kochi, Kerala, on December 28, 2026.",
+      "She was the daughter of Dakshayani Velayudhan, who served as the sole Dalit woman member of the Constituent Assembly of India.",
+      "Throughout her career, she researched gender equality, caste dynamics, labour movements, and women's employment and land rights.",
+      "She previously held the position of President of the Indian Association for Women’s Studies (IAWS).",
+      "She supported the 2019 Women’s Wall initiative in Kerala and backed the Supreme Court's 2018 ruling on the Sabarimala temple."
+    ],
+    "summary_hi": [
+      "प्रमुख इतिहासकार, सामाजिक वैज्ञानिक और महिला अधिकार पैरोकार डॉ. मीरा वेलयुधान का 28 दिसंबर 2026 को कोच्चि, केरल में 78 वर्ष की आयु में निधन हो गया।",
+      "वह Dakshayani Velayudhan की पुत्री थीं, जो भारत की संविधान सभा की एकमात्र दलित महिला सदस्य थीं।",
+      "अपने पूरे करियर के दौरान उन्होंने लैंगिक समानता, जातिगत गतिशीलता, श्रम आंदोलनों और महिलाओं के रोजगार तथा भूमि अधिकारों पर शोध किया।",
+      "उन्होंने पहले भारतीय महिला अध्ययन संघ (IAWS) के अध्यक्ष के रूप में भी कार्य किया था।",
+      "उन्होंने केरल में 2019 के 'वमेन्स वॉल' अभियान का समर्थन किया और सबरीमाला मंदिर पर सुप्रीम कोर्ट के 2018 के फैसले का पक्ष लिया।"
+    ],
+    "mcq_question_en": "Who was Dakshayani Velayudhan in relation to Dr Meera Velayudhan?",
+    "mcq_options_en": [
+      "Mother",
+      "Sister",
+      "Mentor",
+      "Colleague"
+    ],
+    "mcq_question_hi": "डॉ. मीरा वेलयुधान के संबंध में Dakshayani Velayudhan कौन थीं?",
+    "mcq_options_hi": [
+      "माता",
+      "बहन",
+      "सलाहकार",
+      "सहकर्मी"
+    ],
+    "mcq_answer": "Mother",
+    "id": "50c0795cebb0d884",
+    "date": "2026-12-29",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "माता"
+  },
+  {
+    "title_en": "RBI Releases Report on Trend and Progress of Banking in India 2025–26",
+    "title_hi": "RBI ने Report on Trend and Progress of Banking in India 2025–26 जारी की",
+    "category": "Economy",
+    "summary_en": [
+      "The Reserve Bank of India published its Report on Trend and Progress of Banking in India 2025–26 under Section 36(2) of the Banking Regulation Act, 1949.",
+      "The Gross Non-Performing Assets ratio of Scheduled Commercial Banks dropped to a multi-decadal low of 1.7%, while the Capital Adequacy Ratio rose to 17.7%.",
+      "During FY 2025–26, net profits of Scheduled Commercial Banks reached ₹4,32,377 crore and total assets expanded to ₹353.68 lakh crore.",
+      "The total number of commercial banks in India stood at 124 as of March 2026.",
+      "The government retained the inflation target at 4% with an upper limit of 6% and a lower limit of 2% for the period from April 1, 2026, to March 31, 2031."
+    ],
+    "summary_hi": [
+      "भारतीय रिजर्व बैंक ने बैंकिंग रेगुलेशन एक्ट, 1949 की धारा 36(2) के तहत Report on Trend and Progress of Banking in India 2025–26 प्रकाशित की।",
+      "अनुसूचित वाणिज्यिक बैंकों का सकल गैर-निष्पादित परिसंपत्ति अनुपात घटकर 1.7% के बहु-दशक के निचले स्तर पर आ गया, जबकि पूंजी पर्याप्तता अनुपात बढ़कर 17.7% हो गया।",
+      "वित्त वर्ष 2025-26 के दौरान अनुसूचित वाणिज्यिक बैंकों का शुद्ध लाभ ₹4,32,377 करोड़ और कुल संपत्ति ₹353.68 लाख करोड़ तक पहुंच गई।",
+      "मार्च 2026 तक भारत में वाणिज्यिक बैंकों की कुल संख्या 124 थी।",
+      "सरकार ने 1 अप्रैल 2026 से 31 मार्च 2031 तक की अवधि के लिए मुद्रास्फीति के लक्ष्य को 4%, ऊपरी सीमा 6% और निचली सीमा 2% पर बरकरार रखा।"
+    ],
+    "mcq_question_en": "What was the Gross Non-Performing Assets (GNPA) ratio of Scheduled Commercial Banks in the RBI Report for 2025–26?",
+    "mcq_options_en": [
+      "2.2%",
+      "1.7%",
+      "0.4%",
+      "3.1%"
+    ],
+    "mcq_question_hi": "2025-26 के आरबीआई रिपोर्ट में अनुसूचित वाणिज्यिक बैंकों का सकल गैर-निष्पादित परिसंपत्ति (GNPA) अनुपात क्या था?",
+    "mcq_options_hi": [
+      "2.2%",
+      "1.7%",
+      "0.4%",
+      "3.1%"
+    ],
+    "mcq_answer": "1.7%",
+    "id": "d02897bd13798b34",
+    "date": "2026-12-29",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "1.7%"
+  },
+  {
+    "title_en": "Insights on India October 2026 Editorial Available for Download",
+    "title_hi": "इंसाइट्स ऑन इंडिया अक्टूबर 2026 संपादकीय डाउनलोड के लिए उपलब्ध",
+    "category": "National",
+    "summary_en": [
+      "The editorial content for October 2026 by Insights on India is now accessible for download via the provided link."
+    ],
+    "summary_hi": [
+      "दिए गए लिंक के माध्यम से इंसाइट्स ऑन इंडिया की अक्टूबर 2026 की संपादकीय सामग्री अब डाउनलोड के लिए उपलब्ध है।"
+    ],
+    "mcq_question_en": "Which month and year editorial is provided by Insights on India in the notice?",
+    "mcq_options_en": [
+      "October 2026",
+      "October 2025",
+      "November 2026",
+      "September 2026"
+    ],
+    "mcq_question_hi": "नोटिस में इंसाइट्स ऑन इंडिया द्वारा किस महीने और वर्ष का संपादकीय प्रदान किया गया है?",
+    "mcq_options_hi": [
+      "अक्टूबर 2026",
+      "अक्टूबर 2025",
+      "नवंबर 2026",
+      "सितंबर 2026"
+    ],
+    "mcq_answer": "October 2026",
+    "id": "f248d3598a4bb1cd",
+    "date": "2026-12-29",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "अक्टूबर 2026"
+  },
+  {
+    "title_en": "President Murmu Presents the 7th National Water Awards 2025",
+    "title_hi": "राष्ट्रपति मुर्मू ने 7वें राष्ट्रीय जल पुरस्कार 2025 प्रदान किए",
+    "category": "Environment",
+    "summary_en": [
+      "President Droupadi Murmu presented the 7th National Water Awards for 2025 on December 28, 2026, in New Delhi, highlighting community involvement, water budgeting, and traditional conservation methods.",
+      "The Department of Water Resources, River Development and Ganga Rejuvenation under the Ministry of Jal Shakti initiated these national accolades in 2018 to honor excellence in sustainable water resource management and groundwater recharge.",
+      "In the seventh iteration, 69 winners were honored, with Uttar Pradesh taking the top spot in the Best State category, Haryana coming in second, and Gujarat claiming third place.",
+      "Traditional Indian water management systems highlighted include Naulas in Uttarakhand, Gharats in the Himalayas, Surangams in Kerala, Johads and Khadins in Rajasthan, Vavs in Gujarat, Ahar-Pyne in Bihar, and Kuls in Himachal Pradesh.",
+      "Water budgeting involves a structured evaluation of water supply, usage, replenishment, and depletion across a specific region to match demand with resources, utilizing tools like GIS mapping, satellite tracking, and AI."
+    ],
+    "summary_hi": [
+      "राष्ट्रपति द्रौपदी मुर्मू ने 28 दिसंबर 2026 को नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार 2025 प्रदान किए, जिसमें सामुदायिक भागीदारी, जल बजट और पारंपरिक संरक्षण विधियों पर जोर दिया गया।",
+      "जल शक्ति मंत्रालय के तहत जल संसाधन, नदी विकास और गंगा संरक्षण विभाग ने 2018 में टिकाऊ जल संसाधन प्रबंधन और भूजल पुनर्भरण में उत्कृष्टता को सम्मानित करने के लिए इन राष्ट्रीय पुरस्कारों की शुरुआत की थी।",
+      "सातवें संस्करण में कुल 69 विजेताओं को सम्मानित किया गया, जिसमें सर्वश्रेष्ठ राज्य श्रेणी में उत्तर प्रदेश ने पहला स्थान प्राप्त किया, हरियाणा दूसरे और गुजरात तीसरे स्थान पर रहा।",
+      "भारत की पारंपरिक जल प्रबंधन प्रणालियों में उत्तराखंड में नौला, हिमालयी क्षेत्र में घराट, केरल में सुरंगम, राजस्थान में जोहड़ और खादीन, गुजरात में वाव, बिहार में आहर-पाइन और हिमाचल प्रदेश में कुल शामिल हैं।",
+      "जल बजट का अर्थ एक निश्चित क्षेत्र के भीतर पानी की उपलब्धता, खपत, पुनर्भरण और नुकसान का व्यवस्थित मूल्यांकन करना है ताकि जीआईएस मैपिंग, उपग्रह-आधारित निगरानी और एआई का उपयोग करके संसाधनों के साथ मांग को संतुलित किया जा सके।"
+    ],
+    "mcq_question_en": "Which state secured the first position in the Best State category at the 7th National Water Awards, 2025?",
+    "mcq_options_en": [
+      "Haryana",
+      "Uttar Pradesh",
+      "Gujarat",
+      "Bihar"
+    ],
+    "mcq_question_hi": "7वें राष्ट्रीय जल पुरस्कार, 2025 में सर्वश्रेष्ठ राज्य श्रेणी में किस राज्य ने प्रथम स्थान प्राप्त किया?",
+    "mcq_options_hi": [
+      "हरियाणा",
+      "उत्तर प्रदेश",
+      "गुजरात",
+      "बिहार"
+    ],
+    "mcq_answer": "Uttar Pradesh",
+    "id": "d3bd346ac73d7d94",
+    "date": "2026-12-29",
+    "category_hi": "Environment",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "उत्तर प्रदेश"
+  },
+  {
+    "title_en": "ISRO Completes Environmental Testing of Gaganyaan-1 Orbital Module",
+    "title_hi": "इरो ने गगनयान-1 ऑर्बिटल मॉड्यूल के पर्यावरणीय परीक्षण पूरे किए",
+    "category": "Science",
+    "summary_en": [
+      "ISRO finished the environmental evaluations for the uncrewed Gaganyaan-1 (G1) Orbital Module on December 27, 2026, at the U.R. Rao Satellite Centre in Bengaluru.",
+      "The upcoming G1 mission is scheduled for launch in the first quarter of 2027 from the Satish Dhawan Space Centre using the Human-Rated Launch Vehicle Mark-3 (HLVM3).",
+      "Gaganyaan-1 is India's initial uncrewed test flight under the human spaceflight initiative, carrying an indigenous female half-humanoid robot named Vyommitra.",
+      "The spacecraft's Orbital Module consists of a Crew Module to accommodate astronauts and a Service Module for propulsion and power support.",
+      "During recent evaluations featuring more than 450 sensors, the module successfully endured mechanical vibrations 1.48 times higher than expected launch forces and thermal conditions between -30°C and +50°C."
+    ],
+    "summary_hi": [
+      "इसरो ने 27 दिसंबर 2026 को बेंगलुरु के यू.आर. राव सैटेलाइट सेंटर में बिना चालक दल वाले गगनयान-1 (जी1) ऑर्बिटल मॉड्यूल के पर्यावरणीय मूल्यांकन पूरे कर लिए हैं।",
+      "आगामी जी1 मिशन को मानव-रेटेड लॉन्च व्हीकल मार्क-3 (एचएलवीएम3) का उपयोग करके सतीश धवन अंतरिक्ष केंद्र, श्रीहरिकोटा से 2027 की पहली तिमाही में लॉन्च करने का लक्ष्य है।",
+      "गगनयान-1 मानव अंतरिक्ष उड़ान पहल के तहत भारत का पहला बिना चालक दल वाला प्रायोगिक कक्षीय मिशन है, जिसमें व्योममित्र नाम की एक स्वदेशी महिला अर्ध-मानवरोबोट पेलोड के रूप में शामिल है।",
+      "अंतरिक्ष यान के ऑर्बिटल मॉड्यूल में अंतरिक्ष यात्रियों को रखने के लिए एक क्रू मॉड्यूल और प्रणोदन तथा बिजली सहायता के लिए एक सर्विस मॉड्यूल शामिल हैं।",
+      "450 से अधिक सेंसरों से लैस इस मॉड्यूल ने हाल के परीक्षणों के दौरान अनुमानित लॉन्च बलों से 1.48 गुना अधिक कंपन और -30°C से +50°C के तापमान को सफलतापूर्व सहन किया।"
+    ],
+    "mcq_question_en": "When did ISRO successfully complete the environmental tests of the Orbital Module for the Gaganyaan-1 mission?",
+    "mcq_options_en": [
+      "December 27, 2026",
+      "January 15, 2027",
+      "November 20, 2026",
+      "December 27, 2025"
+    ],
+    "mcq_question_hi": "इसरो ने गगनयान-1 मिशन के लिए ऑर्बिटल मॉड्यूल के पर्यावरणीय परीक्षण किस तारीख को सफलतापूर्वक पूरे किए?",
+    "mcq_options_hi": [
+      "27 दिसंबर 2026",
+      "15 जनवरी 2027",
+      "20 नवंबर 2026",
+      "27 दिसंबर 2025"
+    ],
+    "mcq_answer": "December 27, 2026",
+    "id": "8496effc17bc3901",
+    "date": "2026-12-29",
+    "category_hi": "विज्ञान",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "27 दिसंबर 2026"
+  },
+  {
+    "title_en": "Motor Vehicles (Amendment) Bill, 2026 Introduced in Lok Sabha",
+    "title_hi": "लोकसभा में मोटर वाहन (संशोधन) विधेयक, 2026 पेश किया गया",
+    "category": "National",
+    "summary_en": [
+      "The Motor Vehicles (Amendment) Bill, 2026 was presented in the Lok Sabha on December 28, 2026, by the Ministry of Road Transport and Highways.",
+      "The proposed legislation introduces a points-based system for traffic offences, tiered speeding fines, and streamlined vehicle registration rules.",
+      "Teenagers aged 16 and older are permitted to operate eligible electric motorcycles with motor power up to 1,500 watts and a top speed of 40 km/h.",
+      "The age requirement for submitting a mandatory medical certificate for non-transport vehicle licences has been shifted from 40 to 60 years.",
+      "Citizens aged 75 and above are now required to pass a driving competence test when renewing their licences."
+    ],
+    "summary_hi": [
+      "सड़क परिवहन और राजमार्ग मंत्रालय द्वारा 28 दिसंबर, 2026 को लोकसभा में मोटर वाहन (संशोधन) विधेयक, 2026 प्रस्तुत किया गया।",
+      "प्रस्तावित कानून यातायात उल्लंघनों के लिए एक अंक-आधारित प्रणाली, श्रेणीबद्ध गति सीमा जुर्माने और सुव्यवस्थित वाहन पंजीकरण नियमों की शुरुआत करता है।",
+      "16 वर्ष और उससे अधिक आयु के किशोरों को 1,500 वाट से अधिक मोटर शक्ति और 40 किमी/घंटा की अधिकतम डिज़ाइन गति वाली पात्र इलेक्ट्रिक मोटरसाइकिल चलाने की अनुमति है।",
+      "गैर-परिवहन वाहन लाइसेंस के लिए अनिवार्य चिकित्सा प्रमाण पत्र प्रस्तुत करने की आयु सीमा 40 से बढ़ाकर 60 वर्ष कर दी गई है।",
+      "75 वर्ष और उससे अधिक आयु के नागरिकों को अपने लाइसेंस का नवीनीकरण कराते समय ड्राइविंग क्षमता परीक्षण पास करना होगा।"
+    ],
+    "mcq_question_en": "Under the Motor Vehicles (Amendment) Bill, 2026, at what age must applicants undergo a driving competence test during licence renewal?",
+    "mcq_options_en": [
+      "60 years and above",
+      "65 years and above",
+      "70 years and above",
+      "75 years and above"
+    ],
+    "mcq_question_hi": "मोटर वाहन (संशोधन) विधेयक, 2026 के तहत, लाइसेंस नवीनीकरण के दौरान किस आयु के आवेदकों को ड्राइविंग क्षमता परीक्षण से गुजरना होगा?",
+    "mcq_options_hi": [
+      "60 वर्ष और उससे अधिक",
+      "65 वर्ष और उससे अधिक",
+      "70 वर्ष और उससे अधिक",
+      "75 वर्ष और उससे अधिक"
+    ],
+    "mcq_answer": "75 years and above",
+    "id": "15d96ec98121ff2d",
+    "date": "2026-12-29",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "75 वर्ष और उससे अधिक"
+  },
+  {
+    "title_en": "India Industrial Growth Slumps to 13-Month Low of 2.8% in November 2026",
+    "title_hi": "नवंबर 2026 में भारत की औद्योगिक वृद्धि दर घटकर 13 महीने के निचले स्तर 2.8% पर आई",
+    "category": "Economy",
+    "summary_en": [
+      "India witnessed its industrial growth rate drop to a 13-month trough of 2.8 percent in November 2026, down sharply from 14.2 percent in October 2026.",
+      "This slowdown was chiefly driven by a sluggish manufacturing pace, festival calendar shifts, and an adverse base effect.",
+      "The Index of Industrial Production functions as a composite measure tracking short-term output volume modifications against a fixed base year.",
+      "The National Statistical Office under the Ministry of Statistics and Programme Implementation publishes the index monthly.",
+      "The updated IIP series utilizes 2022-23 as its base year, succeeding the previous 2011-12 baseline, and was unveiled on June 1, 2026.",
+      "Major modifications in the revamped series include wider sectoral scope, addition of rare-earth and minor minerals, renewable electricity tracking, and Output Producer Price Index as a deflator."
+    ],
+    "summary_hi": [
+      "भारत की औद्योगिक वृद्धि दर नवंबर 2026 में गिरकर 13 महीने के निचले स्तर 2.8 प्रतिशत पर आ गई, जो अक्टूबर 2026 में 14.2 प्रतिशत थी।",
+      "इस सुस्ती का मुख्य कारण विनिर्माण की धीमी गति, त्योहारी कैलेंडर में बदलाव और प्रतिकूल आधार प्रभाव रहा।",
+      "औद्योगिक उत्पादन सूचकांक (IIP) एक समग्र आर्थिक संकेतक है जो एक निश्चित आधार वर्ष के मुकाबले औद्योगिक उत्पादन की मात्रा में अल्पकालिक बदलावों को मापता है।",
+      "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय के अंतर्गत राष्ट्रीय सांख्यिकी कार्यालय (NSO) द्वारा इस सूचकांक को मासिक रूप से जारी किया जाता है।",
+      "नवीनतम IIP श्रृंखला में 2022-23 को आधार वर्ष बनाया गया है, जिसने 2011-12 के पुराने आधार वर्ष का स्थान लिया है, और इसे 1 जून 2026 को शुरू किया गया था।",
+      "संशोधित श्रृंखला में प्रमुख बदलावों के तहत व्यापक क्षेत्रीय दायरा, लघु और दुर्लभ-पृथ्वी खनिजों को शामिल करना, नवीकरणीय बिजली की ट्रैकिंग और डिफ्लेटर के रूप में आउटपुट प्रोड्यूसर प्राइस इंडेक्स का उपयोग शामिल है।"
+    ],
+    "mcq_question_en": "What is the new base year for the Index of Industrial Production (IIP) introduced in the new series on June 1, 2026?",
+    "mcq_options_en": [
+      "2011-12",
+      "2015-16",
+      "2020-21",
+      "2022-23"
+    ],
+    "mcq_question_hi": "1 जून 2026 को शुरू की गई नई श्रृंखला में औद्योगिक उत्पादन सूचकांक (IIP) के लिए नया आधार वर्ष क्या है?",
+    "mcq_options_hi": [
+      "2011-12",
+      "2015-16",
+      "2020-21",
+      "2022-23"
+    ],
+    "mcq_answer": "2022-23",
+    "id": "a193adcecf48662b",
+    "date": "2026-12-29",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "2022-23"
+  },
+  {
+    "title_en": "Jim Corbett Safari Operators Deny Vehicles for Governor's Tour",
+    "title_hi": "जिम कॉर्बेट सफारी संचालकों ने राज्यपाल के दौरे के लिए वाहन देने से इनकार किया",
+    "category": "Environment",
+    "summary_en": [
+      "Safari operators in Jim Corbett National Park denied vehicles for the Governor's visit on December 27-28, 2026, due to unpaid dues from past VIP trips.",
+      "Jim Corbett National Park, originally established in 1936 as Hailey National Park, is India's oldest national park.",
+      "Project Tiger was formally initiated at this reserve on April 1, 1973, making it one of the initial nine tiger reserves.",
+      "The reserve spans a total area of 1,288.31 square kilometers across the Himalayan foothills of Uttarakhand."
+    ],
+    "summary_hi": [
+      "उत्तराखंड के जिम कॉर्बेट राष्ट्रीय पार्क में सफारी संचालकों ने पिछले वीआईपी दौरों के बकाया भुगतान न मिलने के कारण 27-28 दिसंबर 2026 को राज्यपाल के दौरे के लिए वाहन उपलब्ध कराने से मना कर दिया।",
+      "जिम कॉर्बेट राष्ट्रीय पार्क की स्थापना मूल रूप से 1936 में हेली नेशनल पार्क के रूप में हुई थी, जो भारत का पहला राष्ट्रीय पार्क है।",
+      "इस रिजर्व में 1 अप्रैल 1973 को प्रोजेक्ट टाइगर की शुरुआत की गई थी, और यह शुरुआती नौ बाघ अभ्यारण्यों में से एक था।",
+      "यह अभ्यारण्य उत्तराखंड की हिमालयी तलहटी में कुल 1,288.31 वर्ग किलोमीटर क्षेत्र में फैला हुआ है।"
+    ],
+    "mcq_question_en": "In which year was Hailey National Park established?",
+    "mcq_options_en": [
+      "1936",
+      "1973",
+      "2026",
+      "1950"
+    ],
+    "mcq_question_hi": "हेली नेशनल पार्क की स्थापना किस वर्ष हुई थी?",
+    "mcq_options_hi": [
+      "1936",
+      "1973",
+      "2026",
+      "1950"
+    ],
+    "mcq_answer": "1936",
+    "id": "3f4b490948c9bbd2",
+    "date": "2026-12-29",
+    "category_hi": "Environment",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "1936"
+  },
+  {
+    "title_en": "Jal Jeevan Mission Coverage Reaches 82.76 Percent",
+    "title_hi": "जल जीवन मिशन कवरेज 82.76 प्रतिशत तक पहुंचा",
+    "category": "National",
+    "summary_en": [
+      "As of December 15, 2026, 16.01 crore rural households, representing 82.76 percent, have received tap water connectivity under the Jal Jeevan Mission, a significant rise from 17 percent during its rollout.",
+      "The initiative was introduced on August 15, 2019, under the Ministry of Jal Shakti to supply safe drinking water through Functional Household Tap Connections.",
+      "Jal Jeevan Mission 2.0 was cleared on March 10, 2026, pushing the deadline to December 2028 with a total financial outlay of ₹8.69 lakh crore.",
+      "The updated phase introduces Sujalam Bharat, Jal Arpan, and Jal Utsav to focus on sustainable water service delivery and community involvement."
+    ],
+    "summary_hi": [
+      "15 दिसंबर 2026 तक, जल जीवन मिशन के तहत 16.01 करोड़ ग्रामीण परिवारों यानी 82.76 प्रतिशत को नल से जल की सुविधा मिल चुकी है, जो इसके लॉन्च के समय 17 प्रतिशत थी।",
+      "यह पहल 15 अगस्त 2019 को जल शक्ति मंत्रालय के तहत कार्यात्मक घरेलू नल कनेक्शन के माध्यम से सुरक्षित पेयजल की आपूर्ति के लिए शुरू की गई थी।",
+      "जल जीवन मिशन 2.0 को 10 मार्च 2026 को मंजूरी दी गई थी, जिससे इसकी समय सीमा दिसंबर 2028 तक बढ़ा दी गई और इसका कुल वित्तीय परिव्यय ₹8.69 लाख करोड़ है।",
+      "सुधारा गया चरण टिकाऊ जल सेवा वितरण और सामुदायिक भागीदारी पर ध्यान केंद्रित करने के लिए सुजलाम भारत, जल अर्पण और जल उत्सव पेश करता है।"
+    ],
+    "mcq_question_en": "What is the extended deadline for Jal Jeevan Mission 2.0?",
+    "mcq_options_en": [
+      "December 2028",
+      "December 2026",
+      "August 2019",
+      "March 2026"
+    ],
+    "mcq_question_hi": "जल जीवन मिशन 2.0 की विस्तारित समय सीमा क्या है?",
+    "mcq_options_hi": [
+      "दिसंबर 2028",
+      "दिसंबर 2026",
+      "अगस्त 2019",
+      "मार्च 2026"
+    ],
+    "mcq_answer": "December 2028",
+    "id": "57e10240b5c25e42",
+    "date": "2026-12-29",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "दिसंबर 2028"
+  },
+  {
+    "title_en": "Multi-Lane Free Flow Tolling System Expanded Across National Highways",
+    "title_hi": "राष्ट्रीय राजमार्गों पर मल्टी-लेन फ्री फ्लो टोलिंग सिस्टम का विस्तार",
+    "category": "National",
+    "summary_en": [
+      "The Union Ministry of Road Transport and Highways is scaling up Multi-Lane Free Flow (MLFF) tolling on national highways to minimize traffic jams, boost revenue collection, and stop toll evasion using technology.",
+      "The National Highways Authority of India (NHAI) is executing this barrier-free system in phases on national highways featuring a minimum of four lanes.",
+      "The pioneering operational site is the Choryasi toll plaza situated on the Surat-Bharuch section of NH-48 in Gujarat, which went live on May 1, 2026.",
+      "The system relies on technologies such as Radio Frequency Identification (RFID), Automatic Number Plate Recognition (ANPR), Artificial Intelligence (AI), the VAHAN database, vehicle fingerprinting, and electronic notices.",
+      "To curb cheating, proven deliberate toll avoidance can attract a fine equal to five times the normal toll amount, alongside digital notices and integration with the VAHAN registry."
+    ],
+    "summary_hi": [
+      "केंद्रीय सड़क परिवहन और राजमार्ग मंत्रालय तकनीक के माध्यम से ट्रैफिक जाम को घटाने, राजस्व संग्रह को बढ़ाने और टोल चोरी रोकने के लिए राष्ट्रीय राजमार्गों पर मल्टी-लेन फ्री फ्लो (MLFF) टोलिंग का विस्तार कर रहा है।",
+      "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) कम से कम चार लेन वाले राष्ट्रीय राजमार्गों पर चरणों के तहत इस बाधा मुक्त प्रणाली को लागू कर रहा है।",
+      "पहला चालू होने वाला केंद्र गुजरात में NH-48 के सूरत-भरूच खंड पर स्थित चोरासी टोल प्लाजा है, जो 1 मई 2026 से कार्यरत है।",
+      "यह प्रणाली रेडियो फ्रीक्वेंसी आइडेंटिफिकेशन (RFID), ऑटोमैटिक नंबर प्लेट रिकग्निशन (ANPR), आर्टिफिशियल इंटेलिजेंस (AI), वाहन डेटाबेस, वाहन फिंगरप्रिंटिंग और इलेक्ट्रॉनिक नोटिस जैसी तकनीकों पर निर्भर करती है।",
+      "धोखाधड़ी पर लगाम लगाने के लिए, जानबूझकर टोल चोरी साबित होने पर सामान्य टोल शुल्क से पांच गुना तक जुर्माना लगाया जा सकता है, साथ ही डिजिटल नोटिस और वाहन रजिस्ट्री के साथ एकीकरण किया गया है।"
+    ],
+    "mcq_question_en": "Where was the first operational Multi-Lane Free Flow (MLFF) tolling facility launched?",
+    "mcq_options_en": [
+      "Choryasi toll plaza on NH-48 in Gujarat",
+      "Delhi-Gurugram Expressway in Haryana",
+      "Mumbai-Pune Expressway in Maharashtra",
+      "Bengaluru-Mysuru Expressway in Karnataka"
+    ],
+    "mcq_question_hi": "पहली चालू मल्टी-लेन फ्री फ्लो (MLFF) टोलिंग सुविधा कहाँ शुरू की गई थी?",
+    "mcq_options_hi": [
+      "गुजरात में NH-48 पर चोरासी टोल प्लाजा",
+      "हरियाणा में दिल्ली-गुरुग्राम एक्सप्रेसवे",
+      "महाराष्ट्र में मुंबई-पुणे एक्सप्रेसवे",
+      "कर्नाटक में बेंगलुरु-मैसूरु एक्सप्रेसवे"
+    ],
+    "mcq_answer": "Choryasi toll plaza on NH-48 in Gujarat",
+    "id": "3abec383a6c2d147",
+    "date": "2026-12-29",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "गुजरात में NH-48 पर चोरासी टोल प्लाजा"
+  },
+  {
+    "title_en": "Opportunities and Challenges in India's Expanding Space Sector",
+    "title_hi": "भारत के बढ़ते अंतरिक्ष क्षेत्र में अवसर और चुनौतियां",
+    "category": "Science",
+    "summary_en": [
+      "By November 2026, India witnessed the growth of 470 space start-ups, though the space sector encounters hurdles like budget underutilisation and institutional capacity issues.",
+      "India targets building a 44 billion dollar space economy by the year 2033.",
+      "Space sector reforms began in 2020 to shift from a state-dominated model to a collaborative public-private framework.",
+      "Commercialisation brings benefits such as rapid innovation, economic diversification, and reduced pressure on ISRO.",
+      "Challenges include PSLV mission failures in 2025 and 2026, market concentration risks, and limited NavIC adoption among Kerala fishers."
+    ],
+    "summary_hi": [
+      "नवंबर 2026 तक भारत में 470 अंतरिक्ष स्टार्टअप उभरे हैं, हालांकि अंतरिक्ष क्षेत्र को बजट के कम उपयोग और संस्थागत क्षमता जैसी बाधाओं का सामना करना पड़ रहा है।",
+      "भारत का लक्ष्य वर्ष 2033 तक 44 अरब डॉलर की अंतरिक्ष अर्थव्यवस्था विकसित करना है।",
+      "सरकारी-प्रधान मॉडल से सार्वजनिक-निजी ढांचे की ओर बढ़ने के लिए अंतरिक्ष क्षेत्र में सुधार 2020 में शुरू किए गए थे।",
+      "व्यावसायीकरण से तीव्र नवाचार, आर्थिक विविधीकरण और इसरो पर कम दबाव जैसे लाभ मिलते हैं।",
+      "चुनौतियों में 2025 और 2026 में पीएसएलवी मिशन की विफलताएं, बाजार में एकाधिकार का जोखिम और केरल के मछुआरों के बीच नाविक (NavIC) का सीमित उपयोग शामिल हैं।"
+    ],
+    "mcq_question_en": "What is India's target for its space economy by the year 2033?",
+    "mcq_options_en": [
+      "20 billion dollars",
+      "44 billion dollars",
+      "100 billion dollars",
+      "10 billion dollars"
+    ],
+    "mcq_question_hi": "वर्ष 2033 तक भारत की अंतरिक्ष अर्थव्यवस्था के लिए क्या लक्ष्य है?",
+    "mcq_options_hi": [
+      "20 अरब डॉलर",
+      "44 अरब डॉलर",
+      "100 अरब डॉलर",
+      "10 अरब डॉलर"
+    ],
+    "mcq_answer": "44 billion dollars",
+    "id": "16ed083103c35c1c",
+    "date": "2026-12-29",
+    "category_hi": "विज्ञान",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "44 अरब डॉलर"
+  },
+  {
+    "title_en": "Debating the Relevance of Graduates and Teachers Constituencies in State Legislative Councils",
+    "title_hi": "राज्य विधान परिषदों में स्नातक और शिक्षक निर्वाचन क्षेत्रों की प्रासंगिकता पर बहस",
+    "category": "National",
+    "summary_en": [
+      "Article 171 of the Constitution provides for specialised electoral constituencies where eligible graduates and teachers directly choose representatives for State legislative councils.",
+      "Graduates and teachers elect approximately one-twelfth of the total membership each, under Article 171(3)(b) and Article 171(3)(c) respectively.",
+      "Graduates constituencies trace their origins to university seats established during British rule, whereas separate teachers constituencies were created under the Constitution.",
+      "The system permits plural voting, allowing qualifying individuals to vote in these specialized elections alongside standard Assembly elections.",
+      "Critics argue that granting extra voting privileges based on education or occupation conflicts with the democratic principle of one person, one vote, one value."
+    ],
+    "summary_hi": [
+      "संविधान का अनुच्छेद 171 विशेष निर्वाचन क्षेत्रों का प्रावधान करता है जिसके माध्यम से पात्र स्नातक और शिक्षक राज्य विधान परिषदों के लिए सीधे प्रतिनिधियों का चुनाव करते हैं.",
+      "क्रमशः अनुच्छेद 171(3)(b) और अनुच्छेद 171(3)(c) के तहत स्नातक और शिक्षक कुल सदस्यता का लगभग एक-एक बटे बारह हिस्सा चुनते हैं.",
+      "स्नातक निर्वाचन क्षेत्रों की शुरुआत ब्रिटिश शासनकाल में स्थापित विश्वविद्यालय निर्वाचन क्षेत्रों से हुई, जबकि अलग शिक्षक निर्वाचन क्षेत्रों की शुरुआत संविधान के तहत की गई थी.",
+      "यह प्रणाली बहु-मताधिकार की अनुमति देती है, जिससे योग्य व्यक्तियों को मानक विधानसभा चुनावों के साथ-साथ इन विशेष चुनावों में भी मतदान करने की अनुमति मिलती है.",
+      "आलोचकों का तर्क है कि शिक्षा या पेशे के आधार पर अतिरिक्त मतदान अधिकार प्रदान करना एक व्यक्ति, एक वोट, एक मूल्य के लोकतांत्रिक सिद्धांत के विपरीत है."
+    ],
+    "mcq_question_en": "Which constitutional provision mandates the creation of graduates and teachers constituencies in State legislative councils?",
+    "mcq_options_en": [
+      "Article 150",
+      "Article 171",
+      "Article 243",
+      "Article 356"
+    ],
+    "mcq_question_hi": "राज्य विधान परिषदों में स्नातक और शिक्षक निर्वाचन क्षेत्रों के गठन का प्रावधान कौन सा संवैधानिक अनुच्छेद करता है?",
+    "mcq_options_hi": [
+      "अनुच्छेद 150",
+      "अनुच्छेद 171",
+      "अनुच्छेद 243",
+      "अनुच्छेद 356"
+    ],
+    "mcq_answer": "Article 171",
+    "id": "524f9e4b4da5fb23",
+    "date": "2026-12-29",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "29 दिसंबर 2026",
+    "mcq_answer_hi": "अनुच्छेद 171"
+  },
+  {
     "title_en": "President Murmu Confers the 7th National Water Awards in New Delhi",
     "title_hi": "राष्ट्रपति मुर्मू ने नई दिल्ली में 7वें राष्ट्रीय जल पुरस्कार प्रदान किए",
     "category": "Awards",
@@ -5547,6 +6558,1973 @@
     "category_hi": "राष्ट्रीय",
     "date_hi": "अक्टूबर 2026",
     "mcq_answer_hi": "1993"
+  },
+  {
+    "title_en": "Bonn Convention and Migratory Species Protection",
+    "title_hi": "बॉन कन्वेंशन और प्रवासी प्रजाति संरक्षण",
+    "category": "Environment",
+    "summary_en": [
+      "The Convention on the Conservation of Migratory Species of Wild Animals is also known as the Bonn Convention.",
+      "It operates as an environmental treaty functioning under the United Nations Environment Programme.",
+      "During COP15, 40 species, subspecies, and populations were added or upgraded for protection."
+    ],
+    "summary_hi": [
+      "प्रवासी वन्यजीव प्रजातियों के संरक्षण पर अभिसमय को बॉन कन्वेंशन के रूप में भी जाना जाता है।",
+      "यह संयुक्त राष्ट्र पर्यावरण कार्यक्रम के तहत काम करने वाली एक पर्यावरण संधि है।",
+      "COP15 के दौरान, संरक्षण के लिए 40 प्रजातियों, उप-प्रजातियों और आबादी को जोड़ा गया या उन्नत किया गया।"
+    ],
+    "mcq_question_en": "The Bonn Convention, which focuses on migratory species, functions under which global body?",
+    "mcq_options_en": [
+      "United Nations Development Programme",
+      "United Nations Environment Programme",
+      "World Bank",
+      "United Nations Educational, Scientific and Cultural Organization"
+    ],
+    "mcq_question_hi": "प्रवासी प्रजातियों पर केंद्रित बॉन कन्वेंशन, किस वैश्विक निकाय के तहत कार्य करता है?",
+    "mcq_options_hi": [
+      "संयुक्त राष्ट्र विकास कार्यक्रम",
+      "संयुक्त राष्ट्र पर्यावरण कार्यक्रम",
+      "विश्व बैंक",
+      "संयुक्त राष्ट्र शैक्षिक, वैज्ञानिक और सांस्कृतिक संगठन"
+    ],
+    "mcq_answer": "United Nations Environment Programme",
+    "id": "af22107ca14267f5",
+    "date": "2026-04",
+    "category_hi": "Environment",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "संयुक्त राष्ट्र पर्यावरण कार्यक्रम"
+  },
+  {
+    "title_en": "Navegaon Nagzira Tiger Reserve Management",
+    "title_hi": "नवेगांव नागझिरा टाइगर रिजर्व प्रबंधन",
+    "category": "Environment",
+    "summary_en": [
+      "Navegaon Nagzira Tiger Reserve recently took control of its notified buffer area to enhance conservation.",
+      "Established in 2013, it serves as the fifth tiger reserve in the state of Maharashtra.",
+      "It encompasses protected units like Nawegaon National Park and Nagzira Wildlife Sanctuary."
+    ],
+    "summary_hi": [
+      "नवेगांव नागझिरा टाइगर रिजर्व ने संरक्षण को बढ़ाने के लिए हाल ہی में अपने अधिसूचित बफर क्षेत्र का नियंत्रण अपने हाथ में ले लिया है।",
+      "2013 में स्थापित, यह महाराष्ट्र राज्य में पांचवें टाइगर रिजर्व के रूप में कार्य करता है।",
+      "इसमें नवेगांव राष्ट्रीय उद्यान और नागझिरा वन्यजीव अभयारण्य जैसी संरक्षित इकाइयां शामिल हैं।"
+    ],
+    "mcq_question_en": "In which Indian state is the Navegaon Nagzira Tiger Reserve situated?",
+    "mcq_options_en": [
+      "Maharashtra",
+      "Karnataka",
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "mcq_question_hi": "नवेगांव नागझिरा टाइगर रिजर्व किस भारतीय राज्य में स्थित है?",
+    "mcq_options_hi": [
+      "महाराष्ट्र",
+      "कर्नाटक",
+      "केरल",
+      "तमिलनाडु"
+    ],
+    "mcq_answer": "Maharashtra",
+    "id": "6d984f63823459b8",
+    "date": "2026-04",
+    "category_hi": "Environment",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "महाराष्ट्र"
+  },
+  {
+    "title_en": "Pride of Hills Scheme for Hill States",
+    "title_hi": "पहाड़ी राज्यों के लिए प्राइड ऑफ हिल्स योजना",
+    "category": "Government Schemes",
+    "summary_en": [
+      "The Pride of Hills scheme was launched by the Central Government in March 2026 for the financial year 2026-27.",
+      "It targets 9 specified hill states to bridge developmental gaps caused by terrain and connectivity challenges.",
+      "The program operates under the Special Assistance to States for Capital Investment framework."
+    ],
+    "summary_hi": [
+      "प्राइड ऑफ हिल्स योजना मार्च 2026 में केंद्र सरकार द्वारा वित्त वर्ष 2026-27 के लिए शुरू की गई थी।",
+      "यह भूभाग और संपर्क चुनौतियों के कारण विकास संबंधी अंतराल को पाटने के लिए 9 निर्दिष्ट पहाड़ी राज्यों को लक्षित करती है।",
+      "यह कार्यक्रम पूंजी निवेश के लिए राज्यों को विशेष सहायता ढांचे के तहत संचालित होता है।"
+    ],
+    "mcq_question_en": "How many hill states are designated beneficiaries under the Pride of Hills scheme introduced in 2026?",
+    "mcq_options_en": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "mcq_question_hi": "2026 में शुरू की गई प्राइड ऑफ हिल्स योजना के तहत कितने पहाड़ी राज्य नामित लाभार्थी हैं?",
+    "mcq_options_hi": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "mcq_answer": "9",
+    "id": "9f24a4343311974f",
+    "date": "2026-04",
+    "category_hi": "Government Schemes",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "9"
+  },
+  {
+    "title_en": "Delivery of Malwan Warship to Indian Navy",
+    "title_hi": "भारतीय नौसेना को माल्वान युद्धपोत की डिलीवरी",
+    "category": "Defence",
+    "summary_en": [
+      "The Malwan is the second of eight Anti-Submarine Warfare Shallow Water Crafts built for the Indian Navy.",
+      "It has been indigenously designed and constructed by Cochin Shipyard Limited.",
+      "The ship is meant for coastal surveillance, mine warfare, and anti-submarine operations."
+    ],
+    "summary_hi": [
+      "माल्वान भारतीय नौसेना के लिए निर्मित आठ पनडुब्बी रोधी युद्धक उथले पानी के जहाजों में से दूसरा है।",
+      "इसे कोचीन शिपयार्ड लिमिटेड द्वारा स्वदेशी रूप से डिजाइन और निर्मित किया गया है।",
+      "यह जहाज तटीय निगरानी, खदान युद्ध और पनडुब्बी रोधी अभियानों के लिए है।"
+    ],
+    "mcq_question_en": "Which shipyard designed and constructed the Malwan Anti-Submarine Warfare Shallow Water Craft?",
+    "mcq_options_en": [
+      "Mazagon Dock Shipbuilders Limited",
+      "Cochin Shipyard Limited",
+      "Garden Reach Shipbuilders & Engineers",
+      "Hindustan Shipyard Limited"
+    ],
+    "mcq_question_hi": "किस शिपयार्ड ने माल्वान एंटी-सबमरीन वारफेयर शैलो वाटर क्राफ्ट को डिजाइन और निर्मित किया है?",
+    "mcq_options_hi": [
+      "मझगांव डॉक शिपबिल्डर्स लिमिटेड",
+      "कोचीन शिपयार्ड लिमिटेड",
+      "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स",
+      "हिंदुस्तान शिपयार्ड लिमिटेड"
+    ],
+    "mcq_answer": "Cochin Shipyard Limited",
+    "id": "b75b382c97998232",
+    "date": "2026-04",
+    "category_hi": "Defence",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "कोचीन शिपयार्ड लिमिटेड"
+  },
+  {
+    "title_en": "Antariksh Venture Capital Fund for Space Startups",
+    "title_hi": "अंतरिक्ष स्टार्टअप के लिए अंतरिक्ष वेंचर कैपिटल फंड",
+    "category": "Economy & Space",
+    "summary_en": [
+      "The Antariksh Venture Capital Fund is registered as a Category II Alternative Investment Fund with SEBI.",
+      "It is scheduled to begin funding space startups starting from the financial year 2027.",
+      "The fund is sponsored by SIDBI Venture Capital Limited with key involvement from IN-SPACe."
+    ],
+    "summary_hi": [
+      "अंतरिक्ष वेंचर कैपिटल फंड सेबी के पास श्रेणी II वैकल्पिक निवेश कोष के रूप में पंजीकृत है।",
+      "इसे वित्त वर्ष 2027 से अंतरिक्ष स्टार्टअप को वित्त पोषण शुरू करने के लिए निर्धारित किया गया है।",
+      "इस फंड को सिडबी वेंचर कैपिटल लिमिटेड द्वारा प्रायोजित किया गया है जिसमें IN-SPACe की मुख्य भागीदारी है।"
+    ],
+    "mcq_question_en": "The Antariksh Venture Capital Fund is registered with which regulatory organization?",
+    "mcq_options_en": [
+      "Reserve Bank of India",
+      "Ministry of Finance",
+      "Securities and Exchange Board of India",
+      "NITI Aayog"
+    ],
+    "mcq_question_hi": "अंतरिक्ष वेंचर कैपिटल फंड किस नियामक संगठन के साथ पंजीकृत है?",
+    "mcq_options_hi": [
+      "भारतीय रिजर्व बैंक",
+      "वित्त मंत्रालय",
+      "भारतीय प्रतिभूति और विनिमय बोर्ड",
+      "नीति आयोग"
+    ],
+    "mcq_answer": "Securities and Exchange Board of India",
+    "id": "c68966429c466f95",
+    "date": "2026-04",
+    "category_hi": "Economy & Space",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "भारतीय प्रतिभूति और विनिमय बोर्ड"
+  },
+  {
+    "title_en": "IUCN Status and Habitat of the Snowy Owl",
+    "title_hi": "बर्फीले उल्लू की आईयूसीएन स्थिति और आवास",
+    "category": "Environment",
+    "summary_en": [
+      "The Snowy Owl is a large white bird native to the Arctic tundra and open habitats.",
+      "Unlike many owls, it exhibits nomadic habits and remains active during both day and night.",
+      "The International Union for Conservation of Nature classifies the species as Vulnerable."
+    ],
+    "summary_hi": [
+      "बर्फीला उल्लू आर्कटिक टुंड्रा और खुले आवासों का एक बड़ा सफेद पक्षी है।",
+      "कई उल्लुओं के विपरीत, यह खानाबदोश आदतें प्रदर्शित करता है और दिन और रात दोनों समय सक्रिय रहता है।",
+      "प्रकृति संरक्षण के लिए अंतर्राष्ट्रीय संघ इस प्रजाति को सुभेद्य के रूप में वर्गीकृत करता है।"
+    ],
+    "mcq_question_en": "What is the official IUCN conservation status of the Snowy Owl?",
+    "mcq_options_en": [
+      "Endangered",
+      "Critically Endangered",
+      "Vulnerable",
+      "Least Concern"
+    ],
+    "mcq_question_hi": "बर्फीले उल्लू की आधिकारिक IUCN संरक्षण स्थिति क्या है?",
+    "mcq_options_hi": [
+      "लुप्तप्राय",
+      "गंभीर रूप से संकटग्रस्त",
+      "सुभेद्य",
+      "न्यूनतम चिंता"
+    ],
+    "mcq_answer": "Vulnerable",
+    "id": "6953bddeabe30e21",
+    "date": "2026-04",
+    "category_hi": "Environment",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "सुभेद्य"
+  },
+  {
+    "title_en": "Outbreak and Characteristics of Newcastle Disease",
+    "title_hi": "न्यूकैसल रोग का प्रकोप और विशेषताएं",
+    "category": "Health & Science",
+    "summary_en": [
+      "Newcastle Disease is a highly contagious viral condition impacting both poultry and wild birds.",
+      "The causative agent of the disease is Avian Paramyxovirus Serotype 1.",
+      "Infected birds often show respiratory distress, nervous signs, and diarrhoea."
+    ],
+    "summary_hi": [
+      "न्यूकैसल रोग एक अत्यधिक संक्रामक वायरल स्थिति है जो पोल्ट्री और जंगली पक्षियों दोनों को प्रभावित करती है।",
+      "इस बीमारी का कारक एजेंट एवियन पैरामिक्सोवाइरस सीरोटाइप 1 है।",
+      "संक्रमित पक्षी अक्सर सांस लेने में तकलीफ, तंत्रिका संबंधी संकेत और दस्त दिखाते हैं।"
+    ],
+    "mcq_question_en": "What type of pathogen causes Newcastle Disease in birds?",
+    "mcq_options_en": [
+      "Virus",
+      "Bacteria",
+      "Fungus",
+      "Protozoa"
+    ],
+    "mcq_question_hi": "पक्षियों में न्यूकैसल रोग किस प्रकार के रोगजनक के कारण होता है?",
+    "mcq_options_hi": [
+      "विषाणु",
+      "बैक्टीरिया",
+      "कवक",
+      "प्रोटोजोआ"
+    ],
+    "mcq_answer": "Virus",
+    "id": "a2f76ec3bb274cb8",
+    "date": "2026-04",
+    "category_hi": "Health & Science",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "विषाणु"
+  },
+  {
+    "title_en": "International Mine Awareness Day Observance",
+    "title_hi": "अंतर्राष्ट्रीय खदान जागरूकता दिवस समारोह",
+    "category": "Important Days",
+    "summary_en": [
+      "International Mine Awareness Day is marked annually across the globe on April 4.",
+      "The theme designated for the year 2026 is “Invest in Peace; Invest in Mine Action”.",
+      "The observance was first initiated in the year 2006 to advocate for a landmine-free world."
+    ],
+    "summary_hi": [
+      "अंतर्राष्ट्रीय खदान जागरूकता दिवस प्रतिवर्ष 4 अप्रैल को दुनिया भर में मनाया जाता है।",
+      "वर्ष 2026 के लिए निर्धारित थीम “Invest in Peace; Invest in Mine Action” है।",
+      "बारूदी सुरंग मुक्त दुनिया की वकालत करने के लिए इस दिवस की शुरुआत पहली बार वर्ष 2006 में की गई थी।"
+    ],
+    "mcq_question_en": "On which date is International Mine Awareness Day observed every year?",
+    "mcq_options_en": [
+      "April 3",
+      "April 4",
+      "April 5",
+      "April 6"
+    ],
+    "mcq_question_hi": "प्रत्येक वर्ष अंतर्राष्ट्रीय खदान जागरूकता दिवस किस तिथि को मनाया जाता है?",
+    "mcq_options_hi": [
+      "3 अप्रैल",
+      "4 अप्रैल",
+      "5 अप्रैल",
+      "6 अप्रैल"
+    ],
+    "mcq_answer": "April 4",
+    "id": "fb39807502a37a26",
+    "date": "2026-04",
+    "category_hi": "Important Days",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "4 अप्रैल"
+  },
+  {
+    "title_en": "Ecological Restoration of Sukhna Wildlife Sanctuary",
+    "title_hi": "सुखना वन्यजीव अभयारण्य का पारिस्थितिक पुनरुद्धार",
+    "category": "Environment",
+    "summary_en": [
+      "Sukhna Wildlife Sanctuary is situated in Chandigarh near Sukhna Lake in the Shivalik foothills.",
+      "The sanctuary was formally established in 1998 to manage soil conservation and afforestation.",
+      "The region's sandy Shivalik soil makes it highly susceptible to erosion during rainfall."
+    ],
+    "summary_hi": [
+      "सुखना वन्यजीव अभयारण्य शिवालिक तलहटी में सुखना झील के पास चंडीगढ़ में स्थित है।",
+      "मृदा संरक्षण और वनीकरण के प्रबंधन के लिए अभयारण्य की स्थापना आधिकारिक तौर पर 1998 में की गई थी।",
+      "इस क्षेत्र की रेतीली शिवालिक मिट्टी इसे बारिश के दौरान कटाव के प्रति अत्यधिक संवेदनशील बनाती है।"
+    ],
+    "mcq_question_en": "In which city is the Sukhna Wildlife Sanctuary located?",
+    "mcq_options_en": [
+      "New Delhi",
+      "Chandigarh",
+      "Chennai",
+      "Hyderabad"
+    ],
+    "mcq_question_hi": "सुखना वन्यजीव अभयारण्य किस शहर में स्थित है?",
+    "mcq_options_hi": [
+      "नई दिल्ली",
+      "चंडीगढ़",
+      "चेन्नई",
+      "हैदराबाद"
+    ],
+    "mcq_answer": "Chandigarh",
+    "id": "5b0e87b47475b374",
+    "date": "2026-04",
+    "category_hi": "Environment",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "चंडीगढ़"
+  },
+  {
+    "title_en": "Celebration of Rongali Bihu Festival",
+    "title_hi": "रोंगाली बिहू महोत्सव का उत्सव",
+    "category": "Culture",
+    "summary_en": [
+      "Rongali Bihu marks both the Assamese New Year and the arrival of the spring season.",
+      "The word Rongali originates from 'Rong', signifying joy, happiness, and community celebration.",
+      "Participants during the festival traditionally wear garments such as the mekhela chador."
+    ],
+    "summary_hi": [
+      "रोंगाली बिहू असमिया नव वर्ष और वसंत ऋतु के आगमन दोनों का प्रतीक है।",
+      "रोंगाली शब्द की उत्पत्ति 'रोंग' से हुई है, जिसका अर्थ आनंद, खुशी और सामुदायिक उत्सव है।",
+      "त्योहार के दौरान प्रतिभागी पारंपरिक रूप से मेखला चादर जैसे वस्त्र पहनते हैं।"
+    ],
+    "mcq_question_en": "Rongali Bihu is a prominent cultural festival mainly celebrated in which Indian state?",
+    "mcq_options_en": [
+      "Mizoram",
+      "Manipur",
+      "Assam",
+      "Tripura"
+    ],
+    "mcq_question_hi": "रोंगाली बिहू एक प्रमुख सांस्कृतिक त्यौहार है जो मुख्य रूप से किस भारतीय राज्य में मनाया जाता है?",
+    "mcq_options_hi": [
+      "मिजोरम",
+      "मणिपुर",
+      "असम",
+      "त्रिपुरा"
+    ],
+    "mcq_answer": "Assam",
+    "id": "ae6fdbc8cebf8f3a",
+    "date": "2026-04",
+    "category_hi": "Culture",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "असम"
+  },
+  {
+    "title_en": "Payal Nag Crowned World's First Limbless Archery Champion",
+    "title_hi": "पायल नाग दुनिया की पहली बिना अंगों वाली तीरंदाजी चैंपियन बनीं",
+    "category": "Sports",
+    "summary_en": [
+      "Eighteen-year-old Payal Nag from Odisha has made history as the world's first quadruple amputee archery champion.",
+      "She lost all four limbs due to electrocution at the age of eight and mastered archery using a custom prosthetic arm, shoulder, and mouth.",
+      "She secured a gold medal at the opening stage of the 2026 World Archery Para Series held in Bangkok by defeating Sheetal Devi."
+    ],
+    "summary_hi": [
+      "ओडिशा की अठारह वर्षीय पायल नाग ने दुनिया की पहली क्वाड्रूपल एम्प्यूटी तीरंदाजी चैंपियन के रूप में इतिहास रच दिया है।",
+      "उन्होंने आठ साल की उम्र में करंट लगने से अपने चारों अंग खो दिए थे और एक कस्टम प्रोस्थेटिक हाथ, कंधे और मुंह का उपयोग करके तीरंदाजी में महारत हासिल की।",
+      "उन्होंने बैंकॉक में आयोजित 2026 विश्व तीरंदाजी पैरा सीरीज के शुरुआती चरण के फाइनल में शीतल देवी को हराकर स्वर्ण पदक हासिल किया।"
+    ],
+    "mcq_question_en": "Who emerged as the world's first quadruple amputee archery champion at the 2026 World Archery Para Series in Bangkok?",
+    "mcq_options_en": [
+      "Payal Nag",
+      "Sheetal Devi",
+      "Jyothi Gupta",
+      "Khusi kumari"
+    ],
+    "mcq_question_hi": "बैंकॉक में 2026 विश्व तीरंदाजी पैरा सीरीज में दुनिया की पहली क्वाड्रूपल एम्प्यूटी तीरंदाजी चैंपियन कौन बनी?",
+    "mcq_options_hi": [
+      "पायल नाग",
+      "शीतल देवी",
+      "ज्योति गुप्ता",
+      "खुशी कुमारी"
+    ],
+    "mcq_answer": "Payal Nag",
+    "id": "526cd08a907ccc46",
+    "date": "2026-04",
+    "category_hi": "खेल",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "पायल नाग"
+  },
+  {
+    "title_en": "CAG Report Highlights Shrinking Wetlands in Jammu and Kashmir",
+    "title_hi": "CAG रिपोर्ट में जम्मू-कश्मीर में सिकुड़ती आर्द्रभूमियों पर प्रकाश डाला गया",
+    "category": "Environment",
+    "summary_en": [
+      "A report by the Comptroller and Auditor General of India revealed that 74 percent (518 lakes) of water bodies in Jammu and Kashmir have disappeared or shrunk.",
+      "Hokersar Lake, recognized as a Ramsar Site since 2005, is situated across the Srinagar and Budgam districts at an elevation of 1,583 meters.",
+      "Often called the 'Queen Wetland of Kashmir', this high-altitude wetland receives its ecological sustenance through channels connected to the Jhelum River."
+    ],
+    "summary_hi": [
+      "भारत के नियंत्रक-महालेखापरीक्षक (CAG) की एक रिपोर्ट से पता चला है कि जम्मू-कश्मीर में 74 प्रतिशत (518 झीलें) जल निकाय गायब हो चुके हैं या सिकुड़ गए हैं।",
+      "2005 से रामसर साइट के रूप में मान्यता प्राप्त होकेरसर झील, 1,583 मीटर की ऊंचाई पर श्रीनगर और बडगाम जिलों में स्थित है।",
+      "अक्सर 'कश्मीर की रानी आर्द्रभूमि' कही जाने वाली, यह उच्च ऊंचाई वाली आर्द्रभूमि झेलम नदी से जुड़ी चैनलों के माध्यम से अपनी पारिस्थितिकी बनाए रखती है।"
+    ],
+    "mcq_question_en": "Hokersar Lake, which was noted in a recent CAG report regarding shrinking water bodies, is located in which region?",
+    "mcq_options_en": [
+      "Lakshadweep",
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Jammu and Kashmir"
+    ],
+    "mcq_question_hi": "सिकुड़ते जल निकायों के संबंध में हाल ही में आई CAG रिपोर्ट में उल्लिखित होकेरसर झील किस क्षेत्र में स्थित है?",
+    "mcq_options_hi": [
+      "लक्षद्वीप",
+      "हिमाचल प्रदेश",
+      "उत्तराखंड",
+      "जम्मू और कश्मीर"
+    ],
+    "mcq_answer": "Jammu and Kashmir",
+    "id": "971fd6e2f7d7445d",
+    "date": "2026-04",
+    "category_hi": "Environment",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "जम्मू और कश्मीर"
+  },
+  {
+    "title_en": "Melanistic Spotted Deer Sighted at Umred Pauni Karhandla Wildlife Sanctuary",
+    "title_hi": "उमरेड पवनी करहंडला वन्यजीव अभयारण्य में दुर्लभ काले चित्तीदार हिरण को देखा गया",
+    "category": "Environment",
+    "summary_en": [
+      "A rare black-coloured (melanistic) spotted deer was recently spotted at the Umred Pauni Karhandla Wildlife Sanctuary.",
+      "The sanctuary spans across Bhandara and Nagpur districts in Maharashtra and is bounded by the Wainganga River and Gose Khurd Dam.",
+      "It maintains an ecological corridor along the Wainganga River linking it directly to the Tadoba Andhari Tiger Reserve."
+    ],
+    "summary_hi": [
+      "हाल ही में उमरेड पवनी करहंडला वन्यजीव अभयारण्य में एक दुर्लभ काले रंग का चित्तीदार हिरण देखा गया।",
+      "यह अभयारण्य महाराष्ट्र के भंडारा और नागपुर जिलों में फैला हुआ है और वाइनगंगा नदी तथा गोसे खुर्द बांध से घिरा हुआ है।",
+      "यह वाइनगंगा नदी के साथ एक पारिस्थितिक गलियारा बनाए रखता है जो इसे सीधे ताडोबा अंधारी बाघ अभयारण्य से जोड़ता है।"
+    ],
+    "mcq_question_en": "In which state is the Umred Pauni Karhandla Wildlife Sanctuary situated?",
+    "mcq_options_en": [
+      "Maharashtra",
+      "Karnataka",
+      "Kerala",
+      "Tamil Nadu"
+    ],
+    "mcq_question_hi": "उमरेड पवनी करहंडला वन्यजीव अभयारण्य किस राज्य में स्थित है?",
+    "mcq_options_hi": [
+      "महाराष्ट्र",
+      "कर्नाटक",
+      "केरल",
+      "तमिलनाडु"
+    ],
+    "mcq_answer": "Maharashtra",
+    "id": "bbda9f4fa6164238",
+    "date": "2026-04",
+    "category_hi": "Environment",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "महाराष्ट्र"
+  },
+  {
+    "title_en": "Telangana Mandates Cancer Reporting for Better Non-Communicable Disease Surveillance",
+    "title_hi": "तेलंगाना ने बेहतर गैर-संचारी रोग निगरानी के लिए कैंसर की रिपोर्टिंग अनिवार्य की",
+    "category": "Health",
+    "summary_en": [
+      "The Telangana government officially declared cancer a notifiable disease to improve non-communicable disease surveillance.",
+      "All medical institutions, diagnostic laboratories, and clinics are now required to report cancer diagnoses within one month.",
+      "The Mehdi Nawaz Jung Institute of Oncology and Regional Cancer Centre has been appointed as the Centre of Excellence for managing this data."
+    ],
+    "summary_hi": [
+      "तेलंगाना सरकार ने गैर-संचारी रोगों की निगरानी में सुधार के लिए आधिकारिक तौर पर कैंसर को एक अधिसूचित बीमारी घोषित कर दिया है।",
+      "सभी चिकित्सा संस्थानों, नैदानिक प्रयोगशालाओं और क्लीनिकों को अब एक महीने के भीतर कैंसर के निदान की रिपोर्ट करना आवश्यक है।",
+      "मेहदी नवाज जंग इंस्टीट्यूट ऑफ ऑन्कोलॉजी एंड रीजनल कैंसर सेंटर को इस डेटा के प्रबंधन के लिए उत्कृष्टता केंद्र के रूप में नियुक्त किया गया है।"
+    ],
+    "mcq_question_en": "Which state government declared cancer a notifiable disease in April 2026 to strengthen public health surveillance?",
+    "mcq_options_en": [
+      "Odisha",
+      "Karnataka",
+      "Telangana",
+      "Kerala"
+    ],
+    "mcq_question_hi": "सार्वजनिक स्वास्थ्य निगरानी को मजबूत करने के लिए किस राज्य सरकार ने अप्रैल 2026 में कैंसर को एक अधिसूचित बीमारी घोषित किया?",
+    "mcq_options_hi": [
+      "ओडिशा",
+      "कर्नाटक",
+      "तेलंगाना",
+      "केरल"
+    ],
+    "mcq_answer": "Telangana",
+    "id": "e210f44e670556c7",
+    "date": "2026-04",
+    "category_hi": "Health",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "तेलंगाना"
+  },
+  {
+    "title_en": "Mount Semeru Volcanic Eruptions Reported in Indonesia",
+    "title_hi": "इंडोनेशिया में माउंट सेमेरु ज्वालामुखी के फटने की खबर",
+    "category": "Geography",
+    "summary_en": [
+      "Mount Semeru, the highest volcano on Java, recently experienced multiple eruptions sending ash plumes 1,100 meters high.",
+      "Referred to locally as Mahameru or 'The Great Mountain', it functions as an active stratovolcano with steep features.",
+      "It is geographically positioned within the Tengger Massif in East Java, close to Mount Bromo."
+    ],
+    "summary_hi": [
+      "जावा का सबसे ऊंचा ज्वालामुखी माउंट सेमेरु हाल ही में कई बार फटा, जिससे 1,100 मीटर की ऊंचाई तक राख के गुबार उठे।",
+      "स्थानीय रूप से महामेरू या 'द ग्रेट माउंटेन' के रूप में जाने जाने वाले, यह खड़ी विशेषताओं के साथ एक सक्रिय स्ट्रेटोवोलcano के रूप में कार्य करता है।",
+      "यह भौगोलिक रूप से माउंट ब्रोमो के पास पूर्वी जावा में तेंगेर मासिफ के भीतर स्थित है।"
+    ],
+    "mcq_question_en": "Mount Semeru, known as the highest volcano on Java, is situated in which country?",
+    "mcq_options_en": [
+      "Singapore",
+      "Japan",
+      "Malaysia",
+      "Indonesia"
+    ],
+    "mcq_question_hi": "जावा के सबसे ऊंचे ज्वालामुखी के रूप में जाना जाने वाला माउंट सेमेरु किस देश में स्थित है?",
+    "mcq_options_hi": [
+      "सिंगापुर",
+      "जापान",
+      "मलेशिया",
+      "इंडोनेशिया"
+    ],
+    "mcq_answer": "Indonesia",
+    "id": "ce74810ab2dd1167",
+    "date": "2026-04",
+    "category_hi": "Geography",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "इंडोनेशिया"
+  },
+  {
+    "title_en": "Revival of the Historic Mohra Power Project in Jammu and Kashmir",
+    "title_hi": "जम्मू और कश्मीर में ऐतिहासिक मोहरा पावर प्रोजेक्ट का पुनरुद्धार",
+    "category": "Infrastructure",
+    "summary_en": [
+      "The Jammu and Kashmir administration is reviving the century-old Mohra Power Project located on the Jhelum River in Uri, Baramulla.",
+      "Initially built as a run-of-the-river plant with a 5 MW capacity, it is the first hydroelectric installation in the Kashmir Valley.",
+      "The ongoing upgrade aims to enhance its total power generation capacity to 10.5 MW."
+    ],
+    "summary_hi": [
+      "जम्मू-कश्मीर प्रशासन उरी, बारामूला में झेलम नदी पर स्थित सदी पुराने मोहरा पावर प्रोजेक्ट को पुनर्जीवित कर रहा है।",
+      "शुरुआत में 5 मेगावाट क्षमता वाले रन-ऑफ-द-रिवर प्लांट के रूप में निर्मित, यह कश्मीर घाटी में पहली जलविद्युत स्थापना है।",
+      "चल रहे उन्नयन का उद्देश्य इसकी कुल बिजली उत्पादन क्षमता को बढ़ाकर 10.5 मेगावाट करना है।"
+    ],
+    "mcq_question_en": "The historic Mohra Power Project, currently being revived, is located on which river in Jammu and Kashmir?",
+    "mcq_options_en": [
+      "Jhelum River",
+      "Chenab River",
+      "Indus River",
+      "Ravi River"
+    ],
+    "mcq_question_hi": "वर्तमान में पुनर्जीवित की जा रही ऐतिहासिक मोहरा पावर परियोजना जम्मू और कश्मीर में किस नदी पर स्थित है?",
+    "mcq_options_hi": [
+      "झेलम नदी",
+      "चिनाब नदी",
+      "सिंधु नदी",
+      "रावी नदी"
+    ],
+    "mcq_answer": "Jhelum River",
+    "id": "0e3f1e72b6605081",
+    "date": "2026-04",
+    "category_hi": "Infrastructure",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "झेलम नदी"
+  },
+  {
+    "title_en": "Amul Crosses ₹1 Lakh Crore Turnover Milestone in FY 2025-26",
+    "title_hi": "अमूल ने वित्त वर्ष 2025-26 में 1 लाख करोड़ रुपये के कारोबार का मील का पत्थर पार किया",
+    "category": "Business",
+    "summary_en": [
+      "Amul has achieved a historic milestone by becoming India's first FMCG organisation to cross ₹1 lakh crore in total group turnover during FY 2025-26.",
+      "The cooperative recorded an overall growth rate of around 11 percent compared to the preceding year.",
+      "Its principal marketing body, the Gujarat Cooperative Milk Marketing Federation, reported revenues scaling up to ₹73,450 crore in FY26."
+    ],
+    "summary_hi": [
+      "अमूल ने वित्त वर्ष 2025-26 के दौरान कुल समूह कारोबार में 1 लाख करोड़ रुपये को पार करने वाला भारत का पहला एफएमसीजी संगठन बनकर एक ऐतिहासिक मील का पत्थर हासिल किया है।",
+      "सहकारी समिति ने पिछले वर्ष की तुलना में लगभग 11 प्रतिशत की समग्र वृद्धि दर दर्ज की।",
+      "इसके प्रमुख विपणन निकाय, गुजरात कोऑपरेटिव मिल्क मार्केटिंग फेडरेशन ने वित्त वर्ष 26 में 73,450 करोड़ रुपये तक के राजस्व की सूचना दी।"
+    ],
+    "mcq_question_en": "Which organisation became the first FMCG entity in India to achieve a ₹1 lakh crore turnover in FY 2025–26?",
+    "mcq_options_en": [
+      "Hindustan Unilever (HUL)",
+      "Nestlé India",
+      "Britannia",
+      "Amul"
+    ],
+    "mcq_question_hi": "वित्त वर्ष 2025-26 में 1 लाख करोड़ रुपये का कारोबार हासिल करने वाली भारत की पहली FMCG संस्था कौन सी बनी?",
+    "mcq_options_hi": [
+      "हिन्दुस्तान युिलीवर (HUL)",
+      "नेस्ले इंडिया",
+      "ब्रिटानिया",
+      "अमूल"
+    ],
+    "mcq_answer": "Amul",
+    "id": "da210d2420a91e25",
+    "date": "2026-04",
+    "category_hi": "Business",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "अमूल"
+  },
+  {
+    "title_en": "Uttar Pradesh Tops Government e-Marketplace Procurement in FY 2025-26",
+    "title_hi": "उत्तर प्रदेश ने वित्त वर्ष 2025-26 में गवर्नमेंट ई-मार्केटप्लेस खरीद में शीर्ष स्थान प्राप्त किया",
+    "category": "Economy",
+    "summary_en": [
+      "Uttar Pradesh secured the first rank nationwide in public procurement via the Government e-Marketplace (GeM) for FY 2025–26.",
+      "The state recorded total purchases amounting to ₹22,337 crore, establishing transparent public spending benchmarks.",
+      "The Urban Development Department led state departments by recording transactions worth ₹3,606 crore through the portal."
+    ],
+    "summary_hi": [
+      "उत्तर प्रदेश ने वित्त वर्ष 2025-26 के लिए गवर्नमेंट ई-मार्केटप्लेस (GeM) के माध्यम से सार्वजनिक खरीद में देश भर में पहला स्थान हासिल किया।",
+      "राज्य ने पारदर्शी सार्वजनिक व्यय बेंचमार्क स्थापित करते हुए 22,337 करोड़ रुपये की कुल खरीद दर्ज की।",
+      "शहरी विकास विभाग ने पोर्टल के माध्यम से 3,606 करोड़ रुपये के लेनदेन दर्ज करके राज्य विभागों का नेतृत्व किया।"
+    ],
+    "mcq_question_en": "Which Indian state ranked first in procurement through the Government e-Marketplace in FY 2025–26?",
+    "mcq_options_en": [
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Rajasthan",
+      "Gujarat"
+    ],
+    "mcq_question_hi": "वित्त वर्ष 2025-26 में गवर्नमेंट ई-मार्केटप्लेस के माध्यम से खरीद में किस भारतीय राज्य ने पहला स्थान प्राप्त किया?",
+    "mcq_options_hi": [
+      "उत्तर प्रदेश",
+      "मध्य प्रदेश",
+      "राजस्थान",
+      "गुजरात"
+    ],
+    "mcq_answer": "Uttar Pradesh",
+    "id": "a099ab1b8379389a",
+    "date": "2026-04",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "उत्तर प्रदेश"
+  },
+  {
+    "title_en": "NASA's PACE Satellite Demonstrates Capability to Track Fine-Scale Air Pollution",
+    "title_hi": "नासा का PACE उपग्रह सूक्ष्म स्तर के वायु प्रदूषण को ट्रैक करने की क्षमता प्रदर्शित करता है",
+    "category": "Science & Technology",
+    "summary_en": [
+      "Recent scientific analyses reveal that NASA's PACE satellite can successfully detect nitrogen dioxide pollution down to individual highways and factories.",
+      "Launched in 2024 into a Sun-synchronous orbit, the PACE (Plankton, Aerosol, Cloud, and Ocean Ecosystem) mission delivers hyperspectral global coverage every 1 to 2 days.",
+      "The satellite significantly enhances global climate studies through advanced wavelength resolution compared to legacy satellites."
+    ],
+    "summary_hi": [
+      "हाल के वैज्ञानिक विश्लेषण से पता चलता है कि नासा का PACE उपग्रह व्यक्तिगत राजमार्गों और कारखानों तक नाइट्रोजन डाइऑक्साइड प्रदूषण का सफलतापूर्वक पता लगा सकता है।",
+      "2024 में एक सूर्य-समकालिक कक्षा में लॉन्च किया गया, PACE (प्लैंकटोन, एरोसोल, क्लाउड और ओशन इकोसिस्टम) मिशन हर 1 से 2 दिन में हाइपरस्पेक्ट्रल वैश्विक कवरेज प्रदान करता है।",
+      "यह उपग्रह पुराने उपग्रहों की तुलना में उन्नत तरंग दैर्ध्य रिज़ॉल्यूशन के माध्यम से वैश्विक जलवायु अध्ययन में काफी सुधार करता है।"
+    ],
+    "mcq_question_en": "The PACE satellite mission, noted for tracking nitrogen dioxide pollution at fine scales, was launched by which space agency?",
+    "mcq_options_en": [
+      "National Aeronautics and Space Administration (NASA)",
+      "China National Space Administration (CNSA)",
+      "European Space Agency (ESA)",
+      "Indian Space Research Organisation (ISRO)"
+    ],
+    "mcq_question_hi": "सूक्ष्म स्तर पर नाइट्रोजन डाइऑक्साइड प्रदूषण को ट्रैक करने के लिए जानी जाने वाली PACE उपग्रह मिशन किस अंतरिक्ष एजेंसी द्वारा लॉन्च किया गया था?",
+    "mcq_options_hi": [
+      "नेशनल एरोनॉटिक्स एंड स्पेस एडमिनिस्ट्रेशन (NASA)",
+      "चाइना नेशनल स्पेस एडमिनिस्ट्रेशन (CNSA)",
+      "यूरोपीय अंतरिक्ष एजेंसी (ESA)",
+      "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO)"
+    ],
+    "mcq_answer": "National Aeronautics and Space Administration (NASA)",
+    "id": "6743ee58ceff0dfe",
+    "date": "2026-04",
+    "category_hi": "Science & Technology",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "नेशनल एरोनॉटिक्स एंड स्पेस एडमिनिस्ट्रेशन (NASA)"
+  },
+  {
+    "title_en": "Telangana Declared Naxal-Free Following Major Maoist Surrenders",
+    "title_hi": "प्रमुख माओवादी आत्मसमर्पण के बाद तेलंगाना को नक्सल मुक्त घोषित किया गया",
+    "category": "Current Affairs",
+    "summary_en": [
+      "Telangana has been officially declared Naxal-free after 42 cadres of the Communist Party of India (Maoist) surrendered to authorities.",
+      "The state DGP B. Shivadhar Reddy confirmed that the Telangana State Committee has been successfully dismantled.",
+      "Surrendered members, including PLGA commander Sodi Malla, deposited 36 firearms, live ammunition, and other military supplies."
+    ],
+    "summary_hi": [
+      "भारतीय कम्युनिस्ट पार्टी (माओवादी) के 42 कैडरों के अधिकारियों के सामने आत्मसमर्पण करने के बाद तेलंगाना को आधिकारिक तौर पर नक्सल मुक्त घोषित कर दिया गया है।",
+      "राज्य के डीजीपी बी. शिवधर रेड्डी ने पुष्टि की कि तेलंगाना राज्य समिति को सफलतापूर्वक भंग कर दिया गया है।",
+      "PLGA कमांडर सोदी मल्ला सहित आत्मसमर्पण करने वाले सदस्यों ने 36 हथियार, जीवित गोला-बारूद और अन्य सैन्य सामग्री जमा की।"
+    ],
+    "mcq_question_en": "Which state was declared Naxal-free in April 2026 following the surrender of 42 CPI (Maoist) cadres?",
+    "mcq_options_en": [
+      "Chhattisgarh",
+      "Odisha",
+      "Jharkhand",
+      "Telangana"
+    ],
+    "mcq_question_hi": "CPI (Maoist) के 42 कैडरों के आत्मसमर्पण के बाद अप्रैल 2026 में किस राज्य को नक्सल मुक्त घोषित किया गया?",
+    "mcq_options_hi": [
+      "छत्तीसगढ़",
+      "ओडिशा",
+      "झारखंड",
+      "तेलंगाना"
+    ],
+    "mcq_answer": "Telangana",
+    "id": "a5fb9791e0b04d4c",
+    "date": "2026-04",
+    "category_hi": "Current Affairs",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "तेलंगाना"
+  },
+  {
+    "title_en": "Rajasthan High Court Bans New Construction in Jawai to Safeguard Leopards",
+    "title_hi": "राजस्थान उच्च न्यायालय ने तेंदुओं की सुरक्षा के लिए जवाई में नए निर्माण पर रोक लगाई",
+    "category": "State",
+    "summary_en": [
+      "On April 28, 2026, the Rajasthan High Court division bench of Justice Pushpendra Singh Bhati and Justice Sandeep Shah addressed a PIL by Apurva Agrawat regarding leopard conservation in Pali district's Jawai area.",
+      "The judiciary prohibited fresh building activities across the entire Jawai territory without court sanction, while allowing essential rural settlement construction backed by valid clearances.",
+      "All building operations within a 1,000-metre radius of recognized leopard dens and caves were outlawed, and a complete freeze was imposed on all mining works along with fresh hospitality permits.",
+      "Authorities were instructed to enforce the draft Standard Operating Procedure immediately, conduct a comprehensive scientific study, and evaluate designating Jawai as a wildlife sanctuary under the Wildlife (Protection) Act, 1972."
+    ],
+    "summary_hi": [
+      "28 अप्रैल 2026 को, न्यायमूर्ति पुष्पेंद्र सिंह भाटी और न्यायमूर्ति संदीप शाह की राजस्थान उच्च न्यायालय की खंडपीठ ने पाली जिले के जवाई क्षेत्र में तेंदुए के संरक्षण को लेकर अपूर्व अग्रवाल द्वारा दायर जनहित याचिका पर आदेश जारी किया।",
+      "न्यायपालिका ने अदालत की पूर्व अनुमति के बिना पूरे जवाई क्षेत्र में नए निर्माण गतिविधियों पर प्रतिबंध लगा दिया, जबकि वैध स्वीकृतियों वाले आवश्यक ग्रामीण बस्ती निर्माण की अनुमति दी।",
+      "मान्यता प्राप्त तेंदुए की गुफाओं और डेरों के 1,000 मीटर के दायरे में सभी निर्माण कार्यों को गैरकानूनी घोषित कर दिया गया, और सभी खनन कार्यों के साथ-साथ नए आतिथ्य परमिटों पर पूरी तरह रोक लगा दी गई।",
+      "प्राधिकारियों को मसौदा मानक संचालन प्रक्रिया को तुरंत लागू करने, एक व्यापक वैज्ञानिक अध्ययन करने और वन्यजीव (संरक्षण) अधिनियम, 1972 के तहत जवाई को वन्यजीव अभ्यारण्य घोषित करने पर विचार करने का निर्देश दिया गया।"
+    ],
+    "mcq_question_en": "Which court issued the order on April 28, 2026, to restrict construction in the Jawai region for leopard habitat protection?",
+    "mcq_options_en": [
+      "Supreme Court of India",
+      "Rajasthan High Court",
+      "Delhi High Court",
+      "National Green Tribunal"
+    ],
+    "mcq_question_hi": "तेंदुआ आवास संरक्षण के लिए जवाई क्षेत्र में निर्माण को प्रतिबंधित करने के लिए 28 अप्रैल 2026 को किस अदालत ने आदेश जारी किया था?",
+    "mcq_options_hi": [
+      "भारत का सर्वोच्च न्यायालय",
+      "राजस्थान उच्च न्यायालय",
+      "दिल्ली उच्च न्यायालय",
+      "राष्ट्रीय हरित अधिकरण"
+    ],
+    "mcq_answer": "Rajasthan High Court",
+    "id": "f7d3d2b9b6c0aaa1",
+    "date": "2026-04",
+    "category_hi": "राज्य",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "राजस्थान उच्च न्यायालय"
+  },
+  {
+    "title_en": "Madhya Pradesh Allocates Half of Education Direct Recruitment to Contract Workers",
+    "title_hi": "मध्य प्रदेश ने अनुबंध कर्मियों के लिए शिक्षा सीधी भर्ती का आधा हिस्सा आरक्षित किया",
+    "category": "State",
+    "summary_en": [
+      "Madhya Pradesh modified the State and Subordinate Education Service (School Branch) Recruitment and Promotion Rules, 2016, via an April 27, 2026 notification.",
+      "Under the updated regulations, half of the direct recruitment positions in state and subordinate education services are set aside for qualified contract personnel.",
+      "Candidates need proper qualifications and a minimum of five years of service in a matching contract role by the application deadline, with the benefit usable only once per person.",
+      "Qualified contract workers are granted an age relaxation limit extending up to 55 years.",
+      "Article 309 of the Constitution grants the Governor rule-making authority for state public service recruitment and conditions.",
+      "The Supreme Court's 2006 Umadevi judgment established that temporary or contractual work does not automatically confer a right to regularisation."
+    ],
+    "summary_hi": [
+      "मध्य प्रदेश ने 27 अप्रैल 2026 को जारी एक अधिसूचना के माध्यम से मध्य प्रदेश राज्य और अधीनस्थ शिक्षा सेवा (स्कूली शाखा) भर्ती और पदोन्नति नियम, 2016 में संशोधन किया।",
+      "संशोधित नियमों के तहत, राज्य और अधीनस्थ शिक्षा सेवाओं में सीधी भर्ती के पदों का 50% हिस्सा योग्य संविदा कर्मचारियों के लिए आरक्षित किया गया है।",
+      "आवेदकों के पास पद के लिए योग्यता होनी चाहिए और आवेदन की तिथि तक समकक्ष संविदा पद पर कम से कम पांच साल की सेवा पूरी होनी चाहिए, और प्रत्येक पात्र कर्मचारी इस आरक्षण लाभ का उपयोग केवल एक बार कर सकता है।",
+      "योग्य संविदा कर्मचारियों को 55 वर्ष की आयु सीमा तक छूट मिल सकती है।",
+      "संविधान का अनुच्छेद 309 राज्यपाल को विधायी प्रावधानों के अधीन राज्य लोक सेवाओं के लिए भर्ती और सेवा शर्तों को विनियमित करने वाले नियम बनाने का अधिकार देता है।",
+      "सुप्रीम कोर्ट ने अपने 2006 के उमादेवी फैसले में यह माना था कि अस्थायी या संविदा सेवा अपने आप में नियमितीकरण का अधिकार नहीं देती है।"
+    ],
+    "mcq_question_en": "What percentage of direct recruitment posts in Madhya Pradesh education services is now reserved for eligible contract employees?",
+    "mcq_options_en": [
+      "25%",
+      "33%",
+      "50%",
+      "75%"
+    ],
+    "mcq_question_hi": "मध्य प्रदेश शिक्षा सेवाओं में सीधी भर्ती के पदों का कितना प्रतिशत अब योग्य संविदा कर्मचारियों के लिए आरक्षित है?",
+    "mcq_options_hi": [
+      "25%",
+      "33%",
+      "50%",
+      "75%"
+    ],
+    "mcq_answer": "50%",
+    "id": "552488913aba0440",
+    "date": "2026-04",
+    "category_hi": "राज्य",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "50%"
+  },
+  {
+    "title_en": "Karnataka Cabinet Approves 400-Point Roster and SC Sub-Quota Shares",
+    "title_hi": "कर्नाटक मंत्रिमंडल ने 400-सूत्रीय रोस्टर और एससी उप-कोटा शेयरों को मंजूरी दी",
+    "category": "State",
+    "summary_en": [
+      "On 30 April 2026, the Karnataka Cabinet cleared a 400-point roster and internal reservation recruitment guidelines.",
+      "The 15% Scheduled Caste quota is split as 5.25% for Group A (Left Hand), 5.25% for Group B (Right Hand), and 4.5% for Group C (Bovi, Lambani, Koracha, Korama, and 59 nomadic castes).",
+      "Direct recruitment processes for 56,432 approved posts will proceed, and notifications released prior to 27 February 2026 without internal quotas will be cancelled and reissued.",
+      "An extra 6% of vacancies (2% for SCs and 4% for STs) are designated as backlog posts pending judicial decisions on the 17% SC and 7% ST reservation limits."
+    ],
+    "summary_hi": [
+      "30 अप्रैल 2026 को कर्नाटक मंत्रिमंडल ने आंतरिक आरक्षण और भर्ती से जुड़े उपायों के लिए 400-सूत्रीय रोस्टर को मंजूरी दी।",
+      "15% अनुसूचित जाति कोटा को समूह ए (वामपंथी समुदाय) के लिए 5.25%, समूह बी (दक्षिणपंथी समुदाय) के लिए 5.25% और समूह सी (जिसमें बोवी, लंबानी, कोराचा, कोरमा और 59 खानाबदोश जातियां शामिल हैं) के लिए 4.5% में विभाजित किया गया है।",
+      "वित्त विभाग की मंजूरी पाने वाले 56,432 पदों पर सीधी भर्ती के लिए तत्काल कदम उठाए जाएंगे और 27 फरवरी 2026 से पहले बिना आंतरिक आरक्षण के जारी अधिसूचनाओं को वापस लेकर संशोधित किया जाएगा।",
+      "अदालतों द्वारा एससी के लिए 17% और एसटी के लिए 7% के पूर्व में बढ़ाए गए आरक्षण को बरकरार रखे जाने पर भरे जाने वाले बैकलॉग पदों के रूप में अतिरिक्त 6% पद (एससी के लिए 2% और एसटी के लिए 4%) सुरक्षित रहेंगे।"
+    ],
+    "mcq_question_en": "How much percentage has been allocated to Group C under Karnataka's SC sub-quota sharing?",
+    "mcq_options_en": [
+      "5.25%",
+      "4.5%",
+      "2.0%",
+      "4.0%"
+    ],
+    "mcq_question_hi": "कर्नाटक के एससी उप-कोटा बंटवारे के तहत समूह सी को कितना प्रतिशत आवंटित किया गया है?",
+    "mcq_options_hi": [
+      "5.25%",
+      "4.5%",
+      "2.0%",
+      "4.0%"
+    ],
+    "mcq_answer": "4.5%",
+    "id": "a8c326012cac5a0b",
+    "date": "2026-04",
+    "category_hi": "राज्य",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "4.5%"
+  },
+  {
+    "title_en": "NISAR Satellite Identifies Severe Ground Sinking in Mexico City",
+    "title_hi": "निसार उपग्रह ने मेक्सिको सिटी में तीव्र भूमि धंसाव का पता लगाया",
+    "category": "Science",
+    "summary_en": [
+      "The collaborative NASA and ISRO mission, NISAR, has uncovered severe land sinking rates in Mexico City.",
+      "Deployed in July 2025 with an estimated cost of $1.5 billion, the satellite features a dual-frequency radar system.",
+      "Data gathered between October 2025 and January 2026 shows parts of the city dropping over 2 centimetres monthly due to heavy groundwater pumping.",
+      "The urban center is particularly susceptible to this issue as it rests on an ancient lakebed."
+    ],
+    "summary_hi": [
+      "नासा और इसरो के संयुक्त मिशन निसार ने मेक्सिको सिटी में भूमि धंसाव की गंभीर दरों का खुलासा किया है।",
+      "लगभग 1.5 अरब डॉलर की लागत वाले इस उपग्रह को जुलाई 2025 में प्रक्षेपित किया गया था और इसमें दोहरी आवृत्ति वाली रडार प्रणाली है।",
+      "अक्टूबर 2025 से जनवरी 2026 के बीच एकत्र किए गए आंकड़ों से पता चलता है कि अत्यधिक भूजल निकासी के कारण शहर के कुछ हिस्से प्रति माह 2 सेंटीमीटर से अधिक धंस रहे हैं।",
+      "यह शहरी केंद्र इस समस्या के प्रति विशेष रूप से संवेदनशील है क्योंकि यह एक प्राचीन झील के बिस्तर पर बसा है।"
+    ],
+    "mcq_question_en": "When was the NASA-ISRO NISAR satellite launched?",
+    "mcq_options_en": [
+      "July 2025",
+      "October 2025",
+      "January 2026",
+      "April 2026"
+    ],
+    "mcq_question_hi": "नासा-इसरो का निसार उपग्रह कब लॉन्च किया गया था?",
+    "mcq_options_hi": [
+      "जुलाई 2025",
+      "अक्टूबर 2025",
+      "जनवरी 2026",
+      "अप्रैल 2026"
+    ],
+    "mcq_answer": "July 2025",
+    "id": "ccc6115bf2f647ab",
+    "date": "2026-04",
+    "category_hi": "विज्ञान",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "जुलाई 2025"
+  },
+  {
+    "title_en": "India Deploys Aarogya Maitri Healthcare System in Jamaica to Boost Caribbean Ties",
+    "title_hi": "कैरेबियन संबंधों को बढ़ावा देने के लिए भारत ने जमैका में आरोग्य मैत्री स्वास्थ्य सेवा प्रणाली तैनात की",
+    "category": "International",
+    "summary_en": [
+      "India extended its humanitarian reach by sending the Aarogya Maitri portable medical setup to Jamaica on April 30, 2026.",
+      "The effort falls under India's Humanitarian Assistance and Disaster Relief framework and was managed by the Ministry of External Affairs and the National Security Council Secretariat.",
+      "The modular medical gear functions similarly to the BHISHM Cube to offer quick diagnostics and emergency care during crises.",
+      "RailTel Corporation of India Limited and Green Genome India Pvt Ltd partnered together to execute the project.",
+      "The mission aims to enhance disaster resilience and healthcare access while deepening diplomatic bonds with CARICOM nations."
+    ],
+    "summary_hi": [
+      "भारत ने 30 अप्रैल 2026 को जमैका में आरोग्य मैत्री पोर्टेबल चिकित्सा सेटअप भेजकर अपनी मानवीय पहुंच का विस्तार किया।",
+      "यह प्रयास भारत के मानवीय सहायता और आपदा राहत ढांचे के अंतर्गत आता है और इसे विदेश मंत्रालय तथा राष्ट्रीय सुरक्षा परिषद सचिवालय द्वारा प्रबंधित किया गया था।",
+      "मॉड्यूलर चिकित्सा उपकरण संकट के दौरान त्वरित निदान और आपातकालीन देखभाल प्रदान करने के लिए भीष्म क्यूब की तरह कार्य करता है।",
+      "रेलटेल कॉर्पोरेशन ऑफ इंडिया लिमिटेड और ग्रीन जीनोम इंडिया प्राइवेट लिमिटेड ने इस परियोजना को क्रियान्वित करने के लिए साझेदारी की।",
+      "इस मिशन का उद्देश्य आपदा लचीलापन और स्वास्थ्य सेवा तक पहुंच को बढ़ाना है साथ ही कैरिकॉम देशों के साथ कूटनीतिक संबंधों को गहरा करना है।"
+    ],
+    "mcq_question_en": "Which portable healthcare system model is the Aarogya Maitri modular medical infrastructure similar to?",
+    "mcq_options_en": [
+      "BHISHM Cube",
+      "Aarogya Cube",
+      "RailTel MedBox",
+      "CARICOM Shield"
+    ],
+    "mcq_question_hi": "आरोग्य मैत्री मॉड्यूलर चिकित्सा बुनियादी ढांचा किस पोर्टेबल स्वास्थ्य सेवा प्रणाली मॉडल के समान है?",
+    "mcq_options_hi": [
+      "भीष्म क्यूब",
+      "आरोग्य क्यूब",
+      "रेलटेल मेडबॉक्स",
+      "कैरिकॉम शील्ड"
+    ],
+    "mcq_answer": "BHISHM Cube",
+    "id": "126cac9f94ab8011",
+    "date": "2026-04",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "भीष्म क्यूब"
+  },
+  {
+    "title_en": "High-Frequency Radar Setup in Karaikal to Strengthen Coastal Surveillance",
+    "title_hi": "तटीय निगरानी को मजबूत करने के लिए कराईकल में हाई-फ्रीक्वेंसी रडार की स्थापना",
+    "category": "Science",
+    "summary_en": [
+      "The National Institute of Ocean Technology is deploying an HF radar system in Puducherry's Karaikal area to boost ocean observation and cyclone early warnings.",
+      "Kilinjalmedu and Akkempettai have been chosen as the strategic locations for setting up the radar equipment.",
+      "The technology will measure surface waves and currents up to 200 kilometres away while detecting weather changes within an 80 to 100 kilometre radius.",
+      "This new installation will work alongside an established station in Cuddalore to refine current measurement accuracy.",
+      "The initiative supports the Blue Economy Memorandum of Understanding between Puducherry and the Ministry of Earth Sciences."
+    ],
+    "summary_hi": [
+      "राष्ट्रीय महासागर प्रौद्योगिकी संस्थान महासागर अवलोकन और चक्रवात पूर्व चेतावनी को बढ़ावा देने के लिए पुडुचेरी के कराईकल क्षेत्र में एक एचएफ रडार प्रणाली स्थापित कर रहा है।",
+      "रडार उपकरण स्थापित करने के लिए किलिनिंजलमेडु और अक्कमपेटई को रणनीतिक स्थानों के रूप में चुना गया है।",
+      "यह तकनीक 200 किलोमीटर दूर तक की सतही तरंगों और धाराओं को मापेगी जबकि 80 से 100 किलोमीटर के दायरे में मौसम के बदलावों का पता लगाएगी।",
+      "यह नया रडार कड्डलोर में पहले से मौजूद स्टेशन के साथ मिलकर वर्तमान माप सटीकता को बेहतर बनाएगा।",
+      "यह पहल पुडुचेरी और पृथ्वी विज्ञान मंत्रालय के बीच ब्लू इकोनॉमी समझौते का समर्थन करती है।"
+    ],
+    "mcq_question_en": "Which organization is installing the high-frequency radar system in Karaikal?",
+    "mcq_options_en": [
+      "National Institute of Ocean Technology",
+      "Indian Space Research Organisation",
+      "India Meteorological Department",
+      "Defence Research and Development Organisation"
+    ],
+    "mcq_question_hi": "कराइकल में हाई-फ्रीक्वेंसी रडार प्रणाली कौन सा संगठन स्थापित कर रहा है?",
+    "mcq_options_hi": [
+      "राष्ट्रीय महासागर प्रौद्योगिकी संस्थान",
+      "भारतीय अंतरिक्ष अनुसंधान संगठन",
+      "भारत मौसम विज्ञान विभाग",
+      "रक्षा अनुसंधान एवं विकास संगठन"
+    ],
+    "mcq_answer": "National Institute of Ocean Technology",
+    "id": "047beb6cebd6ff1e",
+    "date": "2026-04",
+    "category_hi": "विज्ञान",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "राष्ट्रीय महासागर प्रौद्योगिकी संस्थान"
+  },
+  {
+    "title_en": "Justice Anupinder Singh Grewal Appointed as NCLT President by Centre",
+    "title_hi": "केंद्र द्वारा न्यायमूर्ति अनूपिंदर सिंह ग्रेवाल को एनसीएलटी का अध्यक्ष नियुक्त किया गया",
+    "category": "National",
+    "summary_en": [
+      "The Central government officially notified the appointment of former Punjab and Haryana High Court judge, Justice Anupinder Singh Grewal, as the President of the National Company Law Tribunal on April 29, 2026.",
+      "He will hold office for a period of five years from taking charge or until reaching the age of 67, whichever occurs first.",
+      "This decision led the Delhi High Court to close a pending petition challenging the interim appointment of the acting president, declaring it infructuous.",
+      "The previous petition had questioned the selection of Bachu Venkat Balaram Das as acting president, with the petitioner arguing for seniority based on joining date rather than judicial category."
+    ],
+    "summary_hi": [
+      "केंद्र सरकार ने 29 अप्रैल 2026 को पंजाब और हरियाणा उच्च न्यायालय के पूर्व न्यायाधीश न्यायमूर्ति अनूपिंदर सिंह ग्रेवाल को राष्ट्रीय कंपनी कानून न्यायाधिकरण (एनसीएलटी) के अध्यक्ष के रूप में नियुक्त किए जाने की औपचारिक अधिसूचना जारी की।",
+      "वह कार्यभार संभालने की तिथि से पांच वर्ष की अवधि के लिए या 67 वर्ष की आयु प्राप्त करने तक, जो भी पहले हो, इस पद पर बने रहेंगे।",
+      "इस निर्णय के कारण दिल्ली उच्च न्यायालय ने कार्यवाहक अध्यक्ष की अंतरिम नियुक्ति को चुनौती देने वाली लंबित याचिका को निष्फल मानते हुए बंद कर दिया।",
+      "पिछली याचिका में बच्छू वेंकट बलराम दास को कार्यवाहक अध्यक्ष बनाए जाने पर सवाल उठाया गया था, जिसमें याचिकाकर्ता ने न्यायिक श्रेणी के बजाय शामिल होने की तिथि के आधार पर वरिष्ठता का दावा किया था।"
+    ],
+    "mcq_question_en": "Who has been appointed as the President of the National Company Law Tribunal (NCLT) by the Centre in April 2026?",
+    "mcq_options_en": [
+      "Justice Bachu Venkat Balaram Das",
+      "Justice Anupinder Singh Grewal",
+      "Justice Satish Chandra Sharma",
+      "Justice Manmohan"
+    ],
+    "mcq_question_hi": "अप्रैल 2026 में केंद्र द्वारा राष्ट्रीय कंपनी कानून न्यायाधिकरण (एनसीएलटी) के अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
+    "mcq_options_hi": [
+      "न्यायमूर्ति बच्छू वेंकट बलराम दास",
+      "न्यायमूर्ति अनूपिंदर सिंह ग्रेवाल",
+      "न्यायमूर्ति सतीश चंद्र शर्मा",
+      "न्यायमूर्ति मनमोहन"
+    ],
+    "mcq_answer": "Justice Anupinder Singh Grewal",
+    "id": "d29c90551956c844",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "न्यायमूर्ति अनूपिंदर सिंह ग्रेवाल"
+  },
+  {
+    "title_en": "DRDO Ready for Agni-VI Missile Programme Pending Government Approval",
+    "title_hi": "सरकार की मंजूरी मिलने पर अग्नि-VI मिसाइल कार्यक्रम शुरू करने के लिए DRDO तैयार",
+    "category": "National",
+    "summary_en": [
+      "DRDO has confirmed technical readiness to commence the Agni-VI missile project, awaiting formal government approval.",
+      "Agni-VI is designed as an advanced intercontinental ballistic missile with enhanced range and precision to boost strategic deterrence.",
+      "India is advancing in hypersonic weapon technology, with the Long-Range Anti-Ship Missile using hypersonic glide vehicles nearing initial trials.",
+      "India is also evaluating a conventional missile force spanning short, medium, and long-range ballistic systems up to 2,000 kilometres.",
+      "The short-range ballistic missile Pralay is approaching its induction into service."
+    ],
+    "summary_hi": [
+      "डीआरडीओ ने औपचारिक सरकारी मंजूरी का इंतजार करते हुए अग्नि-VI मिसाइल परियोजना शुरू करने के लिए तकनीकी तैयारी की पुष्टि की है।",
+      "अग्नि-VI को रणनीतिक प्रतिरोध को बढ़ावा देने के लिए उन्नत रेंज और सटीकता के साथ एक उन्नत अंतरमहाद्वीपीय बैलिस्टिक मिसाइल के रूप में डिज़ाइन किया गया है।",
+      "भारत हाइपरसोसैनिक हथियार तकनीक में प्रगति कर रहा है, जिसमें हाइपरसोनिक ग्लाइड वाहनों का उपयोग करने वाली लंबी दूरी की एंटी-शिप मिसाइल शुरुआती परीक्षणों के करीब है।",
+      "भारत 2,000 किलोमीटर तक की छोटी, मध्यम और लंबी दूरी की बैलिस्टिक प्रणालियों को शामिल करने वाले पारंपरिक मिसाइल बल का भी मूल्यांकन कर रहा है।",
+      "कम दूरी की बैलिस्टिक मिसाइल प्रलय सेवा में शामिल होने के करीब है।"
+    ],
+    "mcq_question_en": "Who confirmed that DRDO is technically prepared to start the Agni-VI missile project?",
+    "mcq_options_en": [
+      "Samir V Kamat",
+      "Ajit Doval",
+      "Rajnath Singh",
+      "Narendra Modi"
+    ],
+    "mcq_question_hi": "किसने पुष्टि की कि डीआरडीओ अग्नि-VI मिसाइल परियोजना शुरू करने के लिए तकनीकी रूप से तैयार है?",
+    "mcq_options_hi": [
+      "समीर वी कामत",
+      "अजित डोभाल",
+      "राजनाथ सिंह",
+      "नरेंद्र मोदी"
+    ],
+    "mcq_answer": "Samir V Kamat",
+    "id": "564e0b1fd0aba6c8",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "समीर वी कामत"
+  },
+  {
+    "title_en": "Karnataka Cabinet Greenlights Chennai and Hyderabad High-Speed Rail Links",
+    "title_hi": "कर्नाटक मंत्रिमंडल ने चेन्नई और हैदराबाद हाई-स्पीड रेल कॉरिडोर को मंजूरी दी",
+    "category": "State",
+    "summary_en": [
+      "On April 30, 2026, the state cabinet of Karnataka granted administrative sanction for the Bengaluru-Hyderabad and Bengaluru-Chennai high-speed railway routes.",
+      "These two routes were initially featured among seven such projects proposed by the central administration during the 2026-27 Union Budget.",
+      "The Ministry of Railways designated the National High Speed Rail Corporation Limited to act as the primary executing and nodal body, while M/s RITES (P) Ltd. was assigned to carry out final surveys and formulate detailed reports.",
+      "Officials clarified that this administrative clearance and current survey activities do not indicate that physical construction on the routes has begun."
+    ],
+    "summary_hi": [
+      "30 अप्रैल 2026 को, कर्नाटक राज्य मंत्रिमंडल ने बेंगलुरु-हैदराबाद और बेंगलुरु-चेन्नई हाई-स्पीड रेलवे मार्गों के लिए प्रशासनिक स्वीकृति प्रदान की।",
+      "इन दोनों मार्गों को मूल रूप से 2026-27 के केंद्रीय बजट के दौरान केंद्र सरकार द्वारा प्रस्तावित सात ऐसी परियोजनाओं में शामिल किया गया था।",
+      "रेल मंत्रालय ने नेशनल हाई स्पीड रेल कॉर्पोरेशन लिमिटेड को मुख्य निष्पादित और नोडल निकाय के रूप में कार्य करने के लिए नामित किया, जबकि अंतिम सर्वेक्षण करने और विस्तृत रिपोर्ट तैयार करने का काम एम/एस राइट्स (पी) लिमिटेड को सौंपा गया।",
+      "अधिकारियों ने स्पष्ट किया कि इस प्रशासनिक मंजूरी और वर्तमान सर्वेक्षण गतिविधियों का मतलब यह नहीं है कि मार्गों पर भौतिक निर्माण शुरू हो गया है।"
+    ],
+    "mcq_question_en": "Which agency was designated by the Railway Ministry as the nodal and implementing body for the high-speed rail corridors?",
+    "mcq_options_en": [
+      "National High Speed Rail Corporation Limited",
+      "M/s RITES (P) Ltd.",
+      "Numaligarh Refinery",
+      "Rail Vikas Nigam Limited"
+    ],
+    "mcq_question_hi": "रेल मंत्रालय द्वारा हाई-स्पीड रेल कॉरिडोर के लिए नोडल और कार्यान्वयन निकाय के रूप में किस एजेंसी को नामित किया गया था?",
+    "mcq_options_hi": [
+      "नेशनल हाई स्पीड रेल कॉर्पोरेशन लिमिटेड",
+      "एम/एस राइट्स (पी) लिमिटेड",
+      "नुमालीगढ़ रिफाइनरी",
+      "रेल विकास निगम लिमिटेड"
+    ],
+    "mcq_answer": "National High Speed Rail Corporation Limited",
+    "id": "afa961ce2643c6f3",
+    "date": "2026-04",
+    "category_hi": "राज्य",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "नेशनल हाई स्पीड रेल कॉर्पोरेशन लिमिटेड"
+  },
+  {
+    "title_en": "Uttarakhand Cabinet Clears Forest-Edge Beekeeping Policy",
+    "title_hi": "उत्तराखंड मंत्रिमंडल ने वन-सीमा मधुमक्खी पालन नीति को मंजूरी दी",
+    "category": "State",
+    "summary_en": [
+      "The Uttarakhand Cabinet cleared the Uttarakhand Forest Margins, Beekeeping Based Livelihood and Human-Elephant Conflict Reduction policy on April 30, 2026.",
+      "The initiative focuses on boosting local earnings and mitigating human-elephant clashes using beehive fences as non-lethal deterrents.",
+      "Authorities instructed the Forest, Horticulture, and Agriculture departments to draft a comprehensive execution proposal.",
+      "Apart from honey, apiaries can generate beeswax, propolis, bee pollen, royal jelly, and crop pollination revenue."
+    ],
+    "summary_hi": [
+      "उत्तराखंड मंत्रिमंडल ने 30 अप्रैल 2026 को उत्तराखंड वन सीमांत, मधुमक्खी पालन आधारित आजीविका और मानव-हाथी संघर्ष न्यूनीकरण नीति को मंजूरी दी।",
+      "इस पहल का उद्देश्य स्थानीय आय बढ़ाना और गैर-घातक उपायों के रूप में मधुमक्खी के छत्तों की बाड़ के जरिए मानव-हाथी संघर्ष को कम करना है।",
+      "अधिकारियों ने वन, बागवानी और कृषि विभागों को इसके क्रियान्वयन के लिए एक विस्तृत प्रस्ताव तैयार करने का निर्देश दिया।",
+      "शहद के अलावा, मधुमक्खी पालन से मोम, प्रोपोलिस, बी पोलन, रॉयल जेली और फसल परागण से आय प्राप्त हो सकती है।"
+    ],
+    "mcq_question_en": "When did the Uttarakhand Cabinet approve the forest-edge beekeeping policy?",
+    "mcq_options_en": [
+      "March 30, 2026",
+      "April 30, 2026",
+      "November 19, 2026",
+      "May 30, 2026"
+    ],
+    "mcq_question_hi": "उत्तराखंड मंत्रिमंडल ने वन-सीमा मधुमक्खी पालन नीति को कब मंजूरी दी?",
+    "mcq_options_hi": [
+      "30 मार्च 2026",
+      "30 अप्रैल 2026",
+      "19 नवंबर 2026",
+      "30 मई 2026"
+    ],
+    "mcq_answer": "April 30, 2026",
+    "id": "d026369ac5dccf1a",
+    "date": "2026-04",
+    "category_hi": "राज्य",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "30 अप्रैल 2026"
+  },
+  {
+    "title_en": "Overview of International Space Station Structure and Operations",
+    "title_hi": "अंतर्राष्ट्रीय अंतरिक्ष स्टेशन की संरचना और संचालन का अवलोकन",
+    "category": "Science",
+    "summary_en": [
+      "The International Space Station operates as a modular laboratory in low Earth orbit, jointly managed by five space agencies representing 15 countries.",
+      "The station measures about 109 metres in length, weighs approximately 430 metric tons, and orbits at an altitude of around 400 kilometres.",
+      "It is partitioned into the Russian Orbital Segment and the United States Orbital Segment, utilizing specialized components like Zarya, Zvezda, Destiny, and Kibo.",
+      "Over 3,000 scientific experiments originating from more than 100 countries have taken place on the station to date."
+    ],
+    "summary_hi": [
+      "अंतर्राष्ट्रीय अंतरिक्ष स्टेशन कम पृथ्वी की कक्षा में एक मॉड्यूलर प्रयोगशाला के रूप में कार्य करता है, जिसका संयुक्त प्रबंधन 15 देशों का प्रतिनिधित्व करने वाली पांच अंतरिक्ष एजेंसियों द्वारा किया जाता है।",
+      "यह स्टेशन लंबाई में लगभग 109 मीटर है, इसका वजन लगभग 430 मीट्रिक टन है, और यह लगभग 400 किलोमीटर की ऊंचाई पर चक्कर लगाता है।",
+      "इसे रूसी कक्षीय खंड और संयुक्त राष्ट्र कक्षीय खंड में विभाजित किया गया है, जिसमें ज़ार्या, ज़्वेज़्दा, डेस्टिनी और किबो जैसे विशिष्ट घटकों का उपयोग किया जाता है।",
+      "अब तक इस स्टेशन पर 100 से अधिक देशों के 3,000 से अधिक वैज्ञानिक प्रयोग किए जा चुके हैं।"
+    ],
+    "mcq_question_en": "How many space agencies representing how many countries jointly operate the International Space Station?",
+    "mcq_options_en": [
+      "3 space agencies representing 10 countries",
+      "5 space agencies representing 15 countries",
+      "4 space agencies representing 12 countries",
+      "6 space agencies representing 20 countries"
+    ],
+    "mcq_question_hi": "कितने देशों का प्रतिनिधित्व करने वाली कितनी अंतरिक्ष एजेंसियां संयुक्त रूप से अंतर्राष्ट्रीय अंतरिक्ष स्टेशन का संचालन करती हैं?",
+    "mcq_options_hi": [
+      "10 देशों का प्रतिनिधित्व करने वाली 3 अंतरिक्ष एजेंसियां",
+      "15 देशों का प्रतिनिधित्व करने वाली 5 अंतरिक्ष एजेंसियां",
+      "12 देशों का प्रतिनिधित्व करने वाली 4 अंतरिक्ष एजेंसियां",
+      "20 देशों का प्रतिनिधित्व करने वाली 6 अंतरिक्ष एजेंसियां"
+    ],
+    "mcq_answer": "5 space agencies representing 15 countries",
+    "id": "4a05d6d0f7eaf9ec",
+    "date": "2026-04",
+    "category_hi": "विज्ञान",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "15 देशों का प्रतिनिधित्व करने वाली 5 अंतरिक्ष एजेंसियां"
+  },
+  {
+    "title_en": "Karnataka High Court Halts Updated CERC Deviation Regulations",
+    "title_hi": "कर्नाटक उच्च न्यायालय ने संशोधित CERC विचलन नियमों पर लगाई रोक",
+    "category": "State",
+    "summary_en": [
+      "On April 27, 2026, the Karnataka High Court granted an interim stay on specific clauses of the Central Electricity Regulatory Commission's revised Deviation Settlement Mechanism Regulations, 2024.",
+      "Justice K.S. Hemalekha issued this ruling responding to legal challenges brought forward by renewable energy firms and the National Solar Energy Federation of India.",
+      "The disputed rules, namely Regulations 6(2)(b) and 8(4), were set to begin on April 1, 2026, altering calculation methods and increasing penalties for green energy producers.",
+      "Petitioners contended that the norms lacked scientific backing and were excessively harsh due to the natural unpredictability of solar and wind power.",
+      "The bench permitted petitioners to operate under the previous deviation settlement framework while issuing notices to CERC and other relevant bodies."
+    ],
+    "summary_hi": [
+      "27 अप्रैल 2026 को कर्नाटक उच्च न्यायालय ने केंद्रीय विद्युत नियामक आयोग के संशोधित विचलन निपटान तंत्र नियम 2024 के कुछ प्रावधानों पर अंतरिम रोक लगा दी।",
+      "न्यायाधीश के.एस. हेमलखा ने यह आदेश नवीकरणीय ऊर्जा कंपनियों और नेशनल सोलर एनर्जी फेडरेशन ऑफ इंडिया द्वारा दायर याचिकाओं पर सुनवाई करते हुए पारित किया।",
+      "विवादास्पद नियम 6(2)(b) और 8(4) को 1 अप्रैल 2026 से लागू होना था, जो गणना के सूत्र बदलते हैं और हरित ऊर्जा उत्पादकों पर भारी दंड लगाते हैं।",
+      "याचियों का तर्क था कि सौर और पवन ऊर्जा के अनिश्चित स्वभाव के कारण यह ढांचा वैज्ञानिक आधार से रहित और अत्यधिक कठोर था।",
+      "पीठ ने याचिकाकर्ताओं को पिछले नियमों के तहत काम जारी रखने की अनुमति दी और सीर्से सहित अन्य संबंधित निकायों को नोटिस जारी किए।"
+    ],
+    "mcq_question_en": "When did the Karnataka High Court issue the interim stay on the revised CERC deviation provisions?",
+    "mcq_options_en": [
+      "April 1, 2026",
+      "April 27, 2026",
+      "April 30, 2026",
+      "November 19, 2026"
+    ],
+    "mcq_question_hi": "कर्नाटक उच्च न्यायालय ने संशोधित CERC विचलन प्रावधानों पर किस तारीख को अंतरिम रोक लगाई?",
+    "mcq_options_hi": [
+      "1 अप्रैल 2026",
+      "27 अप्रैल 2026",
+      "30 अप्रैल 2026",
+      "19 नवंबर 2026"
+    ],
+    "mcq_answer": "April 27, 2026",
+    "id": "4a8e54cd21f05e67",
+    "date": "2026-04",
+    "category_hi": "राज्य",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "27 अप्रैल 2026"
+  },
+  {
+    "title_en": "Significance and Impact of The Communist Manifesto",
+    "title_hi": "द कम्युनिस्ट मेनिफेस्टो का महत्व और प्रभाव",
+    "category": "International",
+    "summary_en": [
+      "Published in 1848 by Karl Marx and Friedrich Engels, The Communist Manifesto is widely referred to as the Bible of Communism.",
+      "The publication outlines the societal division between the wealthy bourgeoisie and the working-class proletariat.",
+      "It advocates for unity among laborers to establish an egalitarian society.",
+      "The text is celebrated for its simple language, foundational ideas, and profound global influence on revolutionary movements."
+    ],
+    "summary_hi": [
+      "कार्ल मार्क्स और फ्रेडरिक एंगेल्स द्वारा 1848 में प्रकाशित, द कम्युनिस्ट मेनिफेस्टो को व्यापक रूप से साम्यवाद की बाइबिल कहा जाता है।",
+      "यह प्रकाशन अमीर पूंजीपति वर्ग और श्रमिक वर्ग के बीच सामाजिक विभाजन की रूपरेखा तैयार करता है।",
+      "यह एक समतावादी समाज की स्थापना के लिए कामगारों के बीच एकता की वकालत करता है।",
+      "इस ग्रंथ को इसकी सरल भाषा, बुनियादी विचारों और क्रांतिकारी आंदोलनों पर गहरे वैश्विक प्रभाव के लिए जाना जाता है।"
+    ],
+    "mcq_question_en": "Who authored The Communist Manifesto published in 1848?",
+    "mcq_options_en": [
+      "Karl Marx and Friedrich Engels",
+      "Vladimir Lenin and Joseph Stalin",
+      "Adam Smith and David Ricardo",
+      "John Locke and Thomas Hobbes"
+    ],
+    "mcq_question_hi": "1848 में प्रकाशित द कम्युनिस्ट मेनिफेस्टो के लेखक कौन थे?",
+    "mcq_options_hi": [
+      "कार्ल मार्क्स और फ्रेडरिक एंगेल्स",
+      "व्लादिमीर लेनिन और जोसेफ स्टालिन",
+      "एडम स्मिथ और डेविड रिकार्डो",
+      "जॉन लॉक और थॉमस हॉब्स"
+    ],
+    "mcq_answer": "Karl Marx and Friedrich Engels",
+    "id": "21b827d2129b4362",
+    "date": "2026-04",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "कार्ल मार्क्स और फ्रेडरिक एंगेल्स"
+  },
+  {
+    "title_en": "Erode: The Turmeric City of India",
+    "title_hi": "इरोड: भारत का हल्दी शहर",
+    "category": "State",
+    "summary_en": [
+      "The city of Erode in Tamil Nadu is designated as the Turmeric City of India due to decades of agricultural and trading efforts.",
+      "Situated near the Kaveri River and its tributaries, the region features fertile soil ideal for cultivating turmeric.",
+      "Erode hosts the country's second-largest turmeric market, following Nizamabad.",
+      "Local turmeric is celebrated for its premium quality and high curcumin content, and it has been awarded a GI (Geographical Indication) Tag.",
+      "Apart from agriculture, Erode is recognized for its traditional textile sector, ancient heritage, and the Vellode Bird Sanctuary."
+    ],
+    "summary_hi": [
+      "तमिलनाडु में स्थित इरोड शहर को कृषि और व्यापार के कई वर्षों के प्रयासों के कारण भारत के हल्दी शहर के रूप में जाना जाता है।",
+      "कावेरी नदी और उसकी सहायक नदियों के पास स्थित इस क्षेत्र की उपजाऊ मिट्टी हल्दी की खेती के लिए अत्यंत उपयुक्त है।",
+      "इरोड में निज़ामाबाद के बाद देश का दूसरा सबसे बड़ा हल्दी बाजार स्थित है।",
+      "यहाँ की हल्दी अपनी उत्कृष्ट गुणवत्ता और उच्च कक्यूमिन मात्रा के लिए प्रसिद्ध है, और इसे जीआई (भौगोलिक संकेतक) टैग प्राप्त हुआ है।",
+      "कृषि के अलावा, इरोड अपने पारंपरिक कपड़ा क्षेत्र, प्राचीन इतिहास और वेलोड पक्षी अभयारण्य के लिए भी जाना जाता है।"
+    ],
+    "mcq_question_en": "Which city in India is known as the Turmeric City and holds the second-largest turmeric market after Nizamabad?",
+    "mcq_options_en": [
+      "Coimbatore",
+      "Erode",
+      "Madurai",
+      "Salem"
+    ],
+    "mcq_question_hi": "भारत के किस शहर को हल्दी शहर के रूप में जाना जाता है और निज़ामाबाद के बाद दूसरा सबसे बड़ा हल्दी बाजार रखता है?",
+    "mcq_options_hi": [
+      "कोयंबटूर",
+      "इरोड",
+      "मदुरै",
+      "सेलम"
+    ],
+    "mcq_answer": "Erode",
+    "id": "20785d3e0dc613e0",
+    "date": "2026-04",
+    "category_hi": "राज्य",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "इरोड"
+  },
+  {
+    "title_en": "US Federal Reserve Holds Rates at 3.50%-3.75% Amid Deep Divisions",
+    "title_hi": "अमेरिकी फेडरल रिजर्व ने गहरे मतभेदों के बीच ब्याज दरें 3.50%-3.75% पर स्थिर रखीं",
+    "category": "International",
+    "summary_en": [
+      "The US Federal Reserve held borrowing costs steady at 3.50% to 3.75% during its April 29, 2026 meeting.",
+      "The decision resulted in a rare 8-4 divided vote, marking the most split verdict in over thirty years since 1992.",
+      "Policymakers Beth Hammack, Neel Kashkari, and Lorie Logan opposed an easing bias, while Stephen Miran advocated for an immediate 0.25% cut.",
+      "Global oil prices exceeding $100 per barrel due to Middle East geopolitical tensions fueled ongoing inflation worries.",
+      "Jerome Powell's term concludes on May 15, 2026, with Kevin Warsh lined up as his expected successor after clearing a Senate committee vote."
+    ],
+    "summary_hi": [
+      "अमेरिकी फेडरल रिजर्व ने 29 अप्रैल, 2026 की अपनी बैठक के दौरान उधार लेने की लागत को 3.50% से 3.75% पर स्थिर रखा।",
+      "इस फैसले के परिणामस्वरूप 8-4 का दुर्लभ विभाजित मतदान हुआ, जो 1992 के बाद से तीन दशकों से अधिक समय में सबसे विभाजित निर्णय है.",
+      "नीति निर्माताओं बेथ हैमैक, नील काशकरी और लोरी लोगन ने ढील के रुझान का विरोध किया, जबकि स्टीफन मिरान ने तत्काल 0.25% की कटौती की वकालत की।",
+      "मध्य पूर्व के भू-राजनीतिक तनाव के कारण 100 डॉलर प्रति बैरल से अधिक वैश्विक तेल की कीमतों ने चल रही मुद्रास्फीति की चिंताओं को हवा दी।",
+      "जेरोम पॉवेल का कार्यकाल 15 मई, 2026 को समाप्त होता है, और सीनेट समिति के वोट को पार करने के बाद केविन वॉर्श को उनके संभावित उत्तराधिकारी के रूप में तैयार किया गया है।"
+    ],
+    "mcq_question_en": "What was the specific vote count for the US Federal Reserve policy decision on April 29, 2026?",
+    "mcq_options_en": [
+      "12-0",
+      "10-2",
+      "8-4",
+      "7-5"
+    ],
+    "mcq_question_hi": "29 अप्रैल, 2026 को अमेरिकी फेडरल रिजर्व के नीतिगत निर्णय के लिए विशिष्ट मतदान संख्या क्या थी?",
+    "mcq_options_hi": [
+      "12-0",
+      "10-2",
+      "8-4",
+      "7-5"
+    ],
+    "mcq_answer": "8-4",
+    "id": "34ceaa882a0a715a",
+    "date": "2026-04",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "8-4"
+  },
+  {
+    "title_en": "Bengaluru Police Introduces AI-Powered Multilingual Feature for Namma 112 Helpline",
+    "title_hi": "बेंगलुरु पुलिस ने नम्मा 112 हेल्पलाइन के लिए एआई-संचालित बहुभाषी सुविधा शुरू की",
+    "category": "State",
+    "summary_en": [
+      "Bengaluru Police has integrated an artificial intelligence multilingual tool into the Namma 112 emergency service, making it the pioneer police force in the country to adopt this tech.",
+      "The platform operates on the Voice AI for the Nationwide Key Interventions (VANKI) framework, created alongside Monday Ventures and Aeos.",
+      "Support is provided for Indian tongues including Bengali, Malayalam, Gujarati, Odia, Manipuri, Assamese, Kashmiri, and Nepali, alongside foreign dialects like French, Spanish, and Arabic.",
+      "Existing police staff already handle Kannada, English, Hindi, Tamil, and Telugu to bolster service delivery.",
+      "Emergency operators handle about 8,000 daily calls, with roughly 2,000 needing immediate intervention and 100 to 200 callers utilizing unfamiliar languages.",
+      "The initiative was unveiled by G Parameshwara, and Police Commissioner Seemanth Kumar Singh noted that language collection data started in January 2026 to shape this project."
+    ],
+    "summary_hi": [
+      "बेंगलुरु पुलिस ने नम्मा 112 आपातकालीन सेवा में एक कृत्रिम बुद्धिमत्ता बहुभाषी उपकरण को एकीकृत किया है, जिससे यह तकनीक अपनाने वाला देश का पहला पुलिस बल बन गया है।",
+      "यह प्लेटफॉर्म मंडे वेंचर्स और एओस के सहयोग से बनाए गए वॉयस एआई फॉर द नेशनवाइड की इंटरवेंशन (VANKI) फ्रेमवर्क पर काम करता है।",
+      "बंगाली, मलयालम, गुजराती, उड़िया, मणिपुरी, असमिया, कश्मीरी और नेपाली जैसी भारतीय भाषाओं के साथ-साथ फ्रेंच, स्पेनिश और अरबी जैसी विदेशी बोलियों के लिए सहायता प्रदान की जाती है।",
+      "मौजूदा पुलिस कर्मचारी सेवा वितरण को बढ़ावा देने के लिए पहले से ही कन्नड़, अंग्रेजी, हिंदी, तमिल और तेलुगु को संभालते हैं।",
+      "आपातकालीन ऑपरेटर प्रतिदिन लगभग 8,000 कॉलों को संभालते हैं, जिसमें लगभग 2,000 को तत्काल हस्तक्षेप की आवश्यकता होती है और 100 से 200 कॉलर अपरिचित भाषाओं का उपयोग करते हैं।",
+      "इस पहल का अनावरण जी परमेश्वर द्वारा किया गया था, और पुलिस आयुक्त सीमंत कुमार सिंह ने उल्लेख किया कि इस परियोजना को आकार देने के लिए जनवरी 2026 में भाषा संग्रह डेटा शुरू किया गया था।"
+    ],
+    "mcq_question_en": "What is the name of the framework on which the new Namma 112 AI helpline system is built?",
+    "mcq_options_en": [
+      "Voice AI for the Nationwide Key Interventions (VANKI)",
+      "Bengaluru Emergency AI System (BEAS)",
+      "All-India Helpline Intelligence (AIHI)",
+      "Smart City Multilingual Network (SCMN)"
+    ],
+    "mcq_question_hi": "नम्मा 112 एआई हेल्पलाइन प्रणाली किस फ्रेमवर्क पर आधारित है?",
+    "mcq_options_hi": [
+      "वॉयस एआई फॉर द नेशनवाइड की इंटरवेंशन (VANKI)",
+      "बेंगलुरु इमरजेंसी एआई सिस्टम (BEAS)",
+      "ऑल-इंडिया हेल्पलाइन इंटेलिजेंस (AIHI)",
+      "स्मार्ट सिटी मल्टीलिंगुअल नेटवर्क (SCMN)"
+    ],
+    "mcq_answer": "Voice AI for the Nationwide Key Interventions (VANKI)",
+    "id": "9ff99d69878c7490",
+    "date": "2026-04",
+    "category_hi": "राज्य",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "वॉयस एआई फॉर द नेशनवाइड की इंटरवेंशन (VANKI)"
+  },
+  {
+    "title_en": "ISRO Initiates Selection Process for Second Gaganyaan Astronaut Batch",
+    "title_hi": "इसरो ने दूसरे गगनयान अंतरिक्ष यात्री दल के लिए चयन प्रक्रिया शुरू की",
+    "category": "Science",
+    "summary_en": [
+      "The Indian Space Research Organization has begun preparations to pick the second group of astronauts for the Gaganyaan mission.",
+      "Unlike the initial batch chosen in 2020 which consisted only of Indian Air Force test pilots, the upcoming group will incorporate civilian STEM experts alongside military personnel.",
+      "The second cohort is anticipated to consist of about 10 members, featuring a combination of military aviators and civilian specialists.",
+      "ISRO has established a dedicated committee comprising agency officials and current astronaut corps members to formulate eligibility rules, training modules, and evaluation systems.",
+      "This expansion supports India's extensive space goals, which feature a crewed Moon landing by 2040 and the creation of an Indian space station."
+    ],
+    "summary_hi": [
+      "भारतीय अंतरिक्ष अनुसंधान संगठन ने गगनयान मिशन के लिए अंतरिक्ष यात्रियों के दूसरे समूह को चुनने की तैयारियां शुरू कर दी हैं।",
+      "2020 में चुने गए पहले समूह के विपरीत, जिसमें केवल भारतीय वायु सेना के परीक्षण पायलट शामिल थे, आगामी समूह में सैन्य कर्मियों के साथ-साथ नागरिक एसटीईएम विशेषज्ञ भी शामिल होंगे।",
+      "दूसरे दल में लगभग 10 सदस्य होने की उम्मीद है, जिसमें सैन्य विमान चालकों और नागरिक विशेषज्ञों का मिश्रण होगा।",
+      "इसरो ने पात्रता नियमों, प्रशिक्षण मॉड्यूल और मूल्यांकन प्रणालियों को तैयार करने के लिए एजेंसी के अधिकारियों और वर्तमान अंतरिक्ष यात्री कोर के सदस्यों वाली एक समर्पित समिति का गठन किया है।",
+      "यह विस्तार भारत के व्यापक अंतरिक्ष लक्ष्यों का समर्थन करता है, जिसमें 2040 तक चंद्रमा पर मानवयुक्त लैंडिंग और एक भारतीय अंतरिक्ष स्टेशन का निर्माण शामिल है।"
+    ],
+    "mcq_question_en": "How many candidates are expected to be included in the second batch of Gaganyaan astronauts?",
+    "mcq_options_en": [
+      "About 5 candidates",
+      "About 10 candidates",
+      "About 15 candidates",
+      "About 20 candidates"
+    ],
+    "mcq_question_hi": "गगनयान अंतरिक्ष यात्रियों के दूसरे बैच में कितने उम्मीदवारों को शामिल किए जाने की उम्मीद है?",
+    "mcq_options_hi": [
+      "लगभग 5 उम्मीदवार",
+      "लगभग 10 उम्मीदवार",
+      "लगभग 15 उम्मीदवार",
+      "लगभग 20 उम्मीदवार"
+    ],
+    "mcq_answer": "About 10 candidates",
+    "id": "5c25044a38f0ac42",
+    "date": "2026-04",
+    "category_hi": "विज्ञान",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "लगभग 10 उम्मीदवार"
+  },
+  {
+    "title_en": "Maharashtra Cabinet Approves AI Policy 2026 to Attract ₹10,000 Crore",
+    "title_hi": "महाराष्ट्र मंत्रिमंडल ने ₹10,000 करोड़ आकर्षित करने के लिए AI नीति 2026 को मंजूरी दी",
+    "category": "State",
+    "summary_en": [
+      "The Maharashtra Cabinet, headed by Chief Minister Devendra Fadnavis, greenlit the Maharashtra Artificial Intelligence Policy 2026.",
+      "The initiative targets over ₹10,000 crore in investments and aims to create 1.5 lakh jobs by the year 2031.",
+      "Plans include setting up 5 AI Innovation Cities and a shared computing backbone comprising 2,000 GPUs.",
+      "The state intends to train 2 lakh youth and professionals and establish the Maharashtra Centre for Advanced AI Training.",
+      "A public-private partnership venture fund of ₹500 crore will be established to support AI startups."
+    ],
+    "summary_hi": [
+      "मुख्यमंत्री देवेंद्र फडणवीस की अध्यक्षता में महाराष्ट्र मंत्रिमंडल ने महाराष्ट्र कृत्रिम बुद्धिमत्ता नीति 2026 को मंजूरी दी है।",
+      "इस पहल का लक्ष्य ₹10,000 करोड़ से अधिक का निवेश आकर्षित करना और वर्ष 2031 तक 1.5 लाख नौकरियां पैदा करना है।",
+      "योजनाओं में 5 एआई इनोवेशन सिटी की स्थापना और 2,000 जीपीयू से युक्त एक साझा कंप्यूटिंग बैकबोन शामिल है।",
+      "राज्य की मंशा 2 लाख युवाओं और पेशेवरों को प्रशिक्षित करने तथा महाराष्ट्र सेंटर फॉर एडवांस्ड एआई ट्रेनिंग स्थापित करने की है।",
+      "एआई स्टार्टअप्स का समर्थन करने के लिए ₹500 करोड़ का एक सार्वजनिक-निजी भागीदारी उद्यम फंड स्थापित किया जाएगा।"
+    ],
+    "mcq_question_en": "By what year does the Maharashtra Artificial Intelligence Policy 2026 aim to generate 1.5 lakh jobs?",
+    "mcq_options_en": [
+      "2026",
+      "2030",
+      "2031",
+      "2035"
+    ],
+    "mcq_question_hi": "महाराष्ट्र कृत्रिम बुद्धिमत्ता नीति 2026 का लक्ष्य किस वर्ष तक 1.5 लाख नौकरियां पैदा करना है?",
+    "mcq_options_hi": [
+      "2026",
+      "2030",
+      "2031",
+      "2035"
+    ],
+    "mcq_answer": "2031",
+    "id": "8a933221a50fd792",
+    "date": "2026-04",
+    "category_hi": "राज्य",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "2031"
+  },
+  {
+    "title_en": "SEBI Launches PaRRVA to Verify Financial Performance Data",
+    "title_hi": "सेबी ने वित्तीय प्रदर्शन डेटा सत्यापित करने के लिए पा-आरर्वा (PaRRVA) की शुरुआत की",
+    "category": "Economy",
+    "summary_en": [
+      "SEBI has operationalized the Past Risk and Return Verification Agency (PaRRVA), which will be fully functional on May 4, 2026, following a pilot phase that started in December 2025.",
+      "PaRRVA aims to curb misleading claims, enhance credibility, promote informed decisions, and strengthen investor protection.",
+      "CARE Ratings Limited has been designated as the PaRRVA agency, and the National Stock Exchange of India Limited (NSE) will function as the PaRRVA Data Centre (PDC).",
+      "Eligible users include investment advisers, research analysts, and algorithmic trading service providers.",
+      "The platform helps investors access verified records and compare providers, while allowing financial entities to display verified track records in advertisements."
+    ],
+    "summary_hi": [
+      "सेबी ने पास्ट रिस्क एंड रिटर्न वेरिफिकेशन एजेंसी (PaRRVA) को चालू कर दिया है, जो दिसंबर 2025 में शुरू हुए पायलट चरण के बाद 4 मई 2026 से पूरी तरह से काम करने लगेगी।",
+      "पा-आरर्वा का उद्देश्य भ्रामक दावों पर अंकुश लगाना, विश्वसनीयता बढ़ाना, सूझबूझ से निर्णय लेना और निवेशक संरक्षण को मजबूत करना है।",
+      "केयर रेटिंग्स लिमिटेड को पा-आरर्वा एजेंसी के रूप में मान्यता दी गई है, और नेशनल स्टॉक एक्सचेंज ऑफ इंडिया लिमिटेड (NSE) पा-आरर्वा डेटा सेंटर (PDC) के रूप में कार्य करेगा।",
+      "योग्य उपयोगकर्ताओं में निवेश सलाहकार, शोध विश्लेषक और एल्गोरिथम ट्रेडिंग सेवा प्रदाता शामिल हैं।",
+      "यह प्लेटफॉर्म निवेशकों को सत्यापित रिकॉर्ड तक पहुंचने और प्रदाताओं की तुलना करने में मदद करता है, जबकि वित्तीय संस्थाओं को विज्ञापनों में सत्यापित ट्रैक रिकॉर्ड प्रदर्शित करने की अनुमति देता है।"
+    ],
+    "mcq_question_en": "Which institution has been designated to act as the PaRRVA Data Centre (PDC)?",
+    "mcq_options_en": [
+      "CARE Ratings Limited",
+      "National Stock Exchange of India Limited (NSE)",
+      "Securities and Exchange Board of India (SEBI)",
+      "Reserve Bank of India (RBI)"
+    ],
+    "mcq_question_hi": "पा-आरर्वा डेटा सेंटर (PDC) के रूप में कार्य करने के लिए किस संस्थान को नामित किया गया है?",
+    "mcq_options_hi": [
+      "केयर रेटिंग्स लिमिटेड",
+      "नेशनल स्टॉक एक्सचेंज ऑफ इंडिया लिमिटेड (NSE)",
+      "भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI)",
+      "भारतीय रिजर्व बैंक (RBI)"
+    ],
+    "mcq_answer": "National Stock Exchange of India Limited (NSE)",
+    "id": "c7d86ff713ef3c38",
+    "date": "2026-04",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "नेशनल स्टॉक एक्सचेंज ऑफ इंडिया लिमिटेड (NSE)"
+  },
+  {
+    "title_en": "Geographical Reasons Behind Countries That Never Experience Snowfall",
+    "title_hi": "उन देशों के पीछे के भौगोलिक कारण जहाँ कभी बर्फबारी नहीं होती है",
+    "category": "Science",
+    "summary_en": [
+      "Regions located near the equator maintain a warm climate throughout the year because they receive direct sunlight continuously.",
+      "Small island nations in the Pacific Ocean and Indian Ocean, such as Kiribati, Tuvalu, Maldives, and Seychelles, remain completely free of snow.",
+      "Southeast Asian territories like Singapore and parts of Indonesia and the Philippines experience high temperatures in all seasons, preventing snow formation.",
+      "The atmospheric temperature in these snow-free zones typically stays above 20 degrees Celsius, making it impossible for water droplets to freeze into ice crystals."
+    ],
+    "summary_hi": [
+      "भूमध्य रेखा के पास स्थित क्षेत्र पूरे वर्ष गर्म जलवायु बनाए रखते हैं क्योंकि उन्हें लगातार सीधी धूप मिलती है.",
+      "प्रशांत महासागर और हिंद महासागर के छोटे द्वीप राष्ट्र, जैसे कि किरिबाती, तुवालु, मालदीव और सेशेल्स, पूरी तरह से बर्फ से मुक्त रहते हैं.",
+      "सिंगापुर और इंडोनेशिया तथा फिलिपींस के कुछ हिस्सों जैसे दक्षिण पूर्व एशियाई क्षेत्रों में सभी मौसमों में उच्च तापमान का अनुभव होता है, जिससे बर्फ का निर्माण रुक जाता है.",
+      "इन बर्फ-मुक्त क्षेत्रों में वायुमंडलीय तापमान आमतौर पर 20 डिग्री सेल्सियस से ऊपर रहता है, जिससे पानी की बूंदों का बर्फ के क्रिस्टल में जमना असंभव हो जाता है."
+    ],
+    "mcq_question_en": "What is the primary reason why countries near the equator never receive snowfall?",
+    "mcq_options_en": [
+      "They receive direct sunlight all year keeping temperatures mostly above 20 degrees Celsius",
+      "They experience continuous heavy rainfall instead of clouds",
+      "Ocean currents completely block cold air from entering these islands",
+      "High mountain ranges prevent snow clouds from forming"
+    ],
+    "mcq_question_hi": "भूमध्य रेखा के पास के देशों में कभी बर्फबारी क्यों नहीं होती है, इसका मुख्य कारण क्या है?",
+    "mcq_options_hi": [
+      "उन्हें पूरे वर्ष सीधी धूप मिलती है जिससे तापमान ज्यादातर 20 डिग्री सेल्सियस से ऊपर रहता है",
+      "उन्हें बादलों के बजाय लगातार भारी वर्षा का अनुभव होता है",
+      "महासागरीय धाराएं ठंडी हवा को इन द्वीपों में प्रवेश करने से पूरी तरह रोकती हैं",
+      "ऊंची पर्वत श्रृंखलाएं बर्फ के बादलों को बनने से रोकती हैं"
+    ],
+    "mcq_answer": "They receive direct sunlight all year keeping temperatures mostly above 20 degrees Celsius",
+    "id": "d1b35de7e81a795a",
+    "date": "2026-04",
+    "category_hi": "विज्ञान",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "उन्हें पूरे वर्ष सीधी धूप मिलती है जिससे तापमान ज्यादातर 20 डिग्री सेल्सियस से ऊपर रहता है"
+  },
+  {
+    "title_en": "EPFO to Launch E-PRAAPTI Portal for Inoperative PF Accounts",
+    "title_hi": "निष्क्रिय पीएफ खातों के लिए ई-प्राप्ति पोर्टल लॉन्च करेगा EPFO",
+    "category": "National",
+    "summary_en": [
+      "Mansukh Mandaviya announced the upcoming E-PRAAPTI platform by EPFO to help users trace and reactivate dormant provident fund accounts without needing a Universal Account Number.",
+      "E-PRAAPTI stands for EPF Aadhaar-Based Access Portal to Tracking the Inoperative Accounts, utilizing Aadhaar authentication for independent access without employer dependency.",
+      "During FY 2025–26, the organization settled 83.1 million claims, an increase from 60.1 million in FY 2024–25.",
+      "In FY 2025–26, 55.1 million advance claims were processed, with 71.11% settled within three days and 98.70% resolved within 20 days."
+    ],
+    "summary_hi": [
+      "मनसुख मंडाविया ने यूनिवर्सल अकाउंट नंबर के बिना निष्क्रिय भविष्य निधि खातों का पता लगाने और उन्हें फिर से सक्रिय करने में उपयोगकर्ताओं की मदद के लिए EPFO के आगामी ई-प्राप्ति प्लेटफॉर्म की घोषणा की।",
+      "ई-प्राप्ति का अर्थ ईपीएफ आधार-आधारित एक्सेस पोर्टल टू ट्रैकिंग द इनऑपरेटिव अकाउंट्स है, जो नियोक्ता की निर्भरता के बिना स्वतंत्र पहुंच के लिए आधार प्रमाणीकरण का उपयोग करता है।",
+      "वित्त वर्ष 2025-26 के दौरान, संगठन ने 83.1 मिलियन दावों का निपटान किया, जो वित्त वर्ष 2024-25 में 60.1 मिलियन से अधिक है।",
+      "वित्त वर्ष 2025-26 में 55.1 मिलियन अग्रिम दावों पर कार्रवाई की गई, जिनमें से 71.11% का निपटान तीन दिनों के भीतर और 98.70% का समाधान 20 दिनों के भीतर किया गया।"
+    ],
+    "mcq_question_en": "What does E-PRAAPTI stand for?",
+    "mcq_options_en": [
+      "EPF Aadhaar-Based Access Portal to Tracking the Inoperative Accounts",
+      "Employees Provident Fund Retrieval and Aadhaar Processing Tool Index",
+      "EPF Automated Provident Recovery and Access Portal for Tracking Individuals",
+      "Employees Provident Fund Regularization and Aadhaar Portal Tracking Initiative"
+    ],
+    "mcq_question_hi": "ई-प्राप्ति (E-PRAAPTI) का पूर्ण रूप क्या है?",
+    "mcq_options_hi": [
+      "EPF Aadhaar-Based Access Portal to Tracking the Inoperative Accounts",
+      "Employees Provident Fund Retrieval and Aadhaar Processing Tool Index",
+      "EPF Automated Provident Recovery and Access Portal for Tracking Individuals",
+      "Employees Provident Fund Regularization and Aadhaar Portal Tracking Initiative"
+    ],
+    "mcq_answer": "EPF Aadhaar-Based Access Portal to Tracking the Inoperative Accounts",
+    "id": "5064a44e5ecd2fc3",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "EPF Aadhaar-Based Access Portal to Tracking the Inoperative Accounts"
+  },
+  {
+    "title_en": "RBI Issues Revised Loan Restructuring Norms for Disaster-Hit Regions Effective July 1, 2026",
+    "title_hi": "RBI ने 1 जुलाई 2026 से प्रभावी आपदा प्रभावित क्षेत्रों के लिए संशोधित ऋण पुनर्गठन नियम जारी किए",
+    "category": "Economy",
+    "summary_en": [
+      "The Reserve Bank of India has unveiled updated guidelines for loan restructuring in disaster-hit areas, which will take effect on July 1, 2026.",
+      "Lenders can proactively initiate loan restructuring without waiting for borrower requests, backed by a 5% mandatory provisioning requirement.",
+      "Borrowers are granted a 135-day opt-out window starting from the date of the disaster declaration.",
+      "Only standard accounts with overdue status of not more than 30 days at the time of the disaster are eligible for this relief.",
+      "Resolution must commence within 45 days of the disaster declaration and be completed within 90 days."
+    ],
+    "summary_hi": [
+      "भारतीय रिजर्व बैंक ने आपदा प्रभावित क्षेत्रों में ऋण पुनर्गठन के लिए अद्यतन दिशानिर्देश जारी किए हैं, जो 1 जुलाई 2026 से प्रभावी होंगे।",
+      "ऋणदाता उधारकर्ता के अनुरोध का इंतजार किए बिना सक्रिय रूप से ऋण पुनर्गठन शुरू कर सकते हैं, जिसमें 5% अनिवार्य प्रावधान आवश्यकता शामिल है।",
+      "आपदा घोषणा की तारीख से उधारकर्ताओं को 135 दिन की ऑप्ट-आउट विंडो दी जाती है।",
+      "आपदा के समय 30 दिन से अधिक ओवरड्यू न होने वाले केवल मानक खाते ही इस राहत के पात्र हैं।",
+      "समाधान आपदा घोषणा के 45 दिनों के भीतर शुरू होना चाहिए और 90 दिनों के भीतर पूरा होना चाहिए।"
+    ],
+    "mcq_question_en": "From which date will the Reserve Bank of India's revised loan restructuring guidelines for disaster-hit areas become effective?",
+    "mcq_options_en": [
+      "July 1, 2025",
+      "July 1, 2026",
+      "April 1, 2026",
+      "January 1, 2027"
+    ],
+    "mcq_question_hi": "भारतीय रिजर्व बैंक के आपदा प्रभावित क्षेत्रों के लिए संशोधित ऋण पुनर्गठन दिशानिर्देश किस तारीख से प्रभावी होंगे?",
+    "mcq_options_hi": [
+      "1 जुलाई 2025",
+      "1 जुलाई 2026",
+      "1 अप्रैल 2026",
+      "1 जनवरी 2027"
+    ],
+    "mcq_answer": "July 1, 2026",
+    "id": "4308c53b74914019",
+    "date": "2026-04",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "1 जुलाई 2026"
+  },
+  {
+    "title_en": "India and Sri Lanka Hold Bilateral Diving Exercise IN-SLN DIVEX 2026",
+    "title_hi": "भारत और श्रीलंका ने द्विपक्षीय गोताखोरी अभ्यास IN-SLN DIVEX 2026 का आयोजन किया",
+    "category": "International",
+    "summary_en": [
+      "The fourth edition of IN-SLN DIVEX 2026 took place in Colombo from April 21 to 28 between India and Sri Lanka.",
+      "The Indian Navy participated with the specialized ship INS Nireekshak alongside Sri Lankan Navy divers.",
+      "Personnel successfully performed deep-sea diving operations exceeding a depth of 55 metres and executed mixed gas diving drills.",
+      "The drills included operations near historic World War-era wrecks like SS Worcester and SS Perseus.",
+      "India provided BHISM cubes under the Aarogya Maitri initiative to offer humanitarian assistance and disaster response support."
+    ],
+    "summary_hi": [
+      "भारत और श्रीलंका के बीच IN-SLN DIVEX 2026 का चौथा संस्करण 21 से 28 अप्रैल तक कोलंबो में आयोजित किया गया।",
+      "भारतीय नौसेना ने विशेष पोत INS Nireekshak और श्रीलंकाई नौसेना के गोताखोरों के साथ इसमें भाग लिया।",
+      "कार्मिकों ने 55 मीटर से अधिक की गहराई पर गहरे समुद्र में गोताखोरी के संचालन को सफलतापूर्वक पूरा किया और मिश्रित गैस गोताखोरी अभ्यास किए।",
+      "इन अभ्यासों में SS Worcester और SS Perseus जैसे ऐतिहासिक विश्व युद्ध के दौर के मलबों के पास संचालन शामिल थे।",
+      "भारत ने मानवीय सहायता और आपदा प्रतिक्रिया सहायता प्रदान करने के लिए आरोग्य मैत्री पहल के तहत BHISM क्यूब्स प्रदान किए।"
+    ],
+    "mcq_question_en": "Which specialized vessel represented the Indian Navy during the IN-SLN DIVEX 2026 exercise?",
+    "mcq_options_en": [
+      "INS Nireekshak",
+      "INS Vikrant",
+      "INS Kolkata",
+      "INS Shivalik"
+    ],
+    "mcq_question_hi": "IN-SLN DIVEX 2026 अभ्यास के दौरान भारतीय नौसेना का प्रतिनिधित्व किस विशेष पोत ने किया?",
+    "mcq_options_hi": [
+      "INS Nireekshak",
+      "INS Vikrant",
+      "INS Kolkata",
+      "INS Shivalik"
+    ],
+    "mcq_answer": "INS Nireekshak",
+    "id": "13a43d03e167abad",
+    "date": "2026-04",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "INS Nireekshak"
+  },
+  {
+    "title_en": "Evolution and Origins of Unified Payments Interface Apps in India",
+    "title_hi": "भारत में यूनिफाइड पेमेंट्स इंटरफेस ऐप्स का विकास और शुरुआत",
+    "category": "Economy",
+    "summary_en": [
+      "Unified Payments Interface allows instant fund transfers directly through mobile phones without needing bank account numbers or IFSC codes.",
+      "The system was initially tested as a pilot project by the National Payments Corporation of India on 11 April 2016.",
+      "PhonePe debuted in August 2016 in collaboration with Yes Bank as the initial private third-party application.",
+      "Bharat Interface for Money was unveiled by Narendra Modi on 30 December 2016 as the official government application."
+    ],
+    "summary_hi": [
+      "यूनिफाइड पेमेंट्स इंटरफेस मोबाइल फोन के माध्यम से सीधे बैंक खाता नंबर या आईएफएससी कोड की आवश्यकता के बिना तत्काल फंड ट्रांसफर की अनुमति देता है।",
+      "इस प्रणाली का शुरुआत में नेशनल पेमेंट्स कॉरपोरेशन ऑफ इंडिया द्वारा 11 अप्रैल 2016 को एक पायलट प्रोजेक्ट के रूप में परीक्षण किया गया था।",
+      "फोनपे ने यस बैंक के सहयोग से अगस्त 2016 में शुरुआती निजी तीसरे पक्ष के एप्लिकेशन के रूप में शुरुआत की।",
+      "भारत इंटरफेस फॉर मनी को नरेंद्र मोदी द्वारा 30 दिसंबर 2016 को आधिकारिक सरकारी एप्लिकेशन के रूप में अनावरण किया गया था।"
+    ],
+    "mcq_question_en": "When was the BHIM app launched for the public?",
+    "mcq_options_en": [
+      "11 April 2016",
+      "August 2016",
+      "30 December 2016",
+      "2015"
+    ],
+    "mcq_question_hi": "भीम ऐप को जनता کے लिए कब लॉन्च किया गया था?",
+    "mcq_options_hi": [
+      "11 अप्रैल 2016",
+      "अगस्त 2016",
+      "30 दिसंबर 2016",
+      "2015"
+    ],
+    "mcq_answer": "30 December 2016",
+    "id": "0dd1af5afffdacda",
+    "date": "2026-04",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "30 दिसंबर 2016"
+  },
+  {
+    "title_en": "Insights IAS Announces OGP 2027 Batch 5 in Bengaluru",
+    "title_hi": "Insights IAS ने बेंगलुरु में OGP 2027 बैच 5 की घोषणा की",
+    "category": "National",
+    "summary_en": [
+      "The Integrated Offline and Online Guidance Program Batch 5 for UPSC CSE 2027 in Bengaluru begins on 28th May 2026 and remains valid until September 2027.",
+      "Led by Vinay Kumar G B, the course is offered at discounted early bird rates until 22nd May 2026, priced at Rs 1,24,200 for offline classes and Rs 90,000 for online classes.",
+      "The curriculum encompasses comprehensive Prelims and Mains coverage, daily and weekly revision tests, personalized one-on-one mentorship, weekly current affairs, and dedicated modules for Ethics, Essay, and CSAT.",
+      "The institutional track record notes over 200 selections in UPSC CSE 2025 and over 250 selections in UPSC CSE 2024."
+    ],
+    "summary_hi": [
+      "बेंगलुरु में यूपीएससी सीएसई 2027 के लिए एकीकृत ऑफलाइन और ऑनलाइन मार्गदर्शन कार्यक्रम बैच 5 की शुरुआत 28 मई 2026 को होगी और पाठ्यक्रम की वैधता सितंबर 2027 तक रहेगी।",
+      "विनय कुमार जी बी के नेतृत्व में यह पाठ्यक्रम 22 मई 2026 तक शुरुआती छूट के साथ उपलब्ध है, जिसमें ऑफलाइन कक्षाओं की फीस 1,24,200 रुपये और ऑनलाइन कक्षाओं की फीस 90,000 रुपये है।",
+      "पाठ्यक्रम में प्रारंभिक और मुख्य परीक्षा की व्यापक तैयारी, दैनिक और साप्ताहिक संशोधन परीक्षण, व्यक्तिगत वन-ऑन-वन ​​मेंटरशिप, साप्ताहिक समसामयिक मामले और एथिक्स, निबंध तथा सीएसएटी के लिए समर्पित मॉड्यूल शामिल हैं।",
+      "संस्थान के पिछले रिकॉर्ड के अनुसार यूपीएससी सीएसई 2025 में 200 से अधिक और यूपीएससी सीएसई 2024 में 250 से अधिक छात्र चयनित हुए।"
+    ],
+    "mcq_question_en": "When does OGP 2027 Batch 5 in Bengaluru officially commence?",
+    "mcq_options_en": [
+      "22nd May 2026",
+      "28th May 2026",
+      "September 2027",
+      "20th May 2026"
+    ],
+    "mcq_question_hi": "बेंगलुरु में OGP 2027 बैच 5 आधिकारिक तौर पर कब शुरू होगा?",
+    "mcq_options_hi": [
+      "22 मई 2026",
+      "28 मई 2026",
+      "सितंबर 2027",
+      "20 मई 2026"
+    ],
+    "mcq_answer": "28th May 2026",
+    "id": "3deec7265ec54855",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "28 मई 2026"
+  },
+  {
+    "title_en": "Insights on Global Land Outlook and Global Environment Facility from Practice Questions",
+    "title_hi": "अभ्यास प्रश्नों से ग्लोबल लैंड आउटलुक और ग्लोबल एनवायरनमेंट फैसिलिटी पर अंतर्दृष्टि",
+    "category": "National",
+    "summary_en": [
+      "The Global Land Outlook is a prominent publication issued by the United Nations Convention to Combat Desertification.",
+      "The publication evaluates the relationship between land, humans, and wealth while emphasizing the economic importance of soil health.",
+      "The Great Green Wall initiative in Africa is recognized as a key model for attaining Land Degradation Neutrality.",
+      "The Global Environment Facility functions as a multilateral funding mechanism relying on periodic donations from donor nations."
+    ],
+    "summary_hi": [
+      "ग्लोबल लैंड आउटलुक संयुक्त राष्ट्र मरुस्थलीकरण रोकथाम समय (UNCCD) द्वारा जारी किया जाने वाला एक प्रमुख प्रकाशन है।",
+      "यह प्रकाशन भूमि, मानव और संपदा के बीच संबंधों का मूल्यांकन करता है और मृदा स्वास्थ्य के आर्थिक महत्व पर जोर देता है।",
+      "अफ्रीका में ग्रेट ग्रीन वॉल पहल को भूमि क्षरण तटस्थता प्राप्त करने के लिए एक प्रमुख मॉडल के रूप में मान्यता प्राप्त है।",
+      "ग्लोबल एनवायरनमेंट फैसिलिटी एक बहुपक्षीय वित्त पोषण तंत्र के रूप में कार्य करती है जो दाता देशों के आवधिक योगदान पर निर्भर करती है।"
+    ],
+    "mcq_question_en": "The Global Land Outlook is a flagship publication of which organization?",
+    "mcq_options_en": [
+      "United Nations Environment Programme",
+      "United Nations Convention to Combat Desertification",
+      "World Wide Fund for Nature",
+      "Food and Agriculture Organization"
+    ],
+    "mcq_question_hi": "ग्लोबल लैंड आउटलुक किस संगठन का प्रमुख प्रकाशन है?",
+    "mcq_options_hi": [
+      "संयुक्त राष्ट्र पर्यावरण कार्यक्रम",
+      "संयुक्त राष्ट्र मरुस्थलीकरण रोकथाम समय",
+      "प्रकृति के लिए विश्व व्यापी कोष",
+      "खाद्य एवं कृषि संगठन"
+    ],
+    "mcq_answer": "United Nations Convention to Combat Desertification",
+    "id": "a2a991a08cec515a",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "संयुक्त राष्ट्र मरुस्थलीकरण रोकथाम समय"
+  },
+  {
+    "title_en": "India Successfully Tests Indigenous Naval Anti-Ship Missile",
+    "title_hi": "भारत ने स्वदेशी नौसेना जहाज़-विरोधी मिसाइल का सफल परीक्षण किया",
+    "category": "National",
+    "summary_en": [
+      "India carried out the first salvo test of the domestically built Naval Anti-Ship Missile Short Range (NASM-SR) using a Sea King helicopter.",
+      "The weapon system was created by Research Centre Imarat (RCI) along with other DRDO facilities to supersede older British Sea Eagle missiles.",
+      "NASM-SR has an operating range of around 55 km and flies close to the sea surface to evade radar detection.",
+      "It is equipped with an Imaging Infra-Red (IIR) seeker, a two-way data link, and an inertial navigation system for high accuracy.",
+      "Future integration plans include mounting the missile on MH-60R Seahawk and HAL Dhruv (ALH) helicopters."
+    ],
+    "summary_hi": [
+      "भारत ने सी किंग हेलीकॉप्टर से घरेलू रूप से निर्मित नेवल एंटी-शिप मिसाइल शॉर्ट रेंज (NASM-SR) का पहला साल्वो परीक्षण सफलतापूर्वक पूरा किया।",
+      "इस हथियार प्रणाली को अनुसंधान केंद्र इमारत (RCI) और अन्य DRDO सुविधाओं द्वारा पुरानी ब्रिटिश सी ईगल मिसाइलों की जगह लेने के लिए बनाया गया है।",
+      "NASM-SR की परिचालन रेंज लगभग 55 किमी है और यह रडार की पकड़ से बचने के लिए समुद्र की सतह के करीब उड़ान भरती है।",
+      "उच्च सटीकता के लिए इसमें एक इमेजिंग इन्फ्रारेड (IIR) सीकर, टू-वे डेटा लिंक और इनर्शियल नेविगेशन सिस्टम लगा हुआ है।",
+      "भविष्य की एकीकरण योजनाओं में एमएच-60आर सीहॉक और एचएएल ध्रुव (ALH) हेलीकॉप्टरों पर इस मिसाइल को लगाना शामिल है।"
+    ],
+    "mcq_question_en": "What is the approximate operational range of the NASM-SR missile?",
+    "mcq_options_en": [
+      "35 km",
+      "55 km",
+      "75 km",
+      "100 km"
+    ],
+    "mcq_question_hi": "NASM-SR मिसाइल की अनुमानित परिचालन रेंज कितनी है?",
+    "mcq_options_hi": [
+      "35 किमी",
+      "55 किमी",
+      "75 किमी",
+      "100 किमी"
+    ],
+    "mcq_answer": "55 km",
+    "id": "dd310df834c62926",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "55 किमी"
+  },
+  {
+    "title_en": "UNESCO and Sikkim Join Hands to Document Lepcha Community's Ru-Soam Indigenous Engineering",
+    "title_hi": "यूनेस्को और सिक्किम सरकार ने लेप्चा समुदाय की रु-सोम स्वदेशी इंजीनियरिंग के दस्तावेजीकरण के लिए हाथ मिलाया",
+    "category": "National",
+    "summary_en": [
+      "UNESCO and the Sikkim government have collaborated to document the traditional Ru-Soam cane and bamboo footbridges built by the Lepcha community in the Khangchendzonga Biosphere Reserve.",
+      "The initiative aims to conduct field research on their environmental and engineering methods, and evaluate their usefulness for modern climate adaptation and disaster-resistant infrastructure.",
+      "Rooted in the remote Dzongu region, these bridges use parallel cane main supports called Soamgyang, swinging cane loops named Ahool, and a bamboo deck known as Soamgur.",
+      "Utilizing bamboo species like mahlu and podiyang with a tensile strength averaging 225 MPa, these structures span up to 100 metres and support two to three people.",
+      "These renewable structures take 3 to 5 years to regrow, offer a low carbon footprint, and display better seismic resilience than concrete."
+    ],
+    "summary_hi": [
+      "यूनेस्को और सिक्किम सरकार ने कंचनजंगा बायोस्फीयर रिजर्व में लेप्चा समुदाय द्वारा बनाए गए पारंपरिक रु-सोम बेंत और बांस के पैदल पुलों का दस्तावेजीकरण करने के लिए सहयोग किया है।",
+      "इस पहल का उद्देश्य उनकी पर्यावरणीय और इंजीनियरिंग विधियों पर क्षेत्रीय अनुसंधान करना और आधुनिक जलवायु अनुकूलन तथा आपदा-प्रतिरोधी बुनियादी ढांचे के लिए उनकी उपयोगिता का मूल्यांकन करना है।",
+      "दूरदराज के डजोंगु क्षेत्र से जुड़े ये पुल सोैमग्यांग नामक समानांतर बेंत के मुख्य समर्थनों, अहूल नामक झूलते बेंत के छल्लों और सोैमगुर नामक बांस के डेक का उपयोग करते हैं।",
+      "महालु और पोदियांग जैसी बांस की प्रजातियों का उपयोग करते हुए, जिनकी तन्य शक्ति औसतन 225 मेगापास्कल होती है, ये संरचनाएं 100 मीटर तक लंबी होती हैं और दो से तीन लोगों का भार उठाती हैं।",
+      "ये नवीकरणीय संरचनाएं 3 से 5 वर्ष में पुन उग आती हैं, इनका कार्बन पदचिह्न कम होता है और ये कंक्रीट की तुलना में बेहतर भूकंपीय लचीलापन प्रदर्शित करती हैं।"
+    ],
+    "mcq_question_en": "What is the average tensile strength of the bamboo species used in Ru-Soam engineering?",
+    "mcq_options_en": [
+      "125 MPa",
+      "225 MPa",
+      "325 MPa",
+      "425 MPa"
+    ],
+    "mcq_question_hi": "रु-सोम इंजीनियरिंग में प्रयुक्त बांस की प्रजातियों की औसत तन्य शक्ति कितनी होती है?",
+    "mcq_options_hi": [
+      "125 मेगापास्कल",
+      "225 मेगापास्कल",
+      "325 मेगापास्कल",
+      "425 मेगापास्कल"
+    ],
+    "mcq_answer": "225 MPa",
+    "id": "463d949399a3fa6f",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "225 मेगापास्कल"
+  },
+  {
+    "title_en": "SEBI Launches PaRRVA Framework to Validate Market Entity Performance",
+    "title_hi": "सेबी ने बाजार संस्थाओं के प्रदर्शन को सत्यापित करने के लिए PaRRVA फ्रेमवर्क लॉन्च किया",
+    "category": "Economy",
+    "summary_en": [
+      "SEBI has operationalised the Past Risk and Return Verification Agency (PaRRVA), scheduled for full-scale operations starting on May 4, 2026, after completing a pilot phase.",
+      "CARE Ratings Limited has been designated as the official agency, and the National Stock Exchange will operate as the PaRRVA Data Centre.",
+      "The system authenticates risk and return claims for investment advisory, research, and algorithmic trading services.",
+      "Entities can utilize verified data in their advertisements to comply with regulatory guidelines.",
+      "The framework originated on April 4, 2025, and underwent a pilot phase starting December 8, 2025, to improve investor transparency and curb exaggerated market claims."
+    ],
+    "summary_hi": [
+      "सेबी ने पास्ट रिस्क एंड रिटर्न वेरिफिकेशन एजेंसी (PaRRVA) को चालू कर दिया है, जो पायलट चरण पूरा होने के बाद 4 मई 2026 से पूर्ण पैमाने पर काम शुरू करेगी।",
+      "केयर रेटिंग्स लिमिटेड को आधिकारिक एजेंसी के रूप में मान्यता दी गई है, और नेशनल स्टॉक एक्सचेंज PaRRVA डेटा सेंटर के रूप में कार्य करेगा।",
+      "यह प्रणाली निवेश सलाहकार, अनुसंधान और एल्गोरिथम ट्रेडिंग सेवाओं के लिए जोखिम और रिटर्न के दावों को प्रमाणित करती है।",
+      "संस्थाएं विनियामक दिशानिर्देशों का पालन करने के लिए अपने विज्ञापनों में सत्यापित डेटा का उपयोग कर सकती हैं।",
+      "इस फ्रेमवर्क को 4 अप्रैल 2025 को जारी किया गया था और निवेशक पारदर्शिता में सुधार करने तथा बाजार के अतिशयोक्तिपूर्ण दावों पर लगाम लगाने के लिए 8 दिसंबर 2025 से एक पायलट चरण शुरू किया गया था।"
+    ],
+    "mcq_question_en": "Which organization has been recognized as the official Past Risk and Return Verification Agency (PaRRVA)?",
+    "mcq_options_en": [
+      "National Stock Exchange",
+      "CARE Ratings Limited",
+      "Securities and Exchange Board of India",
+      "Reserve Bank of India"
+    ],
+    "mcq_question_hi": "किस संगठन को आधिकारिक पास्ट रिस्क एंड रिटर्न वेरिफिकेशन एजेंसी (PaRRVA) के रूप में मान्यता दी गई है?",
+    "mcq_options_hi": [
+      "नेशनल स्टॉक एक्सचेंज",
+      "केयर रेटिंग्स लिमिटेड",
+      "भारतीय प्रतिभूति और विनिमय बोर्ड",
+      "भारतीय रिजर्व बैंक"
+    ],
+    "mcq_answer": "CARE Ratings Limited",
+    "id": "9e696951cf2329e6",
+    "date": "2026-04",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "केयर रेटिंग्स लिमिटेड"
+  },
+  {
+    "title_en": "Sacred Piprahwa Relics of Tathagata Buddha Reach Leh for Public Display",
+    "title_hi": "तथागत बुद्ध के पवित्र पिप्रहवा अवशेष सार्वजनिक दर्शन के लिए लेह पहुंचे",
+    "category": "National",
+    "summary_en": [
+      "The revered Piprahwa relics of Tathagata Buddha have reached Leh, Ladakh, ahead of a landmark public display starting on Buddha Purnima 2026.",
+      "The title Tathagata in Buddhist literature describes an enlightened individual who has gone beyond the endless loop of rebirth.",
+      "Mahayana and Vajrayana traditions recognize the Five Tathagatas, which symbolize various aspects of enlightened compassion and wisdom.",
+      "Vairocana, Akshobhya, Ratnasambhava, Amitabha, and Amoghasiddhi form a mandala representing distinct directions, colors, and mudras.",
+      "These sacred relics have previously traveled to nations such as Russia, Singapore, Thailand, and Sri Lanka for international devotion."
+    ],
+    "summary_hi": [
+      "बुद्ध पूर्णिमा 2026 पर शुरू होने वाली ऐतिहासिक सार्वजनिक प्रदर्शनी से पहले तथागत बुद्ध के पूजनीय पिप्रहवा अवशेष लेह, लद्दाख पहुंच गए हैं।",
+      "बौद्ध ग्रंथों में तथागत उपाधि ऐसे जागृत व्यक्ति का वर्णन करती है जो जन्म और मृत्यु के चक्र से परे हो चुका है।",
+      "महायान और वज्रयान परंपराएं पांच तथागतों को मानती हैं, जो ज्ञान और करुणा के विभिन्न पहलुओं का प्रतीक हैं।",
+      "वैरोचन, अक्षोभ्य, रत्नसंभव, अमिताभ और अमोघसिद्धि एक मंडल बनाते हैं जो अलग-अलग दिशाओं, रंगों और मुद्राओं का प्रतिनिधित्व करते हैं।",
+      "इन पवित्र अवशेषों को वैश्विक श्रद्धा आकर्षित करने के लिए पहले रूस, सिंगापुर, थाईलैंड और श्रीलंका जैसे देशों में प्रदर्शित किया जा चुका है।"
+    ],
+    "mcq_question_en": "On the occasion of which festival is the historic public exposition of the Piprahwa relics scheduled to begin in Leh in 2026?",
+    "mcq_options_en": [
+      "Buddha Purnima 2026",
+      "Mahashivaratri 2026",
+      "Diwali 2026",
+      "Vesak International 2026"
+    ],
+    "mcq_question_hi": "वर्ष 2026 में लेह में पिप्रहवा अवशेषों की ऐतिहासिक सार्वजनिक प्रदर्शनी किस त्यौहार के अवसर पर शुरू होने वाली है?",
+    "mcq_options_hi": [
+      "बुद्ध पूर्णिमा 2026",
+      "महाशिवरात्रि 2026",
+      "दीवाली 2026",
+      "वैशाख इंटरनेशनल 2026"
+    ],
+    "mcq_answer": "Buddha Purnima 2026",
+    "id": "d183643f2b4f685d",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "बुद्ध पूर्णिमा 2026"
+  },
+  {
+    "title_en": "NSO 80th Round Survey Highlights Surge in India's Health-Seeking Actions",
+    "title_hi": "एनएसओ के 80वें दौर के सर्वेक्षण में भारत में स्वास्थ्य तलाशने के व्यवहार में भारी वृद्धि",
+    "category": "National",
+    "summary_en": [
+      "The National Statistical Office shared data from its 80th round health survey, showing a significant increase in healthcare-seeking actions across the nation.",
+      "Ailment reporting grew from 6.8 percent to 12.2 percent in rural areas and from 9.1 percent to 14.9 percent in urban regions.",
+      "Health insurance coverage jumped from 12.9 percent to 45.5 percent in villages and from 8.9 percent to 31.8 percent in cities, largely aided by initiatives like the Ayushman Bharat PM-JAY.",
+      "Institutional deliveries reached 95.6 percent in rural zones and 97.8 percent in urban zones.",
+      "Public outpatient department usage in rural locations rose from 28 percent in 2014 to 35 percent in 2025."
+    ],
+    "summary_hi": [
+      "राष्ट्रीय सांख्यिकी कार्यालय ने अपने 80वें दौर के स्वास्थ्य सर्वेक्षण के आंकड़े जारी किए, जिसमें देश भर में चिकित्सा सहायता लेने की प्रवृत्ति में उल्लेखनीय वृद्धि दिखाई गई है।",
+      "बीमारी की सूचना ग्रामीण क्षेत्रों में 6.8 प्रतिशत से बढ़कर 12.2 प्रतिशत और शहरी क्षेत्रों में 9.1 प्रतिशत से बढ़कर 14.9 प्रतिशत हो गई।",
+      "आयुष्मान भारत पीएम-जेएवाई जैसी पहलों की मदद से स्वास्थ्य बीमा कवरेज गांवों में 12.9 प्रतिशत से बढ़कर 45.5 प्रतिशत और शहरों में 8.9 प्रतिशत से बढ़कर 31.8 प्रतिशत हो गया।",
+      "ग्रामीण क्षेत्रों में संस्थागत प्रसव 95.6 प्रतिशत और शहरी क्षेत्रों में 97.8 प्रतिशत तक पहुंच गए।",
+      "ग्रामीण स्थानों पर सार्वजनिक बाह्य रोगी विभाग का उपयोग 2014 के 28 प्रतिशत से बढ़कर 2025 में 35 प्रतिशत हो गया।"
+    ],
+    "mcq_question_en": "According to the NSO 80th round health survey, what was the rural health insurance coverage percentage?",
+    "mcq_options_en": [
+      "12.9%",
+      "45.5%",
+      "31.8%",
+      "95.6%"
+    ],
+    "mcq_question_hi": "एनएसओ के 80वें दौर के स्वास्थ्य सर्वेक्षण के अनुसार, ग्रामीण स्वास्थ्य बीमा कवरेज प्रतिशत क्या था?",
+    "mcq_options_hi": [
+      "12.9%",
+      "45.5%",
+      "31.8%",
+      "95.6%"
+    ],
+    "mcq_answer": "45.5%",
+    "id": "9669d75eda31a529",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "45.5%"
+  },
+  {
+    "title_en": "Ministry of Panchayati Raj Releases Panchayat Advancement Index 2.0 Report",
+    "title_hi": "पंचायती राज मंत्रालय ने पंचायत एडवांसमेंट इंडेक्स 2.0 रिपोर्ट जारी की",
+    "category": "National",
+    "summary_en": [
+      "The Ministry of Panchayati Raj launched the Panchayat Advancement Index 2.0 Report for the year 2023-24 on National Panchayati Raj Day.",
+      "This framework evaluates over 2.5 lakh Gram Panchayats and Traditional Local Bodies across 150 indicators and 230 data points spanning nine thematic areas.",
+      "Participation reached 97.30% with 2,59,867 Panchayats taking part across 33 States and Union Territories, while West Bengal stayed out.",
+      "Tripura emerged as the top-performing state with nearly 80% of its participating Panchayats attaining the Front Runner grade."
+    ],
+    "summary_hi": [
+      "पंचायती राज मंत्रालय ने राष्ट्रीय पंचायती राज दिवस पर वर्ष 2023-24 के लिए पंचायत एडवांसमेंट इंडेक्स 2.0 रिपोर्ट लॉन्च की।",
+      "यह ढांचा नौ विषयगत क्षेत्रों में 150 संकेतकों और 230 डेटा बिंदुओं पर ढाई लाख से अधिक ग्राम पंचायतों और पारंपरिक स्थानीय निकायों का मूल्यांकन करता है।",
+      "33 राज्यों और केंद्र शासित प्रदेशों में 2,59,867 पंचायतों की भागीदारी के साथ इसमें 97.30% हिस्सेदारी दर्ज की गई, जबकि पश्चिम बंगाल शामिल नहीं हुआ।",
+      "त्रिपुरा शीर्ष प्रदर्शन करने वाला राज्य बनकर उभरा जहां इसकी लगभग 80% भाग लेने वाली पंचायतों ने फ्रंट रनर ग्रेड हासिल किया।"
+    ],
+    "mcq_question_en": "Which state emerged as the top performer in the Panchayat Advancement Index 2.0 Report?",
+    "mcq_options_en": [
+      "Uttar Pradesh",
+      "Tripura",
+      "Bihar",
+      "West Bengal"
+    ],
+    "mcq_question_hi": "पंचायत एडवांसमेंट इंडेक्स 2.0 रिपोर्ट में कौन सा राज्य शीर्ष प्रदर्शन करने वाला राज्य बनकर उभरा?",
+    "mcq_options_hi": [
+      "उत्तर प्रदेश",
+      "त्रिपुरा",
+      "बिहार",
+      "पश्चिम बंगाल"
+    ],
+    "mcq_answer": "Tripura",
+    "id": "225fe4bb2f8e2f0c",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "त्रिपुरा"
+  },
+  {
+    "title_en": "MoSPI Launches Women and Men in India 2025 Report in Bhubaneswar",
+    "title_hi": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय ने भुवनेश्वर में भारत में महिलाएं और पुरुष 2025 रिपोर्ट जारी की",
+    "category": "National",
+    "summary_en": [
+      "The 27th volume of Women and Men in India 2025 was unveiled in Bhubaneswar by the Ministry of Statistics and Programme Implementation.",
+      "The sex ratio at birth improved from 904 during 2017-19 to 917 for the 2021-23 period.",
+      "Gender parity has been successfully attained across every level of school education, spanning from Primary to Higher Secondary.",
+      "The Gross Enrolment Ratio for females in higher education climbed from 28.5 to 30.2 between 2022 and 2023.",
+      "Participation for rural women in the labour force grew markedly from 37.5% to 45.9% between 2022 and 2025.",
+      "Female managerial positions experienced a 102.54% surge between 2017 and 2025, exceeding the 73.80% rise recorded for men.",
+      "A persistent 14.4 percentage point literacy gap continues to exist between males and females aged 7 and above."
+    ],
+    "summary_hi": [
+      "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय द्वारा भुवनेश्वर में भारत में महिलाएं और पुरुष 2025 का 27वां संस्करण जारी किया गया।",
+      "जन्म के समय लिंग अनुपात 2017-19 के 904 से बढ़कर 2021-23 में 917 हो गया।",
+      "प्राथमिक से लेकर उच्च माध्यमिक तक स्कूली शिक्षा के सभी स्तरों पर लैंगिक समानता हासिल कर ली गई है।",
+      "उच्च शिक्षा में महिलाओं का सकल नामांकन अनुपात 2021-22 और 2022-23 के बीच 28.5 से बढ़कर 30.2 हो गया।",
+      "ग्रामीण महिलाओं की श्रम बल भागीदारी 2022 से 2025 के बीच 37.5% से काफी बढ़कर 45.9% हो गई।",
+      "2017 से 2025 के बीच प्रबंधकीय भूमिकाओं में महिलाओं की संख्या में 102.54% की वृद्धि हुई, जो पुरुषों की 73.80% वृद्धि से अधिक है।",
+      "7 वर्ष और उससे अधिक आयु के पुरुषों और महिलाओं के बीच अभी भी 14.4 प्रतिशत अंकों का साक्षरता अंतर बना हुआ है।"
+    ],
+    "mcq_question_en": "What was the Gross Enrolment Ratio for females in higher education during the 2022-23 period according to the report?",
+    "mcq_options_en": [
+      "28.5",
+      "30.2",
+      "37.5",
+      "45.9"
+    ],
+    "mcq_question_hi": "रिपोर्ट के अनुसार 2022-23 की अवधि के दौरान उच्च शिक्षा में महिलाओं के लिए सकल नामांकन अनुपात क्या था?",
+    "mcq_options_hi": [
+      "28.5",
+      "30.2",
+      "37.5",
+      "45.9"
+    ],
+    "mcq_answer": "30.2",
+    "id": "5432fd8693114744",
+    "date": "2026-04",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "अप्रैल 2026",
+    "mcq_answer_hi": "30.2"
   },
   {
     "title_en": "Meningococcal Infection Advisory in Meghalaya",

@@ -1,29 +1,142 @@
 [
     {
 "phy_title" :[
-" प्रकाश :परावर्तन तथा अपवर्तन"
+  "मात्रक एवं मापन",
+  "गति",
+  "बल एवं गति के नियम",
+  "कार्य, ऊर्जा एवं शक्ति",
+  "गुरुत्वाकर्षण",
+  "घर्षण",
+  "घूर्णन गति",
+  "ठोस एवं तरल पदार्थों के गुण",
+  "ऊष्मा एवं तापमान",
+  "ऊष्मागतिकी",
+  "दोलन एवं तरंगें",
+  "ध्वनि",
+  "प्रकाश",
+  "स्थिर वैद्युतिकी",
+  "विद्युत धारा",
+  "चुंबकत्व",
+  "विद्युत चुंबकीय प्रेरण",
+  "प्रत्यावर्ती धारा",
+  "विद्युत चुंबकीय तरंगें",
+  "विकिरण एवं पदार्थ की द्वैत प्रकृति",
+  "परमाणु एवं नाभिक",
+  "अर्धचालक एवं इलेक्ट्रॉनिक्स"
 ],
-"phy_content" :[[{"type":"","data":""}]
+"phy_content_link" :[
 ],
 "phy_massageLink":["https://ismilesheikh.github.io/GK_OBJECTIVE/apps/massage1.json"],
 "phy_link": [
-"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/physics/phy1.json"]
+"ncert/physics/phy1.json",
+"ncert/physics/phy2.json",
+"ncert/physics/phy3.json",
+"ncert/physics/phy4.json",
+"ncert/physics/phy5.json",
+"ncert/physics/phy6.json",
+"ncert/physics/phy7.json",
+"ncert/physics/phy8.json",
+"ncert/physics/phy9.json",
+"ncert/physics/phy10.json",
+"ncert/physics/phy11.json",
+"ncert/physics/phy12.json",
+"ncert/physics/phy13.json",
+"ncert/physics/phy14.json",
+"ncert/physics/phy15.json",
+"ncert/physics/phy16.json",
+"ncert/physics/phy17.json",
+"ncert/physics/phy18.json",
+"ncert/physics/phy19.json",
+"ncert/physics/phy20.json",
+"ncert/physics/phy21.json",
+"ncert/physics/phy22.json"
+]
 ,
 
-"che_title":["अम्ल क्षार एव लवण"," धातु एव अधातु"],
-"che_content" :[
-    [{"type":"","data":""}],[]
+"che_title":[
+  "पदार्थ एवं उसकी अवस्थाएँ",
+  "परमाणु एवं अणु",
+  "परमाणु संरचना",
+  "आवर्त सारणी",
+  "रासायनिक बंधन",
+  "रासायनिक अभिक्रियाएँ",
+  "अम्ल, क्षार एवं लवण",
+  "धातु एवं अधातु",
+  "ऊष्मागतिकी",
+  "रासायनिक साम्य",
+  "ऑक्सीकरण एवं अपचयन",
+  "विलयन",
+  "वैद्युत रसायन",
+  "रासायनिक बलगतिकी",
+  "कार्बन एवं उसके यौगिक",
+  "कार्बनिक रसायन",
+  "हाइड्रोकार्बन",
+  "उपसहसंयोजन यौगिक"
 ],
+"che_content_link" :[
+],
+
 "che_massageLink":["https://ismilesheikh.github.io/GK_OBJECTIVE/apps/massage1.json",""],
+
 "che_link":["https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che1.json",
-"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che2.json"],
-
-"bio_title":["नियंत्रण एंव समन्वय"],
-"bio_content" :[[{"type":"","data":""}]
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che2.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che3.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che4.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che5.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che6.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che7.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che8.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che9.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che10.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che11.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che12.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che13.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che14.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che15.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che16.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che17.json",
+"https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/chemistry/che18.json"
 ],
+
+"bio_title":[
+  "जीव जगत एवं वर्गीकरण",
+  "कोशिका एवं कोशिकांग",
+  "ऊतक",
+  "जैव अणु",
+  "पादप आकारिकी एवं शारीरिकी",
+  "प्रकाश संश्लेषण",
+  "श्वसन एवं पाचन",
+  "रक्त एवं परिसंचरण",
+  "उत्सर्जन",
+  "तंत्रिका तंत्र",
+  "हार्मोन एवं अंतःस्रावी ग्रंथियाँ",
+  "प्रजनन",
+  "आनुवंशिकी",
+  "जैव विकास",
+  "मानव स्वास्थ्य एवं रोग",
+  "जैव प्रौद्योगिकी",
+  "पारिस्थितिकी एवं जैव विविधता"
+],
+"bio_content_link" :[],
+
 "bio_massageLink":["https://ismilesheikh.github.io/GK_OBJECTIVE/apps/massage1.json"],
-"bio_link":["https://ismilesheikh.github.io/GK_OBJECTIVE/apps/science/ncert/biology/bio1.json"]
-
-}
-
+"bio_link":["ncert/biology/bio1.json",
+"ncert/biology/bio2.json",
+"ncert/biology/bio3.json",
+"ncert/biology/bio4.json",
+"ncert/biology/bio5.json",
+"ncert/biology/bio6.json",
+"ncert/biology/bio7.json",
+"ncert/biology/bio8.json",
+"ncert/biology/bio9.json",
+"ncert/biology/bio10.json",
+"ncert/biology/bio11.json",
+"ncert/biology/bio12.json",
+"ncert/biology/bio13.json",
+"ncert/biology/bio14.json",
+"ncert/biology/bio15.json",
+"ncert/biology/bio16.json",
+"ncert/biology/bio17.json"
 ]
+
+}]

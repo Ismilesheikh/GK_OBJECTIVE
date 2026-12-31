@@ -1,7 +1,23 @@
 {
-  "updated": "30 Dec 2026, 11:23",
-  "updated_hi": "30 दिसंबर 2026, 11:23",
+  "updated": "31 Dec 2026, 12:04",
+  "updated_hi": "31 दिसंबर 2026, 12:04",
   "daily": [
+    {
+      "title": "31 December 2026",
+      "title_hi": "31 दिसंबर 2026",
+      "preview_hi": "भारतीय तटरक्षक बल के लिए पहले दो गश्ती जहाजों का जलावतरण",
+      "count": 6,
+      "preview": "Launch of First Two Fast Patrol Vessels for Indian Coast Guard",
+      "link": "bundles/daily/2026-12-31.json"
+    },
+    {
+      "title": "30 December 2026",
+      "title_hi": "30 दिसंबर 2026",
+      "preview_hi": "हैदरपुर आर्द्रभूमि में बैकाल टील की उपस्थिति",
+      "count": 26,
+      "preview": "Baikal Teal Sighting at Haiderpur Wetland",
+      "link": "bundles/daily/2026-12-30.json"
+    },
     {
       "title": "29 December 2026",
       "title_hi": "29 दिसंबर 2026",
@@ -55,9 +71,9 @@
     {
       "title": "December 2026",
       "title_hi": "दिसंबर 2026",
-      "preview_hi": "आरबीआई का सचेत पोर्टल और जमा विनियमन",
-      "count": 138,
-      "preview": "RBI SACHET Portal and Deposit Regulation",
+      "preview_hi": "भारतीय तटरक्षक बल के लिए पहले दो गश्ती जहाजों का जलावतरण",
+      "count": 170,
+      "preview": "Launch of First Two Fast Patrol Vessels for Indian Coast Guard",
       "link": "bundles/monthly/2026-12.json"
     },
     {
@@ -75,6 +91,14 @@
       "count": 21,
       "preview": "Historical Overview of the Buddhist Monuments at Sanchi",
       "link": "bundles/monthly/2026-10.json"
+    },
+    {
+      "title": "May 2026",
+      "title_hi": "मई 2026",
+      "preview_hi": "पंचायत एडवांसमेंट इंडेक्स 2.0 जारी किया गया",
+      "count": 53,
+      "preview": "Panchayat Advancement Index 2.0 Released",
+      "link": "bundles/monthly/2026-05.json"
     },
     {
       "title": "April 2026",
@@ -137,9 +161,9 @@
     {
       "title": "2026",
       "title_hi": "2026",
-      "preview_hi": "आरबीआई का सचेत पोर्टल और जमा विनियमन",
-      "count": 383,
-      "preview": "RBI SACHET Portal and Deposit Regulation",
+      "preview_hi": "भारतीय तटरक्षक बल के लिए पहले दो गश्ती जहाजों का जलावतरण",
+      "count": 468,
+      "preview": "Launch of First Two Fast Patrol Vessels for Indian Coast Guard",
       "link": "bundles/yearly/2026.json"
     },
     {

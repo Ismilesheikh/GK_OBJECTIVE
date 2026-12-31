@@ -3,6 +3,26 @@
   "title_hi": "करेंट अफेयर्स",
   "items": [
     {
+      "title": "31 December 2026",
+      "title_hi": "31 दिसंबर 2026",
+      "type": "daily",
+      "date": "2026-12-31",
+      "count": 6,
+      "preview": "Launch of First Two Fast Patrol Vessels for Indian Coast Guard",
+      "preview_hi": "भारतीय तटरक्षक बल के लिए पहले दो गश्ती जहाजों का जलावतरण",
+      "link": "2026/12/31-12-2026.json"
+    },
+    {
+      "title": "30 December 2026",
+      "title_hi": "30 दिसंबर 2026",
+      "type": "daily",
+      "date": "2026-12-30",
+      "count": 26,
+      "preview": "Baikal Teal Sighting at Haiderpur Wetland",
+      "preview_hi": "हैदरपुर आर्द्रभूमि में बैकाल टील की उपस्थिति",
+      "link": "2026/12/30-12-2026.json"
+    },
+    {
       "title": "29 December 2026",
       "title_hi": "29 दिसंबर 2026",
       "type": "daily",
@@ -91,6 +111,16 @@
       "preview": "Historical Overview of the Buddhist Monuments at Sanchi",
       "preview_hi": "सांची के बौद्ध स्मारकों का ऐतिहासिक विवरण",
       "link": "2026/10-2026.json"
+    },
+    {
+      "title": "May 2026",
+      "title_hi": "मई 2026",
+      "type": "monthly",
+      "date": "2026-05",
+      "count": 53,
+      "preview": "Panchayat Advancement Index 2.0 Released",
+      "preview_hi": "पंचायत एडवांसमेंट इंडेक्स 2.0 जारी किया गया",
+      "link": "2026/05-2026.json"
     },
     {
       "title": "April 2026",

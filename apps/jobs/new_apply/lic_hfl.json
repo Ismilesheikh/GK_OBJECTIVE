@@ -1,0 +1,188 @@
+[
+  {
+    "type": "heading",
+    "heading": "LIC HFL Junior Assistant Recruitment 2027\nएलआईसी एचएफएल जूनियर असिस्टेंट भर्ती 2027",
+    "left": "16 Posts\n16 पद",
+    "right": "Updated 30 Dec\nअपडेट 30 दिस"
+  },
+  {
+    "type": "banner",
+    "title": "Apply Before 04/01/2027 (Extended)\n04/01/2027 तक आवेदन करें (विस्तारित)",
+    "subtitle": "Zero Application Fee • Verify on LIC HFL Site\nशून्य आवेदन शुल्क • एलआईसी एचएफएल साइट पर जांचें",
+    "color": "#6C5CE7",
+    "height": 140,
+    "url": "https://www.lichousing.com/"
+  },
+  {
+    "type": "stats",
+    "items": [
+      {
+        "value": "16",
+        "label": "Vacancies\nरिक्तियां",
+        "color": "#6C5CE7"
+      },
+      {
+        "value": "21-30",
+        "label": "Age (01/12/2026)\nआयु सीमा",
+        "color": "#00B894"
+      },
+      {
+        "value": "₹0",
+        "label": "Fee\nशुल्क",
+        "color": "#E17055"
+      }
+    ]
+  },
+  {
+    "type": "chips",
+    "items": [
+      "Grad 55%\nस्नातक 55%",
+      "Fee ₹0\nशुल्क ₹0",
+      "Last Date 04/01\nअंतिम तिथि 04/01",
+      "LIC HFL Site\nआधिकारिक साइट"
+    ],
+    "urls": [
+      "",
+      "",
+      "",
+      "https://www.lichousing.com/"
+    ]
+  },
+  {
+    "type": "note",
+    "style": "warning",
+    "title": "Date Discrepancy Note\nतिथि अंतर सूचना",
+    "data": "Listing shows last date 04/01/2027 (Extended) in dates, but 10/01/2027 in how-to-apply text; confirm official notice.\nसूची में अंतिम तिथि 04/01/2027 (विस्तारित) व निर्देश में 10/01/2027 दर्ज है; आधिकारिक सूचना जांचें।"
+  },
+  {
+    "type": "table",
+    "title": "Important Dates\nमहत्वपूर्ण तिथियां",
+    "headers": [
+      "Event\nइवेंट",
+      "Date / Status\nतिथि / स्थिति"
+    ],
+    "rows": [
+      [
+        "Application Begin\nआवेदन शुरू",
+        "26/12/2026"
+      ],
+      [
+        "Last Date (Extended)\nअंतिम तिथि (विस्तारित)",
+        "04/01/2027\n(Check 10/01/2027 note)"
+      ],
+      [
+        "Exam Date\nपरीक्षा तिथि",
+        "As Per Schedule\nनिर्धारित कार्यक्रम के अनुसार"
+      ],
+      [
+        "Admit Card\nप्रवेश पत्र",
+        "Before Exam\nपरीक्षा से पहले"
+      ],
+      [
+        "Result Date\nपरिणाम तिथि",
+        "As Per Schedule\nनिर्धारित कार्यक्रम के अनुसार"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Application Fee\nआवेदन शुल्क",
+    "headers": [
+      "Category\nवर्ग",
+      "Fee\nशुल्क"
+    ],
+    "rows": [
+      [
+        "Gen / OBC / EWS /\nSC / ST / PH\nसामान्य / आरक्षित",
+        "₹0\nकोई शुल्क नहीं"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Eligibility & Age\nपात्रता व आयु सीमा",
+    "headers": [
+      "Criteria\nमापदंड",
+      "Requirement\nआवश्यकता"
+    ],
+    "rows": [
+      [
+        "Education\nशैक्षणिक योग्यता",
+        "Bachelor Degree in Any\nStream with 55% Marks\n55% अंकों के साथ स्नातक"
+      ],
+      [
+        "Age (01/12/2026)\nआयु सीमा",
+        "21–30 Years\n(Relaxation extra per rules)\n21–30 वर्ष"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "State-Wise Vacancy\nराज्यवार रिक्तियां",
+    "headers": [
+      "State / City\nराज्य / शहर",
+      "Posts\nपद"
+    ],
+    "rows": [
+      ["Andhra Pradesh – Rajahmundry", "01"],
+      ["Haryana – Sirsa", "01"],
+      ["Karnataka – Tumakuru", "01"],
+      ["Maharashtra – Amravati", "01"],
+      [
+        "Maharashtra – Pune\n(Pimpri Chinchwad)",
+        "03"
+      ],
+      ["Rajasthan – Jaipur", "01"],
+      ["Uttar Pradesh – Gorakhpur", "01"],
+      ["Uttar Pradesh – Jhansi", "01"],
+      ["Uttar Pradesh – Mathura", "01"],
+      ["Uttarakhand – Haldwani", "01"],
+      ["Uttarakhand – Haridwar", "01"],
+      [
+        "Uttarakhand – Udham\nSingh Nagar",
+        "01"
+      ],
+      [
+        "West Bengal – Kolkata\n(Howrah, Chinsurah)",
+        "01"
+      ],
+      ["Tamil Nadu – Madurai", "01"]
+    ]
+  },
+  {
+    "type": "bullets",
+    "title": "How to Apply\nआवेदन कैसे करें",
+    "items": [
+      "Read official LIC HFL notification & check eligibility\nआधिकारिक एलआईसी एचएफएल सूचना व पात्रता जांचें",
+      "Prepare ID, address & scanned photo, sign, thumb, proofs\nपहचान, पता व फोटो, हस्ताक्षर, अंगूठा, प्रमाण पत्र तैयार रखें",
+      "Preview form, submit (₹0 fee) & print final copy\nप्रीव्यू देखें, फॉर्म जमा करें व अंतिम प्रिंट रखें"
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Some Useful Important Links\nकुछ उपयोगी महत्वपूर्ण लिंक",
+    "headers": [
+      "Link\nलिंक",
+      "Status / Action\nस्थिति / लिंक"
+    ],
+    "rows": [
+      [
+        "Apply Online\nऑनलाइन आवेदन",
+        "Check LIC HFL Portal\nएलआईसी एचएफएल पोर्टल देखें"
+      ],
+      [
+        "Last Date Extended Notice\nअंतिम तिथि विस्तार नोटिस",
+        "Check LIC HFL Portal\nएलआईसी एचएफएल पोर्टल देखें"
+      ],
+      [
+        "Download Notification\nअधिसूचना डाउनलोड करें",
+        "Check LIC HFL Portal\nएलआईसी एचएफएल पोर्टल देखें"
+      ]
+    ]
+  },
+  {
+    "type": "button",
+    "label": "LIC HFL Official Website\nएलआईसी एचएफएल आधिकारिक वेबसाइट",
+    "url": "https://www.lichousing.com/"
+  }
+]

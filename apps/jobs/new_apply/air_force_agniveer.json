@@ -164,7 +164,7 @@
     "rows": [
       [
         "Apply Online\nऑनलाइन आवेदन",
-        "Activates 12/01/2027\n12/01/2027 को सक्रिय होगा\nhttps://agnipathvayu.cdac.in/"
+        {"text":"Activates 12/01/2027\n12/01/2027 को सक्रिय होगा"","url":"https://agnipathvayu.cdac.in"}
       ],
       [
         "Download Notification\nअधिसूचना डाउनलोड करें",

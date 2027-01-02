@@ -1,0 +1,198 @@
+[
+  {
+    "type": "heading",
+    "heading": "RRB Isolated Categories City Slip 2027\nआरआरबी आइसोलेटेड कैटेगरी सिटी स्लिप 2027",
+    "left": "CEN 09/2026\nसीईएन 09/2026",
+    "right": "City Slip Out\nसिटी स्लिप जारी"
+  },
+  {
+    "type": "banner",
+    "title": "Exam City Intimation Released\nपरीक्षा शहर सूचना जारी",
+    "subtitle": "CBT: 11–12 Jan 2027 • Verify on RRB Portal\nसीबीटी: 11–12 जन 2027 • आरआरबी पोर्टल पर जांचें",
+    "color": "#6C5CE7",
+    "height": 140,
+    "url": "https://www.rrbapply.gov.in/"
+  },
+  {
+    "type": "stats",
+    "items": [
+      {
+        "value": "191",
+        "label": "Vacancies\nरिक्तियां",
+        "color": "#6C5CE7"
+      },
+      {
+        "value": "11–12 Jan",
+        "label": "Exam Dates\nपरीक्षा तिथियां",
+        "color": "#00B894"
+      },
+      {
+        "value": "₹500/₹250",
+        "label": "Fee\nशुल्क",
+        "color": "#E17055"
+      }
+    ]
+  },
+  {
+    "type": "chips",
+    "items": [
+      "18–40 Yrs\n18–40 वर्ष",
+      "CBT + DV\nसीबीटी + डीवी",
+      "Admit ~4 Days Prior\nप्रवेश पत्र पहले",
+      "RRB Apply\nआधिकारिक पोर्टल"
+    ],
+    "urls": [
+      "",
+      "",
+      "",
+      "https://www.rrbapply.gov.in/"
+    ]
+  },
+  {
+    "type": "note",
+    "style": "info",
+    "title": "City Slip vs Admit Card\nसिटी स्लिप व प्रवेश पत्र",
+    "data": "City intimation slip (out 02 Jan 2027) only shows exam city/date; download E-Call Letter separately ~4 days before CBT.\nसिटी स्लिप (02 जन 2027) केवल शहर/तिथि दिखाती है; एडमिट कार्ड परीक्षा से ~4 दिन पहले डाउनलोड करें।"
+  },
+  {
+    "type": "table",
+    "title": "Important Dates\nमहत्वपूर्ण तिथियां",
+    "headers": [
+      "Event\nइवेंट",
+      "Date / Status\nतिथि / स्थिति"
+    ],
+    "rows": [
+      [
+        "Apply Start Date\nआवेदन प्रारंभ",
+        "05 Nov 2026"
+      ],
+      [
+        "Apply Last Date\nअंतिम तिथि",
+        "04 Dec 2026"
+      ],
+      [
+        "Fee Payment Last Date\nशुल्क भुगतान अंतिम तिथि",
+        "06 Dec 2026"
+      ],
+      [
+        "Correction Window\nसुधार अवधि",
+        "07–16 Dec 2026"
+      ],
+      [
+        "Exam City Details\nपरीक्षा शहर विवरण",
+        "02 Jan 2027 (Out)\n02 जन 2027 (जारी)"
+      ],
+      [
+        "CBT Exam Dates\nसीबीटी परीक्षा तिथियां",
+        "11–12 Jan 2027\n(Tentative / संभावित)"
+      ],
+      [
+        "Admit Card\nप्रवेश पत्र",
+        "Before Exam\nपरीक्षा से पहले"
+      ],
+      [
+        "Result Date\nपरिणाम तिथि",
+        "Updated Soon\nजल्द अपडेट"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Application Fee & Refund\nआवेदन शुल्क व वापसी",
+    "headers": [
+      "Category\nवर्ग",
+      "Fee / CBT Refund\nशुल्क / सीबीटी वापसी"
+    ],
+    "rows": [
+      [
+        "Gen / OBC / EWS\nसामान्य / ओबीसी / ईडब्ल्यूएस",
+        "₹500\nRefund: ₹400\nवापसी: ₹400"
+      ],
+      [
+        "SC / ST / EBC\n/ All Female\nआरक्षित / महिला",
+        "₹250\nRefund: ₹250\nवापसी: ₹250"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Eligibility & Age\nपात्रता व आयु सीमा",
+    "headers": [
+      "Criteria\nमापदंड",
+      "Requirement\nआवश्यकता"
+    ],
+    "rows": [
+      [
+        "Education\nशैक्षणिक योग्यता",
+        "Bachelor Degree in Any\nStream (Recognized Univ.)\nकिसी भी विषय में स्नातक"
+      ],
+      [
+        "Age (01/01/2027)\nआयु सीमा",
+        "Min: 18 Years\nMax: 30–40 Years\n(As per post/rules)"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Vacancy & Selection\nरिक्तियां व चयन",
+    "headers": [
+      "Particular\nविवरण",
+      "Details\nजानकारी"
+    ],
+    "rows": [
+      [
+        "Total Posts\nकुल पद",
+        "191 Posts (CEN 09/2026)\n191 पद"
+      ],
+      [
+        "Selection Stages\nचयन चरण",
+        "CBT (Translation Test if\napplicable), DV & Medical\nसीबीटी, डीवी व मेडिकल"
+      ]
+    ]
+  },
+  {
+    "type": "bullets",
+    "title": "How to Check City Slip\nसिटी स्लिप कैसे देखें",
+    "items": [
+      "Open RRB portal & select CEN 09/2026 City Intimation link\nआरआरबी पोर्टल खोलें व सीईएन 09/2026 सिटी लिंक चुनें",
+      "Login with Registration/Enrollment No. & DOB/Captcha\nरजिस्ट्रेशन/एनरोलमेंट नंबर, जन्मतिथि व कैप्चा से लॉगिन करें",
+      "Download & save slip; carry valid photo ID on exam day\nस्लिप सेव करें; परीक्षा में मूल फोटो आईडी साथ रखें"
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Some Useful Important Links\nकुछ उपयोगी महत्वपूर्ण लिंक",
+    "headers": [
+      "Link\nलिंक",
+      "Status / Action\nस्थिति / लिंक"
+    ],
+    "rows": [
+      [
+        "Download Exam City Details\nपरीक्षा शहर विवरण",
+        {
+          "text": "Click Here",
+          "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/104089/somdEQ5wx5sKaU9G6Z/login.html"
+        }
+      ],
+      [
+        "Check Exam City Notice\nसिटी सूचना नोटिस",
+        {
+          "text": "Click Here",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798880364491Notice_regarding_city_intimation_slip_&_helpdesk_link_for_CBT_for_CEN-06_2026_(English).pdf/examsDocuments"
+        }
+      ],
+      [
+        "Application Status\nआवेदन स्थिति",
+        {
+          "text": "Check Login\nलॉगिन जांचें",
+          "url": "https://www.rrbapply.gov.in/#/auth/landing"
+        }
+      ]
+    ]
+  },
+  {
+    "type": "button",
+    "label": "RRB Official Website\nआरआरबी आधिकारिक वेबसाइट",
+    "url": "https://rrb.indianrailways.gov.in/"
+  }
+]

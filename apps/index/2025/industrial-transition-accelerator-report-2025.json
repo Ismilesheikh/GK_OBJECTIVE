@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "376688c0e701f816",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "औद्योगिक संक्रमण त्वरक रिपोर्ट 2025",
+      "by": "आईटीए",
+      "first": "चीन",
+      "india": "3"
+    },
+    "key": "376688c0e701f816"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Industrial Transition Accelerator Report 2025",
+      "heading": "Industrial Transition Accelerator Report 2025\nऔद्योगिक संक्रमण त्वरक रिपोर्ट 2025",
       "right": "2025",
       "left": "ITA"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "ITA"
+          "Released by / जारीकर्ता",
+          "ITA\nआईटीए"
         ],
         [
-          "India’s rank",
+          "India’s rank / भारत की रैंक",
           "3"
         ],
         [
-          "1st rank",
-          "China"
+          "1st rank / प्रथम स्थान",
+          "China\nचीन"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe Industrial Transition Accelerator (ITA) Report 2025 assesses global progress in industrial decarbonisation. Released by the ITA coalition, it tracks clean energy industrial projects across heavy-emitting sectors like steel, cement, and chemicals. The report highlights countries leading the green industrial transition through low-cost renewable energy and substantial investments."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nऔद्योगिक संक्रमण त्वरक (आईटीए) रिपोर्ट 2025 औद्योगिक डीकार्बोनाइजेशन में वैश्विक प्रगति का आकलन करती है। आईटीए गठबंधन द्वारा जारी यह रिपोर्ट स्टील, सीमेंट और रसायन जैसे भारी उत्सर्जन वाले क्षेत्रों में स्वच्छ ऊर्जा औद्योगिक परियोजनाओं को ट्रैक करती है। रिपोर्ट उन देशों को उजागर करती है जो कम लागत वाली नवीकरणीय ऊर्जा और पर्याप्त निवेश के माध्यम से हरित औद्योगिक संक्रमण का नेतृत्व कर रहे हैं।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Tracks clean energy industrial projects in hard-to-abate sectors like steel, cement, and chemicals\n• Measures investments and progress in green industrialisation and low-carbon technologies\n• Evaluates the adoption of low-cost renewable energy for industrial decarbonisation globally"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• स्टील, सीमेंट और रसायनों जैसे कठिन क्षेत्रों में स्वच्छ ऊर्जा औद्योगिक परियोजनाओं को ट्रैक करता है\n• हरित औद्योगिकीकरण और कम कार्बन वाली तकनीकों में निवेश और प्रगति को मापता है\n• वैश्विक स्तर पर औद्योगिक डीकार्बोनाइजेशन के लिए कम लागत वाली नवीकरणीय ऊर्जा को अपनाने का मूल्यांकन करता है"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India ranks 3rd globally with 65 clean energy industrial projects\n• Projects span chemicals, steel, cement, aluminium, and aviation, focusing on green chemicals\n• Key leading states include Odisha, Gujarat, Andhra Pradesh, Karnataka, Maharashtra, Tamil Nadu, and Rajasthan\n• Low-cost renewable energy provides India with a competitive edge, attracting over USD 150 billion in investments"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• भारत 65 स्वच्छ ऊर्जा औद्योगिक परियोजनाओं के साथ वैश्विक स्तर पर तीसरे स्थान पर है\n• परियोजनाएं रसायन, स्टील, सीमेंट, एल्यूमीनियम और विमानन तक फैली हैं, जिसमें हरित रसायनों पर विशेष जोर है\n• प्रमुख अग्रणी राज्यों में ओडिशा, गुजरात, आंध्र प्रदेश, कर्नाटक, महाराष्ट्र, तमिलनाडु और राजस्थान शामिल हैं\n• कम लागत वाली नवीकरणीय ऊर्जा भारत को एक प्रतिस्पर्धी बढ़त देती है, जिससे 150 अरब अमेरिकी डॉलर से अधिक का निवेश आकर्षित हो सकता है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by the Industrial Transition Accelerator (ITA), a global coalition launched at COP28\n• China holds the 1st rank globally in clean energy industrial projects\n• The index emphasizes the importance of green chemicals and low-cost renewable energy in emerging economies"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• कॉपी28 में शुरू किए गए एक वैश्विक गठबंधन, इंडस्ट्रियल ट्रांजिशन एक्सीलेटर (आईटीए) द्वारा प्रकाशित\n• स्वच्छ ऊर्जा औद्योगिक परियोजनाओं में चीन वैश्विक स्तर पर पहले स्थान पर है\n• सूचकांक उभरती अर्थव्यवस्थाओं में हरित रसायनों और कम लागत वाली नवीकरणीय ऊर्जा के महत्व पर जोर देता है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nAccording to the Industrial Transition Accelerator (ITA) Report 2025, India holds which global rank for clean energy industrial projects?\n1) 1st\n2) 2nd\n3) 5th\n4) 3rd\n\nAnswer: 3rd"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nऔद्योगिक संक्रमण त्वरक (आईटीए) रिपोर्ट 2025 के अनुसार, स्वच्छ ऊर्जा औद्योगिक परियोजनाओं के लिए भारत का वैश्विक रैंक क्या है?\n1) पहला\n2) दूसरा\n3) पाँचवाँ\n4) तीसरा\n\nउत्तर: तीसरा"
     }
   ]
 }

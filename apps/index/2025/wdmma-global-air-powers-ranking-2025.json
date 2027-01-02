@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "a253926f2080b40e",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "डब्लूडीएमएमए ग्लोबल एयर पावर्स रैंकिंग 2025",
+      "by": "डब्लूडीएमएमए",
+      "first": "संयुक्त राज्य अमेरिका",
+      "india": "तीसरा"
+    },
+    "key": "a253926f2080b40e"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "WDMMA Global Air Powers Ranking 2025",
+      "heading": "WDMMA Global Air Powers Ranking 2025\nडब्लूडीएमएमए ग्लोबल एयर पावर्स रैंकिंग 2025",
       "right": "2025",
       "left": "WDMMA"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "WDMMA"
+          "Released by / जारीकर्ता",
+          "WDMMA\nडब्लूडीएमएमए"
         ],
         [
-          "India’s rank",
-          "3 (IAF)"
+          "India’s rank / भारत की रैंक",
+          "3 (IAF)\nतीसरा"
         ],
         [
-          "1st rank",
-          "USA"
+          "1st rank / प्रथम स्थान",
+          "USA\nसंयुक्त राज्य अमेरिका"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe World Directory of Modern Military Aircraft released the Global Air Powers Ranking 2025 in October 2025. It evaluates military air services worldwide based on comprehensive operational and modernization metrics. The Indian Air Force achieved the 3rd global rank, surpassing China for the first time. The United States secured the top position in this assessment."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nवल्र्ड डारेक्ट्री ऑफ मॉडर्न मिलिट्री एयरक्राफ्ट ने अक्टूबर 2025 में ग्लोबल एयर पावर्स रैंकिंग 2025 जारी की। यह सूचकांक व्यापक परिचालन और आधुनिकीकरण मैट्रिक्स के आधार पर दुनिया भर की सैन्य वायु सेवाओं का मूल्यांकन करता है। भारतीय वायुसेना ने पहली बार चीन को पीछे छोड़ते हुए वैश्विक स्तर पर तीसरा स्थान हासिल किया। इस मूल्यांकन में संयुक्त राज्य अमेरिका ने शीर्ष स्थान प्राप्त किया।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Evaluates overall fleet strength and modern aircraft inventory\n• Assesses technological edge and aircraft capabilities\n• Considers pilot training quality and operational readiness\n• Analyzes logistics support and indigenous defense manufacturing industry"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• समग्र बेड़े की ताकत और आधुनिक विमान इन्वेंट्री का मूल्यांकन करता है\n• तकनीकी बढ़त और विमान क्षमताओं का आकलन करता है\n• पायलट प्रशिक्षण गुणवत्ता और परिचालन readiness पर विचार करता है\n• लॉजिस्टिक समर्थन और स्वदेशी रक्षा निर्माण उद्योग का विश्लेषण करता है"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Indian Air Force ranked 3rd globally in the 2025 index\n• Surpassed China's People's Liberation Army Air Force for the first time\n• Achieved a TruVal Rating score of 69.4, reflecting strong modernization\n• Highlighted progress in self-reliance with platforms like Tejas LCA Mk1A"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• भारतीय वायुसेना ने 2025 की सूची में वैश्विक स्तर पर तीसरा स्थान प्राप्त किया\n• पहली बार चीन की पीपुल्स लिबरेशन आर्मी एयर फोर्स को पीछे छोड़ा\n• मजबूत आधुनिकीकरण को दर्शाते हुए 69.4 का ट्रूवल रेटिंग स्कोर हासिल किया\n• तेजस एलसीए एमके1ए जैसे प्लेटफार्मों के साथ आत्मनिर्भरता में प्रगति को उजागर किया"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• USAF retained the top rank globally in the 2025 air power index\n• Russian Air Force secured the 2nd position in the global ranking\n• The evaluation covered 103 countries and 129 distinct air services\n• IAF is now recognized as the most powerful air force in Asia"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• यूएसएएफ ने 2025 एयर पावर इंडेक्स में वैश्विक स्तर पर शीर्ष रैंक बरकरार रखी\n• रूसी वायु सेना ने वैश्विक रैंकिंग में दूसरा स्थान हासिल किया\n• मूल्यांकन में 103 देश और 129 अलग-अलग वायु सेवाएं शामिल थीं\n• भारतीय वायुसेना को अब एशिया में सबसे शक्तिशाली वायु सेना के रूप में मान्यता प्राप्त है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhat position did the Indian Air Force (IAF) secure in the 2025 WDMMA Global Air Powers Ranking?\n1) 1st\n2) 2nd\n3) 3rd\n4) 4th\n\nAnswer: 3rd"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\n2025 डब्लूडीएमएमए ग्लोबल एयर पावर्स रैंकिंग में भारतीय वायु सेना (IAF) ने कौन सा स्थान प्राप्त किया?\n1) पहला\n2) दूसरा\n3) तीसरा\n4) चौथा\n\nउत्तर: तीसरा"
     }
   ]
 }

@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "92d7c4c8b6b92001",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "वायु गुणवत्ता सूचकांक वैश्विक रैंकिंग 2025",
+      "by": "IQAir",
+      "first": "लाहौर, पाकिस्तान",
+      "india": "दिल्ली – 2"
+    },
+    "key": "92d7c4c8b6b92001"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Air Quality Index Global Ranking 2025",
+      "heading": "Air Quality Index Global Ranking 2025\nवायु गुणवत्ता सूचकांक वैश्विक रैंकिंग 2025",
       "right": "2025",
       "left": "IQAir"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
+          "Released by / जारीकर्ता",
           "IQAir"
         ],
         [
-          "India’s rank",
-          "Delhi – 2"
+          "India’s rank / भारत की रैंक",
+          "Delhi – 2\nदिल्ली – 2"
         ],
         [
-          "1st rank",
-          "Lahore, Pakistan"
+          "1st rank / प्रथम स्थान",
+          "Lahore, Pakistan\nलाहौर, पाकिस्तान"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe Air Quality Index Global Ranking 2025, published by the Switzerland-based organization IQAir, evaluates and ranks major cities worldwide based on real-time air pollution levels. This year's report highlights severe air quality deterioration in South Asia, posing significant health risks to millions of residents. The index serves as a crucial tool for policymakers and citizens to understand pollution severity and take immediate protective measures. It underscores the urgent need for transboundary cooperation and stricter emission controls to combat worsening smog crises."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nस्विट्जरलैंड स्थित संस्था IQAir द्वारा जारी वायु गुणवत्ता सूचकांक वैश्विक रैंकिंग 2025, वास्तविक समय के वायु प्रदूषण स्तर के आधार पर दुनिया भर के प्रमुख शहरों का मूल्यांकन और रैंकिंग करती है। इस वर्ष की रिपोर्ट दक्षिण एशिया में वायु गुणवत्ता की गंभीर गिरावट को उजागर करती है, जिससे लाखों निवासियों के लिए महत्वपूर्ण स्वास्थ्य जोखिम पैदा हो गए हैं। यह सूचकांक नीति निर्माताओं और नागरिकों के लिए प्रदूषण की गंभीरता को समझने और तत्काल सुरक्षात्मक उपाय करने के वास्ते एक महत्वपूर्ण उपकरण के रूप में कार्य करता है। यह बिगड़ते स्मॉग संकट से निपटने के लिए सीमा पार सहयोग और कड़े उत्सर्जन नियंत्रण की तत्काल आवश्यकता को रेखांकित करता है."
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Measures PM2.5 particulate matter concentration in real time\n• Calculates overall Air Quality Index (AQI) levels for cities\n• Provides city-wise comparative rankings globally\n• Categorizes pollution severity from moderate to hazardous"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• वास्तविक समय में PM2.5 कणों की सांद्रता को मापता है\n• शहरों के लिए समग्र वायु गुणवत्ता सूचकांक (AQI) स्तर की गणना करता है\n• वैश्विक स्तर पर शहर-वार तुलनात्मक रैंकिंग प्रदान करता है\n• प्रदूषण की गंभीरता को मध्यम से खतरनाक श्रेणी में वर्गीकृत करता है"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Delhi secured the 2nd rank globally in the air quality index\n• Kolkata was also listed among the top five most polluted cities\n• High concentration of pollutants poses severe respiratory and cardiac health risks in Indian cities"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• वायु गुणवत्ता सूचकांक में दिल्ली ने वैश्विक स्तर पर दूसरा स्थान हासिल किया\n• कोलकाता को भी शीर्ष पांच सबसे प्रदूषित शहरों में सूचीबद्ध किया गया\n• भारतीय शहरों में प्रदूषकों की उच्च सांद्रता से गंभीर श्वसन और हृदय संबंधी स्वास्थ्य जोखिम पैदा होते हैं"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Publisher: IQAir, a Switzerland-based air quality technology organization\n• Top Ranked City: Lahore, Pakistan, occupied the first rank in the 2025 index\n• Hazardous Category: AQI levels above 300 are classified as hazardous, affecting vulnerable populations severely\n• Major Contributors: Vehicular emissions, industrial pollution, and crop burning are primary drivers of poor air quality"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• प्रकाशनकर्ता: IQAir, स्विट्जरलैंड स्थित वायु गुणवत्ता प्रौद्योगिकी संगठन\n• शीर्ष स्थान प्राप्त शहर: 2025 के सूचकांक में लाहौर, पाकिस्तान ने पहला स्थान प्राप्त किया\n• खतरनाक श्रेणी: 300 से अधिक AQI स्तर को खतरनाक के रूप में वर्गीकृत किया जाता है, जो संवेदनशील आबादी को गंभीर रूप से प्रभावित करता है\n• प्रमुख कारक: वाहनों का धुआँ, औद्योगिक प्रदूषण और फसल जलाना खराब वायु गुणवत्ता के प्राथमिक चालक हैं"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nLahore’s Air Quality Index value of 349–424 falls under which category?\n1) Moderate\n2) Unhealthy\n3) Very Unhealthy\n4) Hazardous\n\nAnswer: Hazardous"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nलाहौर का वायु गुणवत्ता सूचकांक मान 349-424 किस श्रेणी के अंतर्गत आता है?\n1) मध्यम\n2) अस्वस्थ\n3) बहुत अस्वस्थ\n4) खतरनाक\n\nउत्तर: खतरनाक"
     }
   ]
 }

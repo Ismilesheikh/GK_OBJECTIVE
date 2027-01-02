@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "edb566f6f0c5909f",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "फोर्ब्स रियल-टाइम बिलियनेयर्स इंडेक्स 2025",
+      "by": "फोर्ब्स मीडिया एलएलसी",
+      "first": "एलोन मस्क",
+      "india": "लागू नहीं"
+    },
+    "key": "edb566f6f0c5909f"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Forbes Real‑Time Billionaires Index 2025",
+      "heading": "Forbes Real‑Time Billionaires Index 2025\nफोर्ब्स रियल-टाइम बिलियनेयर्स इंडेक्स 2025",
       "right": "2025",
       "left": "Forbes Media LLC"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Forbes Media LLC"
+          "Released by / जारीकर्ता",
+          "Forbes Media LLC\nफोर्ब्स मीडिया एलएलसी"
         ],
         [
-          "India’s rank",
-          "–"
+          "India’s rank / भारत की रैंक",
+          "\nलागू नहीं"
         ],
         [
-          "1st rank",
-          "Elon Musk"
+          "1st rank / प्रथम स्थान",
+          "Elon Musk\nएलोन मस्क"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe Forbes Real-Time Billionaires Index tracks the daily net worth fluctuations of the world's richest individuals. Published continuously by Forbes Media LLC, it provides dynamic updates based on changing stock prices and asset valuations. This index serves as a crucial benchmark for global wealth distribution and economic influence. It matters because it highlights shifting trends in global entrepreneurship and market dominance."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nफोर्ब्स रियल-टाइम बिलियनेयर्स इंडेक्स दुनिया के सबसे अमीर व्यक्तियों की कुल संपत्ति में होने वाले दैनिक उतार-चढ़ाव को ट्रैक करता है। फोर्ब्स मीडिया एलएलसी द्वारा लगातार प्रकाशित यह सूचकांक शेयर कीमतों और संपत्ति के मूल्यांकन के आधार पर गतिशील अपडेट प्रदान करता है। यह वैश्विक धन वितरण और आर्थिक प्रभाव के लिए एक महत्वपूर्ण मानक के रूप में कार्य करता है। यह इसलिए महत्वपूर्ण है क्योंकि यह वैश्विक उद्यमिता और बाजार के प्रभुत्व में बदलते रुझानों को उजागर करता है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Tracks daily net worth fluctuations of individuals\n• Evaluates publicly traded and private asset holdings\n• Monitors global wealth distribution and trends\n• Updates continuously based on market movements"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• व्यक्तियों की दैनिक कुल संपत्ति के उतार-चढ़ाव को ट्रैक करता है\n• सार्वजनिक रूप से कारोबार और निजी संपत्ति की होल्डिंग्स का मूल्यांकन करता है\n• वैश्विक धन वितरण और रुझानों की निगरानी करता है\n• बाजार की गतिविधियों के आधार पर लगातार अपडेट होता है"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India's specific rank is not provided in the reference\n• Indian billionaires regularly feature among the global elite\n• Domestic market growth influences top Indian fortunes"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• संदर्भ में भारत की विशिष्ट रैंक प्रदान नहीं की गई है\n• भारतीय अरबपति नियमित रूप से वैश्विक सूची में शामिल होते हैं\n• घरेलू बाजार की वृद्धि शीर्ष भारतीय संपत्तियों को प्रभावित करती है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by Forbes Media LLC\n• First rank is held by Elon Musk\n• Provides real-time tracking of billionaire wealth\n• Serves as an important benchmark for global economics"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• फोर्ब्स मीडिया एलएलसी द्वारा प्रकाशित\n• पहला स्थान एलोन मस्क के पास है\n• अरबपतियों की संपत्ति की वास्तविक समय ट्रैकिंग प्रदान करता है\n• वैश्विक अर्थशास्त्र के लिए एक महत्वपूर्ण मानक के रूप में कार्य करता है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWho holds the first rank in the Forbes Real-Time Billionaires Index 2025 based on the provided text?\n1) Jeff Bezos\n2) Elon Musk\n3) Bernard Arnault\n4) Mark Zuckerberg\n\nAnswer: Elon Musk"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nदिए गए पाठ के आधार पर फोर्ब्स रियल-टाइम बिलियनेयर्स इंडेक्स 2025 में पहला स्थान किसने प्राप्त किया है?\n1) जेफ बेजोस\n2) एलोन मस्क\n3) बर्नार्ड अरनॉल्ट\n4) मार्क जुकरबर्ग\n\nउत्तर: एलोन मस्क"
     }
   ]
 }

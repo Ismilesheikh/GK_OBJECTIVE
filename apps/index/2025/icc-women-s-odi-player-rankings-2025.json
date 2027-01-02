@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "35911b5182aca1b3",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "आईसीएसी महिला एकदिवसीय खिलाड़ी रैंकिंग 2025",
+      "by": "अंतर्राष्ट्रीय क्रिकेट परिषद (ICC)",
+      "first": "लौरा वोल्वार्ड्ट",
+      "india": "स्मृति मंधाना - दूसरा स्थान (बल्लेबाज), दीप्ति शर्मा - चौथा स्थान (ऑल-राउंडर)"
+    },
+    "key": "35911b5182aca1b3"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "ICC Women’s ODI Player Rankings 2025",
+      "heading": "ICC Women’s ODI Player Rankings 2025\nआईसीएसी महिला एकदिवसीय खिलाड़ी रैंकिंग 2025",
       "right": "2025",
       "left": "ICC"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "ICC"
+          "Released by / जारीकर्ता",
+          "ICC\nअंतर्राष्ट्रीय क्रिकेट परिषद (ICC)"
         ],
         [
-          "India’s rank",
-          "Smriti Mandhana – 2 (batter), Deepti Sharma – 4 (all‑rounder)"
+          "India’s rank / भारत की रैंक",
+          "Smriti Mandhana – 2 (batter), Deepti Sharma – 4 (all‑rounder)\nस्मृति मंधाना - दूसरा स्थान (बल्लेबाज), दीप्ति शर्मा - चौथा स्थान (ऑल-राउंडर)"
         ],
         [
-          "1st rank",
-          "Laura Wolvaardt"
+          "1st rank / प्रथम स्थान",
+          "Laura Wolvaardt\nलौरा वोल्वार्ड्ट"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe ICC Women’s ODI Player Rankings 2025, published by the International Cricket Council, evaluate the performance of women cricketers worldwide in batting, bowling, and all-rounder categories. These rankings help assess player consistency and team strength based on recent international matches and major tournaments. Released periodically after series, the rankings play a crucial role in highlighting top global talent."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nअंतर्राष्ट्रीय क्रिकेट परिषद द्वारा जारी आईसीएसी महिला एकदिवसीय खिलाड़ी रैंकिंग 2025, दुनिया भर की महिला क्रिकेटरों के बल्लेबाजी, गेंदबाजी और ऑल-राउंडर श्रेणियों के प्रदर्शन का मूल्यांकन करती है। ये रैंकिंग हालिया अंतरराष्ट्रीय मैचों और प्रमुख टूर्नामेंटों के आधार पर खिलाड़ियों की निरंतरता और टीम की ताकत का आकलन करने में मदद करती हैं। श्रृंखला के बाद समय-समय पर जारी होने वाली ये रैंकिंग शीर्ष वैश्विक प्रतिभाओं को उजागर करने में महत्वपूर्ण भूमिका निभाती हैं।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Evaluates batting performances including runs scored and centuries.\n• Assesses bowling contributions such as wickets taken and economy rates.\n• Measures all-round abilities combining runs and wickets."
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• बनाए गए रन और शतकों सहित बल्लेबाजी के प्रदर्शन का मूल्यांकन करती है।\n• लिए गए विकेट और इकोनॉमी रेट जैसे गेंदबाजी योगदान का आकलन करती है।\n• रन और विकेट को मिलाकर ऑल-राउंड क्षमताओं को मापती है।"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Smriti Mandhana secured the 2nd rank among batters.\n• Deepti Sharma advanced to the 4th position among all-rounders.\n• Jemimah Rodrigues reached 10th position among batters."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• स्मृति मंधाना ने बल्लेबाजों में दूसरा स्थान हासिल किया।\n• दीप्ति शर्मा ऑल-राउंडर्स में चौथे स्थान पर पहुंच गईं।\n• जेमिमा रोड्रिग्ज बल्लेबाजों में 10वें स्थान पर पहुंच गईं।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Laura Wolvaardt of South Africa claimed the number one position among batters.\n• The rankings are issued periodically by the International Cricket Council.\n• Team India's standing is highlighted by top performances from key players."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• दक्षिण أف्रीका की लौरा वोल्वार्ड्ट ने बल्लेबाजों में नंबर एक स्थान हासिल किया।\n• रैंकिंग अंतरराष्ट्रीय क्रिकेट परिषद द्वारा समय-समय पर जारी की जाती है।\n• प्रमुख खिलाड़ियों के बेहतरीन प्रदर्शन से टीम इंडिया की स्थिति मजबूत हुई है।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nAccording to the ICC Women’s ODI Player Rankings (5 Nov 2025), Jemimah Rodrigues reached which position among batters?\n1) 5th\n2) 8th\n3) 10th\n4) 12th\n\nAnswer: 10th"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nआईसीएसी महिला एकदिवसीय खिलाड़ी रैंकिंग (5 नवंबर 2025) के अनुसार, जेमिमा रोड्रिग्ज बल्लेबाजों में किस स्थान पर पहुंचीं?\n1) 5वां\n2) 8वां\n3) 10वां\n4) 12वां\n\nउत्तर: 10वां"
     }
   ]
 }

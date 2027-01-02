@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "db7d83045003ec30",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "टीएचई विश्व विश्वविद्यालय रैंकिंग 2026",
+      "by": "टाइम्स हायर एजुकेशन (यूके)",
+      "first": "ऑक्सफोर्ड विश्वविद्यालय",
+      "india": "उल्लेख नहीं किया गया"
+    },
+    "key": "db7d83045003ec30"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "THE World University Rankings 2026",
+      "heading": "THE World University Rankings 2026\nटीएचई विश्व विश्वविद्यालय रैंकिंग 2026",
       "right": "2025",
       "left": "Times Higher Education (UK)"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Times Higher Education (UK)"
+          "Released by / जारीकर्ता",
+          "Times Higher Education (UK)\nटाइम्स हायर एजुकेशन (यूके)"
         ],
         [
-          "India’s rank",
-          "–"
+          "India’s rank / भारत की रैंक",
+          "\nउल्लेख नहीं किया गया"
         ],
         [
-          "1st rank",
-          "University of Oxford"
+          "1st rank / प्रथम स्थान",
+          "University of Oxford\nऑक्सफोर्ड विश्वविद्यालय"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe Times Higher Education World University Rankings 2026 were released by Times Higher Education, UK, evaluating thousands of institutions globally. The University of Oxford secured the top position for the tenth consecutive year, highlighting sustained academic excellence. This edition marked a significant milestone for India, which achieved the second-highest number of ranked universities globally for the first time. The rankings serve as a crucial benchmark for evaluating global higher education performance across multiple pillars."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nटाइम्स हायर एजुकेशन वर्ल्ड यूनिवर्सिटी रैंकिंग 2026 को यूके के टाइम्स हायर एजुकेशन द्वारा जारी किया गया, जिसमें वैश्विक स्तर पर हजारों संस्थानों का मूल्यांकन किया गया। ऑक्सफोर्ड विश्वविद्यालय ने लगातार दसवें वर्ष शीर्ष स्थान प्राप्त किया, जो निरंतर शैक्षणिक उत्कृष्टता को दर्शाता है। इस संस्करण ने भारत के लिए एक महत्वपूर्ण मील का पत्थर साबित किया, जिसने पहली बार वैश्विक स्तर पर दूसरा सबसे बड़ा रैंक प्राप्त विश्वविद्यालयों का समूह हासिल किया। यह रैंकिंग कई पैमानों पर वैश्विक उच्च शिक्षा के प्रदर्शन का मूल्यांकन करने के लिए एक महत्वपूर्ण मानक के रूप में कार्य करती है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Teaching, learning environment and reputation\n• Research quality, income and output\n• Citations and research influence\n• International outlook through staff, students and research\n• Industry income and knowledge transfer"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• शिक्षण, सीखने का माहौल और प्रतिष्ठा\n• शोध की गुणवत्ता, आय और उत्पादन\n• प्रशंसा और शोध का प्रभाव\n• कर्मचारियों, छात्रों और शोध के माध्यम से अंतर्राष्ट्रीय दृष्टिकोण\n• उद्योग से आय और ज्ञान का हस्तांतरण"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Achieved the second-highest number of ranked universities globally for the first time\n• Reflects the rapidly expanding landscape of higher education in the country\n• Demonstrates growing global participation and recognition of Indian institutions"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• पहली बार वैश्विक स्तर पर दूसरा सबसे अधिक रैंक प्राप्त विश्वविद्यालयों की संख्या हासिल की\n• देश में उच्च शिक्षा के तेजी से विस्तार करते स्वरूप को दर्शाता है\n• भारतीय संस्थानों की बढ़ती वैश्विक भागीदारी और मान्यता को प्रदर्शित करता है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published annually by Times Higher Education based in the United Kingdom\n• Evaluates global universities across five key performance pillars\n• University of Oxford ranked first globally for the tenth consecutive year\n• Provides essential insights for students, academics and policymakers"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• यूनाइटेड किंगडम स्थित टाइम्स हायर एजुकेशन द्वारा प्रतिवर्ष प्रकाशित किया जाता है\n• पांच प्रमुख प्रदर्शन पैमानों पर वैश्विक विश्वविद्यालयों का मूल्यांकन करता है\n• ऑक्सफोर्ड विश्वविद्यालय लगातार दसवें वर्ष वैश्विक स्तर पर पहले स्थान पर रहा\n• छात्रों, academics और नीति निर्माताओं के लिए आवश्यक अंतर्दृष्टि प्रदान करता है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nIn the 2026 rankings, which country had the second-highest number of ranked universities after the United States?\n1) China\n2) Japan\n3) United Kingdom\n4) India\n\nAnswer: India"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\n2026 की रैंकिंग में, संयुक्त राज्य अमेरिका के बाद किस देश में रैंक किए गए विश्वविद्यालयों की संख्या दूसरी सबसे अधिक थी?\n1) चीन\n2) जापान\n3) यूनाइटेड किंगडम\n4) भारत\n\nउत्तर: भारत"
     }
   ]
 }

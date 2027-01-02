@@ -4,48 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "3b99740cef891f7e",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "ग्लोबल फाइनेंशियल सेंटर्स इंडेक्स 38",
+      "by": "जेड/येन ग्रुप और चाइना डेवलपमेंट इंस्टीट्यूट",
+      "first": "न्यू यॉर्क",
+      "india": "43 (गिफ्ट सिटी)"
+    },
+    "key": "3b99740cef891f7e"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Global Financial Centres Index 38",
+      "heading": "Global Financial Centres Index 38\nग्लोबल फाइनेंशियल सेंटर्स इंडेक्स 38",
       "right": "2025",
       "left": "Z/Yen Group & China Development Institute"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Z/Yen Group & China Development Institute"
+          "Released by / जारीकर्ता",
+          "Z/Yen Group & China Development Institute\nजेड/येन ग्रुप और चाइना डेवलपमेंट इंस्टीट्यूट"
         ],
         [
-          "India’s rank",
-          "43 (GIFT City)"
+          "India’s rank / भारत की रैंक",
+          "43 (GIFT City)\n43 (गिफ्ट सिटी)"
         ],
         [
-          "1st rank",
-          "New York"
+          "1st rank / प्रथम स्थान",
+          "New York\nन्यू यॉर्क"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• The 38th Global Financial Centres Index (GFCI 38) was released on 11 October 2025.\n• India's GIFT City climbed 3 places to secure the 43rd rank and improved its FinTech ranking to 35th.\n• New York retained the top spot globally, followed by London and Hong Kong."
+      "data": "Overview\n\nThe Global Financial Centres Index (GFCI 38) evaluates competitiveness and performance of major financial centres across the globe. Released periodically by the Z/Yen Group in collaboration with the China Development Institute, it serves as a crucial benchmark for policy makers and investors. GIFT City represents India in this elite list, showcasing the country's growing prominence in the international financial architecture."
     },
     {
       "type": "text",
-      "data": "• 38वां वैश्विक वित्तीय केंद्र सूचकांक (GFCI 38) 11 अक्टूबर 2025 को जारी किया गया।\n• भारत के गिफ्ट सिटी ने 3 स्थान की छलांग लगाकर 43वां रैंक हासिल किया और अपनी फिनटेक रैंकिंग को 35वें स्थान पर सुधारा।\n• न्यू न्यूयॉर्क ने वैश्विक स्तर पर शीर्ष स्थान बरकरार रखा, उसके बाद लंदन और हांगकांग का स्थान है।"
+      "data": "परिचय\n\nग्लोबल फाइनेंशियल सेंटर्स इंडेक्स (जीएफसीआई 38) दुनिया भर के प्रमुख वित्तीय केंद्रों की प्रतिस्पर्धात्मकता और प्रदर्शन का मूल्यांकन करता है। जेड/येन ग्रुप द्वारा चाइना डेवलपमेंट इंस्टीट्यूट के सहयोग से समय-समय पर जारी किया जाने वाला यह सूचकांक नीति निर्माताओं और निवेशकों के लिए एक महत्वपूर्ण मानक के रूप में कार्य करता है। गिफ्ट सिटी इस कुलीन सूची में भारत का प्रतिनिधित्व करती है, जो अंतरराष्ट्रीय वित्तीय ढांचे में देश के बढ़ते महत्व को प्रदर्शित करती है."
     },
     {
       "type": "text",
-      "data": "In the Global Financial Centres Index (GFCI 38), what is India’s rank for Gujarat International Finance Tec-City (GIFT City)?\nA) a) 45th\nB) b) 43rd\nC) c) 40th\nD) d) 35th\n\nAnswer: b) 43rd"
+      "data": "What it measures\n\n• Measures the overall competitiveness of global financial centres based on instrumental factors and human capital.\n• Assesses business environment, infrastructure, financial sector development, and reputation.\n• Relies heavily on quantitative data from international organisations and responses from online surveys.\n• Tracks specific sub-sectors including FinTech performance and growth potential."
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• वाद्य कारकों और मानव पूंजी के आधार पर वैश्विक वित्तीय केंद्रों की समग्र प्रतिस्पर्धात्मकता को मापता है।\n• व्यापारिक माहौल, बुनियादी ढांचे, वित्तीय क्षेत्र के विकास और प्रतिष्ठा का आकलन करता है।\n• अंतरराष्ट्रीय संगठनों के मात्रात्मक डेटा और ऑनलाइन सर्वेक्षणों से प्राप्त प्रतिक्रियाओं पर अत्यधिक निर्भर करता है।\n• फिनटेक प्रदर्शन और विकास क्षमता सहित विशिष्ट उप-क्षेत्रों को ट्रैक करता है।"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India's GIFT City climbed 3 places to secure the 43rd rank in the GFCI 38 index.\n• GIFT City improved its specific FinTech ranking to reach the 35th position globally.\n• It remains the sole Indian financial centre featured in this global index.\n• GIFT City is recognized among the Top 15 financial centres in the Asia-Pacific region.\n• It is also listed among the centres likely to become increasingly significant on the global stage."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• जीएफसीआई 38 सूचकांक में भारत की गिफ्ट सिटी 3 स्थान चढ़कर 43वें स्थान पर पहुंच गई है।\n• गिफ्ट सिटी ने वैश्विक स्तर पर 35वें स्थान पर पहुंचने के लिए अपनी विशिष्ट फिनटेक रैंकिंग में सुधार किया है।\n• यह इस वैश्विक सूचकांक में शामिल होने वाला एकमात्र भारतीय वित्तीय केंद्र बना हुआ है।\n• गिफ्ट सिटी को एशिया-प्रशांत क्षेत्र के शीर्ष 15 वित्तीय केंद्रों में मान्यता प्राप्त है।\n• इसे वैश्विक मंच पर तेजी से महत्वपूर्ण बनने की संभावना वाले केंद्रों में भी सूचीबद्ध किया गया है।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• GFCI 38 was published in October 2025 by Z/Yen and China Development Institute.\n• New York retained the top global rank, followed by London and Hong Kong.\n• Singapore and San Francisco completed the top five financial centres worldwide.\n• GIFT City's advancement highlights India's rising financial stature in international markets."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• जीएफसीआई 38 को अक्टूबर 2025 में जेड/येन और चाइना डेवलपमेंट इंस्टीट्यूट द्वारा प्रकाशित किया गया था।\n• न्यू यॉर्क ने शीर्ष वैश्विक रैंक बरकरार रखी, जिसके बाद लंदन और हांगकांग का स्थान रहा।\n• सिंगापुर और सैन फ्रांसिस्को ने दुनिया भर के शीर्ष पांच वित्तीय केंद्रों को पूरा किया।\n• गिफ्ट सिटी की उन्नति अंतरराष्ट्रीय बाजारों में भारत के बढ़ते वित्तीय कद को उजागर करती है।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nIn the Global Financial Centres Index (GFCI 38), what is India’s rank for Gujarat International Finance Tec-City (GIFT City)?\n1) 45th\n2) 43rd\n3) 40th\n4) 35th\n\nAnswer: 43rd"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nग्लोबल फाइनेंशियल सेंटर्स इंडेक्स (जीएफसीआई 38) में गुजरात इंटरनेशनल फाइनेंस टेक-सिटी (गिफ्ट सिटी) के लिए भारत की रैंक क्या है?\n1) 45वां\n2) 43वां\n3) 40वां\n4) 35वां\n\nउत्तर: 43वां"
     }
   ]
 }

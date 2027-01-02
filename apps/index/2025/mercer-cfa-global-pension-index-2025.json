@@ -4,48 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "e94e831ca3a4812d",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "मर्सेर सीएफए ग्लोबल पेंशन इंडेक्स 2025",
+      "by": "मर्सेर और सीएफए इंस्टीट्यूट",
+      "first": "नीदरलैंड",
+      "india": "52 वां स्थान"
+    },
+    "key": "e94e831ca3a4812d"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Mercer CFA Global Pension Index 2025",
+      "heading": "Mercer CFA Global Pension Index 2025\nमर्सेर सीएफए ग्लोबल पेंशन इंडेक्स 2025",
       "right": "2025",
       "left": "Mercer & CFA Institute"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Mercer & CFA Institute"
+          "Released by / जारीकर्ता",
+          "Mercer & CFA Institute\nमर्सेर और सीएफए इंस्टीट्यूट"
         ],
         [
-          "India’s rank",
-          "52"
+          "India’s rank / भारत की रैंक",
+          "52\n52 वां स्थान"
         ],
         [
-          "1st rank",
-          "Netherlands"
+          "1st rank / प्रथम स्थान",
+          "Netherlands\nनीदरलैंड"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• India ranked 52nd out of 52 countries in the Mercer CFA Institute Global Pension Index 2025 with a score of 43.8 and a D grade.\n• The Netherlands, Iceland, Denmark, Singapore, and Israel topped the index, securing A grades.\n• Singapore became the first Asian nation to achieve an A grade in the index.\n• The report highlighted India's weak pension adequacy, low coverage, and limited sustainability."
+      "data": "Overview\n\nThe Mercer CFA Institute Global Pension Index 2025 evaluates retirement income systems across the globe to compare adequacy, sustainability, and integrity. Published annually by Mercer and the CFA Institute, it provides vital insights into how well different nations prepare their aging populations for financial security. The 2025 edition assessed 52 retirement systems worldwide, covering a significant portion of the global population. It serves as an important benchmark for policymakers to strengthen pension structures and address coverage gaps."
     },
     {
       "type": "text",
-      "data": "• मर्सर सीएफए इंस्टीट्यूट ग्लोबल पेंशन इंडेक्स 2025 में 43.8 के स्कोर और डी ग्रेड के साथ भारत 52 देशों में 52वें स्थान पर रहा।\n• नीदरलैंड, आइसलैंड, डेनमार्क, सिंगापुर और इज़राइल ने सूचकांक में शीर्ष स्थान प्राप्त किया और ए ग्रेड हासिल किया।\n• सिंगापुर ए ग्रेड प्राप्त करने वाला पहला एशियाई राष्ट्र बन गया।\n• रिपोर्ट में भारत की कमजोर पेंशन पर्याप्तता, कम कवरेज और सीमित स्थिरता पर प्रकाश डाला गया।"
+      "data": "परिचय\n\nमर्सेर सीएफए इंस्टीट्यूट ग्लोबल पेंशन इंडेक्स 2025 पर्याप्तता, स्थिरता और अखंडता की तुलना करने के लिए दुनिया भर में सेवानिवृत्ति आय प्रणालियों का मूल्यांकन करता है। मर्सेर और सीएफए इंस्टीट्यूट द्वारा प्रतिवर्ष प्रकाशित, यह महत्वपूर्ण अंतर्दृष्टि प्रदान करता है कि विभिन्न राष्ट्र अपनी वृद्ध आबादी को वित्तीय सुरक्षा के लिए कितनी अच्छी तरह तैयार करते हैं। 2025 के संस्करण में दुनिया भर में 52 सेवानिवृत्ति प्रणालियों का आकलन किया गया, जिसमें वैश्विक आबादी का एक बड़ा हिस्सा शामिल है। यह नीति निर्माताओं के लिए पेंशन संरचनाओं को मजबूत करने और कवरेज अंतराल को दूर करने के लिए एक महत्वपूर्ण बेंचमार्क के रूप में कार्य करता है।"
     },
     {
       "type": "text",
-      "data": "What was India’s rank in the Mercer CFA Institute Global Pension Index 2025?\nA) 48th\nB) 50th\nC) 52nd\nD) 45th\n\nAnswer: c) 52nd"
+      "data": "What it measures\n\n• Measures the adequacy of retirement income systems for future retirees\n• Evaluates the long-term sustainability of pension programs and economic factors\n• Assesses the integrity and governance of pension systems including regulation and communication"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• भविष्य के सेवानिवृत्त लोगों के लिए सेवानिवृत्ति आय प्रणालियों की पर्याप्तता को मापता है\n• पेंशन कार्यक्रमों और आर्थिक कारकों की दीर्घकालिक स्थिरता का मूल्यांकन करता है\n• विनियमन और संचार सहित पेंशन प्रणालियों की अखंडता और शासन का आकलन करता है"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India ranked 52nd out of 52 countries included in the 2025 index, placing it at the bottom\n• Received a D grade with an overall score of 43.8 out of 100\n• Reflects systemic challenges such as weak adequacy, low coverage, and limited sustainability in the pension framework\n• Experts recommended expanding pension coverage and establishing a minimum income floor for citizens"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• 2025 के सूचकांक में शामिल 52 देशों में से भारत 52वें स्थान पर रहा, जिससे यह सबसे नीचे है\n• 100 में से 43.8 के कुल स्कोर के साथ डी ग्रेड प्राप्त किया\n• पेंशन ढांचे में कमजोर पर्याप्तता, कम कवरेज और सीमित स्थिरता जैसी प्रणालीगत चुनौतियों को दर्शाता है\n• विशेषज्ञों ने पेंशन कवरेज का विस्तार करने और नागरिकों के लिए न्यूनतम आय तल स्थापित करने की सिफारिश की"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• The index is published jointly by Mercer and the CFA Institute\n• The Netherlands secured the first rank globally with an A grade\n• Singapore made history by becoming the first Asian nation to achieve an A grade\n• The index highlights the urgent need for emerging economies to reform their pension systems"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• यह सूचकांक मर्सेर और सीएफए इंस्टीट्यूट द्वारा संयुक्त रूप से प्रकाशित किया जाता है\n• नीदरलैंड ने ए ग्रेड के साथ वैश्विक स्तर पर पहला स्थान हासिल किया\n• सिंगापुर ए ग्रेड प्राप्त करने वाला पहला एशियाई राष्ट्र बनकर इतिहास रच दिया\n• सूचकांक उभरती अर्थव्यवस्थाओं के लिए अपनी पेंशन प्रणालियों में सुधार करने की तत्काल आवश्यकता को उजागर करता है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhat was India’s rank in the Mercer CFA Institute Global Pension Index 2025?\n1) 48th\n2) 50th\n3) 52nd\n4) 45th\n\nAnswer: 52nd"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nमर्सेर सीएफए इंस्टीट्यूट ग्लोबल पेंशन इंडेक्स 2025 में भारत का रैंक क्या था?\n1) 48 वां\n2) 50 वां\n3) 52 वां\n4) 45 वां\n\nउत्तर: 52 वां"
     }
   ]
 }

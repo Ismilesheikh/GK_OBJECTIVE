@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "0b49c4b00dfcf8f1",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "QS विश्व विश्वविद्यालय रैंकिंग: स्थिरता 2026",
+      "by": "क्वाक्वेरली साइमंड्स (QS)",
+      "first": "लुंड विश्वविद्यालय",
+      "india": "आईआईटी दिल्ली – 205"
+    },
+    "key": "0b49c4b00dfcf8f1"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "QS World University Rankings: Sustainability 2026",
+      "heading": "QS World University Rankings: Sustainability 2026\nQS विश्व विश्वविद्यालय रैंकिंग: स्थिरता 2026",
       "right": "2025",
       "left": "Quacquarelli Symonds (QS)"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Quacquarelli Symonds (QS)"
+          "Released by / जारीकर्ता",
+          "Quacquarelli Symonds (QS)\nक्वाक्वेरली साइमंड्स (QS)"
         ],
         [
-          "India’s rank",
-          "IIT Delhi – 205"
+          "India’s rank / भारत की रैंक",
+          "IIT Delhi – 205\nआईआईटी दिल्ली – 205"
         ],
         [
-          "1st rank",
-          "Lund University"
+          "1st rank / प्रथम स्थान",
+          "Lund University\nलुंड विश्वविद्यालय"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe QS World University Rankings: Sustainability 2026 assesses global higher education institutions on their commitment to a sustainable future. Released by Quacquarelli Symonds, it evaluates universities based on environmental impact, social responsibility, and governance. The index highlights how institutions address pressing global challenges through research, teaching, and campus operations. It serves as a crucial benchmark for students and stakeholders prioritizing sustainability."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nQS विश्व विश्वविद्यालय रैंकिंग: स्थिरता 2026 एक संधारणीय भविष्य के प्रति वैश्विक उच्च शिक्षण संस्थानों की प्रतिबद्धता का आकलन करती है। क्वाक्वेरली साइमंड्स द्वारा जारी यह रैंकिंग विश्वविद्यालयों का मूल्यांकन पर्यावरणीय प्रभाव, सामाजिक उत्तरदायित्व और शासन के आधार पर करती है। यह सूचकांक इस बात को रेखांकित करता है कि संस्थान अनुसंधान, शिक्षण और परिसर संचालन के माध्यम से वैश्विक चुनौतियों का समाधान कैसे करते हैं। यह स्थिरता को प्राथमिकता देने वाले छात्रों और हितधारकों के लिए एक महत्वपूर्ण मानक है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Environmental impact including sustainable institutions, education, and research.\n• Social responsibility covering equality, health, wellbeing, and impact of education.\n• Good governance practices, ethics, and institutional transparency."
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• पर्यावरणीय प्रभाव जिसमें संधारणीय संस्थान, शिक्षा और अनुसंधान शामिल हैं।\n• समानता, स्वास्थ्य, कल्याण और शिक्षा के प्रभाव को कवर करने वाला सामाजिक उत्तरदायित्व।\n• सुशासन प्रथाएं, नैतिकता और संस्थागत पारदशर्िता।"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• IIT Delhi secured the top position in India and was ranked 205th globally.\n• IIT Bombay was ranked 235th and IIT Kharagpur was placed 236th globally.\n• India had 103 institutions listed, making it the 4th largest contributor globally."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• आईआईटी दिल्ली ने भारत में शीर्ष स्थान प्राप्त किया और वैश्विक स्तर पर 205वें स्थान पर रहा।\n• आईआईटी बॉम्बे 235वें और आईआईटी खड़गपुर वैश्विक स्तर पर 236वें स्थान पर रहे।\n• भारत के 103 संस्थान सूची में शामिल हुए, जिससे यह वैश्विक स्तर पर चौथा सबसे बड़ा योगदानकर्ता बन गया।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Publisher: Quacquarelli Symonds (QS).\n• Global Rank 1: Lund University (Sweden).\n• India's Top Institution: IIT Delhi (Rank 205).\n• India's Total Representation: 103 institutions (4th largest globally)."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• प्रकाशक: क्वाक्वेरली साइमंड्स (QS)।\n• वैश्विक रैंक 1: लुंड विश्वविद्यालय (स्वीडन)।\n• भारत का शीर्ष संस्थान: आईआईटी दिल्ली (रैंक 205)।\n• भारत का कुल प्रतिनिधित्व: 103 संस्थान (वैश्विक स्तर पर चौथा सबसे बड़ा)।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich Indian institution secured the highest position in India in the QS Sustainability Rankings 2026?\n1) IIT Delhi\n2) IIT Madras\n3) IISc Bangalore\n4) University of Delhi\n\nAnswer: IIT Delhi"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nQS स्थिरता रैंकिंग 2026 में किस भारतीय संस्थान ने भारत में सर्वोच्च स्थान प्राप्त किया?\n1) आईआईटी दिल्ली\n2) आईआईटी मद्रास\n3) आईआईएससी बैंगलोर\n4) दिल्ली विश्वविद्यालय\n\nउत्तर: आईआईटी दिल्ली"
     }
   ]
 }

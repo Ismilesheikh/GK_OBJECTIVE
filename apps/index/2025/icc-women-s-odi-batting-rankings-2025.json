@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "24f067ccb3b6618c",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "आईसीसी महिला वनडे बल्लेबाजी रैंकिंग 2025",
+      "by": "अंतर्राष्ट्रीय क्रिकेट परिषद (आईसीसी)",
+      "first": "स्मृति मंधाना",
+      "india": "स्मृति मंधाना"
+    },
+    "key": "24f067ccb3b6618c"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "ICC Women’s ODI Batting Rankings 2025",
+      "heading": "ICC Women’s ODI Batting Rankings 2025\nआईसीसी महिला वनडे बल्लेबाजी रैंकिंग 2025",
       "right": "2025",
       "left": "ICC"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "ICC"
+          "Released by / जारीकर्ता",
+          "ICC\nअंतर्राष्ट्रीय क्रिकेट परिषद (आईसीसी)"
         ],
         [
-          "India’s rank",
-          "1 (Smriti Mandhana)"
+          "India’s rank / भारत की रैंक",
+          "1 (Smriti Mandhana)\nस्मृति मंधाना"
         ],
         [
-          "1st rank",
-          "Smriti Mandhana"
+          "1st rank / प्रथम स्थान",
+          "Smriti Mandhana\nस्मृति मंधाना"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe ICC Women’s ODI Batting Rankings 2025 are published periodically by the International Cricket Council to evaluate the performance of female cricketers in One Day Internationals. These rankings measure batting consistency, runs scored, and impact in international matches based on a sophisticated points system. They are crucial for assessing the current form of players, highlighting global talent, and adding prestige to women's cricket tournaments. The latest update placed India's top-order batter at the pinnacle of international women's cricket."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nआईसीसी महिला वनडे बल्लेबाजी रैंकिंग 2025 को अंतर्राष्ट्रीय क्रिकेट परिषद द्वारा एक दिवसीय अंतरराष्ट्रीय मैचों में महिला क्रिकेटरों के प्रदर्शन का मूल्यांकन करने के लिए समय-समय पर प्रकाशित किया जाता है। ये रैंकिंग एक परिष्कृत अंक प्रणाली के आधार पर बल्लेबाजी की निरंतरता, बनाए गए रनों और अंतरराष्ट्रीय मैचों में प्रभाव को मापती हैं। ये खिलाड़ियों के वर्तमान फॉर्म का आकलन करने, वैश्विक प्रतिभा को उजागर करने और महिला क्रिकेट टूर्नामेंटों की प्रतिष्ठा बढ़ाने के लिए महत्वपूर्ण हैं। नवीनतम अपडेट ने भारत की शीर्ष क्रम की बल्लेबाज को अंतरराष्ट्रीय महिला क्रिकेट के शिखर पर ला दिया है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Measures batting performance in One Day International matches globally.\n• Evaluates runs scored, match-winning knocks, and consistency over time.\n• Calculates player standings using a specialized ICC rating points system.\n• Highlights top global performers and tracks shifts in international dominance."
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• वैश्विक स्तर पर एक दिवसीय अंतरराष्ट्रीय मैचों में बल्लेबाजी के प्रदर्शन को मापता है।\n• बनाए गए रनों, मैच जिताऊ पारियों और समय के साथ निरंतरता का मूल्यांकन करता है।\n• एक विशेष आईसीसी रेटिंग अंक प्रणाली का उपयोग करके खिलाड़ी की स्थिति की गणना करता है।\n• शीर्ष वैश्विक प्रदर्शन करने वालों को उजागर करता है और अंतरराष्ट्रीय प्रभुत्व में बदलाव को ट्रैक करता है।"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Smriti Mandhana achieved the World No. 1 rank with a career-best 828 rating points.\n• She became the first Indian woman since Mithali Raj to top the ODI batting charts.\n• Her brilliant performances included a match-winning 109 against New Zealand and an unbeaten 34 against Bangladesh in the ICC Women’s World Cup 2025.\n• She holds a significant lead of nearly 100 points over Australia's Ashleigh Gardner."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• स्मृति मंधाना ने करियर के सर्वश्रेष्ठ 828 रेटिंग अंकों के साथ विश्व में नंबर 1 रैंक हासिल की।\n• वह मिताली राज के बाद वनडे बल्लेबाजी चार्ट में शीर्ष पर पहुंचने वाली पहली भारतीय महिला बनीं।\n• उनके शानदार प्रदर्शन में आईसीसी महिला विश्व कप 2025 में न्यूजीलैंड के खिलाफ 109 रन की मैच जिताऊ पारी और बांग्लादेश के खिलाफ नाबाद 34 रन शामिल थे।\n• उन्होंने ऑस्ट्रेलिया की एशले गार्डनर पर लगभग 100 अंकों की महत्वपूर्ण बढ़त हासिल की है।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by the International Cricket Council (ICC).\n• Smriti Mandhana secured the World No. 1 position in the 2025 ODI rankings.\n• Mandhana reached a career-high rating of 828 points, entering the all-time top 10.\n• She is the first Indian woman to achieve this feat since Mithali Raj."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• अंतर्राष्ट्रीय क्रिकेट परिषद (आईसीसी) द्वारा प्रकाशित।\n• स्मृति मंधाना ने 2025 की वनडे रैंकिंग में विश्व में नंबर 1 स्थान हासिल किया।\n• मंधाना 828 अंकों की करियर की सर्वोच्च रेटिंग पर पहुंचीं, जो सर्वकालिक शीर्ष 10 में शामिल है।\n• वह मिताली राज के बाद यह उपलब्धि हासिल करने वाली पहली भारतीय महिला हैं।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWho topped the ICC Women’s ODI Batting Rankings released on 28–29 October 2025?\n1) Smriti Mandhana\n2) Harmanpreet Kaur\n3) Mithali Raj\n4) Ashleigh Gardner\n\nAnswer: Smriti Mandhana"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\n28-29 अक्टूबर 2025 को जारी आईसीसी महिला वनडे बल्लेबाजी रैंकिंग में किसने शीर्ष स्थान प्राप्त किया?\n1) स्मृति मंधाना\n2) हरमनप्रीत कौर\n3) मिताली राज\n4) एशले गार्डनर\n\nउत्तर: स्मृति मंधाना"
     }
   ]
 }

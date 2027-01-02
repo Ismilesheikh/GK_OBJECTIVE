@@ -4,48 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "14b15d470c8987d6",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "हेनले पासपोर्ट इंडेक्स 2025",
+      "by": "हेनले एंड पार्टनर्स",
+      "first": "सिंगापुर",
+      "india": "85वां"
+    },
+    "key": "14b15d470c8987d6"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Henley Passport Index 2025",
+      "heading": "Henley Passport Index 2025\nहेनले पासपोर्ट इंडेक्स 2025",
       "right": "2025",
       "left": "Henley & Partners"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Henley & Partners"
+          "Released by / जारीकर्ता",
+          "Henley & Partners\nहेनले एंड पार्टनर्स"
         ],
         [
-          "India’s rank",
-          "85"
+          "India’s rank / भारत की रैंक",
+          "85\n85वां"
         ],
         [
-          "1st rank",
-          "Singapore"
+          "1st rank / प्रथम स्थान",
+          "Singapore\nसिंगापुर"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• The Henley Passport Index 2025 was released by Henley & Partners using IATA data.\n• Singapore secured the 1st rank with visa-free access to 193 destinations.\n• India slipped to the 85th position, tied with Mauritius, with access to 57 countries."
+      "data": "Overview\n\nThe Henley Passport Index 2025 evaluates global passports based on the visa-free or visa-on-arrival access their holders enjoy. Published by Henley & Partners using International Air Transport Association data, it is a crucial benchmark for global mobility. The index assesses 199 different passports against 227 travel destinations to determine their relative strength. It highlights shifting geopolitical dynamics and diplomatic relations across the world."
     },
     {
       "type": "text",
-      "data": "• हेनले एंड पार्टनर्स द्वारा IATA डेटा का उपयोग करके हेनले पासपोर्ट इंडेक्स 2025 जारी किया गया।\n• सिंगापुर 193 गंतव्यों तक वीजा-मुक्त पहुंच के साथ पहले स्थान पर रहा।\n• भारत 57 देशों तक पहुंच के साथ मॉरीशस के साथ 85वें स्थान पर फिसल गया।"
+      "data": "परिचय\n\nहेनले पासपोर्ट इंडेक्स 2025 वैश्विक पासपोर्टों का मूल्यांकन उनके धारकों को मिलने वाले वीजा-मुक्त या आगमन पर वीजा (वीजा-ऑन-अराइवल) की पहुंच के आधार पर करता है। अंतर्राष्ट्रीय वायु परिवहन संघ के डेटा का उपयोग करके हेनले एंड पार्टनर्स द्वारा प्रकाशित, यह वैश्विक गतिशीलता के लिए एक महत्वपूर्ण मानक है। यह सूचकांक उनकी सापेक्ष ताकत तय करने के लिए 227 यात्रा गंतव्यों के मुकाबले 199 अलग-अलग पासपोर्टों का आकलन करता है। यह दुनिया भर में बदलती भू-राजनीतिक गतिशीलता और राजनयिक संबंधों को उजागर करता है।"
     },
     {
       "type": "text",
-      "data": "According to the Henley Passport Index 2025, what is India’s rank?\nA) 80th\nB) 85th\nC) 90th\nD) 82nd\n\nAnswer: b) 85th"
+      "data": "What it measures\n\n• Visa-free access to various international destinations\n• Visa-on-arrival availability for passport holders\n• Electronic travel authorization requirements\n• Global mobility and international diplomatic strength"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• विभिन्न अंतरराष्ट्रीय गंतव्यों तक वीजा-मुक्त पहुंच\n• पासपोर्ट धारकों के लिए आगमन पर वीजा की उपलब्धता\n• इलेक्ट्रॉनिक यात्रा प्राधिकरण आवश्यकताएँ\n• वैश्विक गतिशीलता और अंतर्राष्ट्रीय राजनयिक ताकत"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India is ranked 85th in the 2025 index\n• India shares its 85th rank with Mauritius\n• Indian passport holders have visa-free or visa-on-arrival access to 57 countries"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• 2025 के सूचकांक में भारत 85वें स्थान पर है\n• भारत ने मॉरीशस के साथ अपना 85वां स्थान साझा किया है\n• भारतीय पासपोर्ट धारकों को 57 देशों में वीजा-मुक्त या आगमन पर वीजा की सुविधा मिलती है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Singapore secured the 1st rank globally with access to 193 destinations\n• The index is published annually and relies heavily on exclusive IATA data\n• The United States dropped to 12th place while the United Kingdom ranked 8th\n• The UAE entered the top 10 for the first time due to strong visa diplomacy"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• सिंगापुर ने 193 गंतव्यों तक पहुंच के साथ वैश्विक स्तर पर पहला स्थान हासिल किया\n• यह सूचकांक सालाना प्रकाशित होता है और विशेष रूप से आईएटीए डेटा पर निर्भर करता है\n• संयुक्त राज्य अमेरिका फिसलकर 12वें स्थान पर आ गया जबकि यूनाइटेड किंगडम 8वें स्थान पर रहा\n• मजबूत वीजा कूटनीति के कारण संयुक्त अरब अमीरात पहली बार शीर्ष 10 में शामिल हुआ"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nAccording to the Henley Passport Index 2025, what is India’s rank?\n1) 80th\n2) 85th\n3) 90th\n4) 82nd\n\nAnswer: 85th"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nहेनले पासपोर्ट इंडेक्स 2025 के अनुसार, भारत की रैंक क्या है?\n1) 80वां\n2) 85वां\n3) 90वां\n4) 82वां\n\nउत्तर: 85वां"
     }
   ]
 }

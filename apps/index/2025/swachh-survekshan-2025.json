@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "67dda6dd414b4579",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "स्वच्छ सर्वेक्षण 2025",
+      "by": "आवास और शहरी मामलों का मंत्रालय",
+      "first": "अहमदाबाद - सबसे स्वच्छ",
+      "india": "मदुरै - सबसे गंदा"
+    },
+    "key": "67dda6dd414b4579"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Swachh Survekshan 2025",
+      "heading": "Swachh Survekshan 2025\nस्वच्छ सर्वेक्षण 2025",
       "right": "2025",
       "left": "MoHUA"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "MoHUA"
+          "Released by / जारीकर्ता",
+          "MoHUA\nआवास और शहरी मामलों का मंत्रालय"
         ],
         [
-          "India’s rank",
-          "Madurai – Dirtiest"
+          "India’s rank / भारत की रैंक",
+          "Madurai – Dirtiest\nमदुरै - सबसे गंदा"
         ],
         [
-          "1st rank",
-          "Ahmedabad – Cleanest"
+          "1st rank / प्रथम स्थान",
+          "Ahmedabad – Cleanest\nअहमदाबाद - सबसे स्वच्छ"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nSwachh Survekshan 2025 is the world’s largest urban sanitation survey released by the Ministry of Housing and Urban Affairs. It evaluates thousands of Indian cities on cleanliness, waste management, and citizen feedback. The latest edition highlights both remarkable sanitation achievements and ongoing urban challenges across the country."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nस्वच्छ सर्वेक्षण 2025 आवास और शहरी मामलों के मंत्रालय द्वारा जारी दुनिया का सबसे बड़ा शहरी स्वच्छता सर्वेक्षण है। यह स्वच्छता, अपशिष्ट प्रबंधन और नागरिक प्रतिक्रिया के आधार पर हजारों भारतीय शहरों का मूल्यांकन करता है। नवीनतम संस्करण देश भर में उल्लेखनीय स्वच्छता उपलब्धियों और चल रही शहरी चुनौतियों दोनों को उजागर करता है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Cleanliness and hygiene standards\n• Municipal solid waste management\n• Sanitation services and infrastructure\n• Citizen feedback and active engagement"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• स्वच्छता और स्वच्छता मानक\n• नगर निगम ठोस अपशिष्ट प्रबंधन\n• स्वच्छता सेवाएं और बुनियादी ढांचा\n• नागरिक प्रतिक्रिया और सक्रिय भागीदारी"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Madurai was ranked as India's dirtiest city in this edition.\n• Other cities among the bottom performers included Ludhiana, Chennai, Ranchi, and Bengaluru.\n• The rankings highlight the urgent need for better sanitation infrastructure in these urban areas."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• इस संस्करण में मदुरै को भारत का सबसे गंदा शहर घोषित किया गया।\n• सबसे खराब प्रदर्शन करने वाले अन्य शहरों में लुधियाना, चेन्नई, रांची और बेंगलुरु शामिल थे।\n• ये रैंकिंग इन शहरी क्षेत्रों में बेहतर स्वच्छता बुनियादी ढांचे की तत्काल आवश्यकता को उजागर करती हैं।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Released annually by the Ministry of Housing and Urban Affairs (MoHUA)\n• Serves as a key monitoring tool for the Swachh Bharat Mission Urban\n• Introduced the Super Swachh League for consistently top-performing cities"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• आवास और शहरी मामलों के मंत्रालय (MoHUA) द्वारा प्रतिवर्ष जारी किया जाता है\n• स्वच्छ भारत मिशन शहरी के लिए एक प्रमुख निगरानी उपकरण के रूप में कार्य करता है\n• लगातार शीर्ष प्रदर्शन करने वाले शहरों के लिए सुपर स्वच्छ लीग की शुरुआत की"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich city was ranked the cleanest in Swachh Survekshan 2025?\n1) Indore\n2) Ahmedabad\n3) Lucknow\n4) Bhopal\n\nAnswer: Ahmedabad"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nस्वच्छ सर्वेक्षण 2025 में किस शहर को सबसे स्वच्छ स्थान दिया गया था?\n1) इंदौर\n2) अहमदाबाद\n3) लखनऊ\n4) भोपाल\n\nउत्तर: अहमदाबाद"
     }
   ]
 }

@@ -4,48 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "5cb4574eb2421034",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "राज्य खनन तैयारी सूचकांक",
+      "by": "खान मंत्रालय",
+      "first": "मध्य प्रदेश",
+      "india": "लागू नहीं"
+    },
+    "key": "5cb4574eb2421034"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "State Mining Readiness Index",
+      "heading": "State Mining Readiness Index\nराज्य खनन तैयारी सूचकांक",
       "right": "2025",
       "left": "Ministry of Mines"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Ministry of Mines"
+          "Released by / जारीकर्ता",
+          "Ministry of Mines\nखान मंत्रालय"
         ],
         [
-          "India’s rank",
-          "–"
+          "India’s rank / भारत की रैंक",
+          "\nलागू नहीं"
         ],
         [
-          "1st rank",
-          "Madhya Pradesh"
+          "1st rank / प्रथम स्थान",
+          "Madhya Pradesh\nमध्य प्रदेश"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• The Ministry of Mines launched India's first State Mining Readiness Index (SMRI) on 16 Oct 2025.\n• States are benchmarked on auction performance, mine operationalisation, exploration, sustainability, and governance.\n• Madhya Pradesh, Rajasthan, and Gujarat topped Category A based on mineral endowment.\n• Top performing states will receive ₹100 crore incentives under SASCI 2025-26."
+      "data": "Overview\n\nThe State Mining Readiness Index is a benchmark launched by the Ministry of Mines to evaluate states on mineral auction performance, mine operationalisation, and governance. Announced in the Union Budget 2025–26, it aims to foster healthy competition and transparency in the Indian mining sector. States are categorized based on their mineral endowments, with top performers receiving substantial financial incentives. This framework is designed to accelerate structural reforms and boost sustainable mining practices across India."
     },
     {
       "type": "text",
-      "data": "• खान मंत्रालय ने 16 अक्टूबर 2025 को भारत का पहला राज्य खनन तैयारी सूचकांक (एसएमआरआई) लॉन्च किया।\n• राज्यों को नीलामी प्रदर्शन, खदान संचालन, अन्वेषण, स्थिरता और शासन पर बेंचमार्क किया जाता है।\n• खनिज संपन्नता के आधार पर मध्य प्रदेश, राजस्थान और गुजरात ने श्रेणी ए में शीर्ष स्थान प्राप्त किया।\n• शीर्ष प्रदर्शन करने वाले राज्यों को एसएएससीआई 2025-26 के तहत ₹100 करोड़ का प्रोत्साहन मिलेगा।"
+      "data": "परिचय\n\nराज्य खनन तैयारी सूचकांक खान मंत्रालय द्वारा शुरू किया गया एक बेंचमार्क है जो राज्यों का मूल्यांकन खनिज नीलामी प्रदर्शन, खदान संचालन और शासन के आधार पर करता है। केंद्रीय बजट 2025-26 में घोषित, इसका उद्देश्य भारतीय खनन क्षेत्र में स्वस्थ प्रतिस्पर्धा और पारदर्शिता को बढ़ावा देना है। राज्यों को उनके खनिज भंडारों के आधार पर वर्गीकृत किया जाता है, जिसमें शीर्ष प्रदर्शन करने वालों को पर्याप्त वित्तीय प्रोत्साहन मिलता है। यह ढांचा पूरे भारत में संरचनात्मक सुधारों में तेजी लाने और टिकाऊ खनन प्रथाओं को बढ़ावा देने के लिए डिज़ाइन किया गया है।"
     },
     {
       "type": "text",
-      "data": "Which states topped Category A in the State Mining Readiness Index (SMRI) 2025-26?\nA) Goa, UP, Assam\nB) Madhya Pradesh, Rajasthan, Gujarat\nC) Uttarakhand, Punjab, Tripura\nD) Maharashtra, Bihar, Odisha\n\nAnswer: Madhya Pradesh, Rajasthan, Gujarat"
+      "data": "What it measures\n\n• Mineral auction performance and speed of execution\n• Mine operationalisation and development progress\n• Geological exploration and resource mapping\n• Environmental sustainability and compliance\n• Governance and transparency in administration"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• खनिज नीलामी प्रदर्शन और निष्पादन की गति\n• खदान का संचालन और विकास प्रगति\n• भूवैज्ञानिक अन्वेषण और संसाधन मानचित्रण\n• पर्यावरण स्थिरता और अनुपालन\n• प्रशासन में शासन और पारदर्शिता"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Specific national rank not officially published\n• States grouped into Category A, B, and C based on mineral endowment\n• Top states in each category receive financial incentives under SASCI\n• Focuses on boosting competitiveness and reforms in the national mining sector"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• विशिष्ट राष्ट्रीय रैंक आधिकारिक रूप से प्रकाशित नहीं है\n• खनिज भंडार के आधार पर राज्यों को श्रेणी ए, बी और सी में समूहीकृत किया गया\n• प्रत्येक श्रेणी के शीर्ष राज्यों को एसएएससीआई के तहत वित्तीय प्रोत्साहन मिलता है\n• राष्ट्रीय खनन क्षेत्र में प्रतिस्पर्धा और सुधारों को बढ़ावा देने पर ध्यान केंद्रित करता है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by the Ministry of Mines\n• First edition introduced in 2025\n• Madhya Pradesh secured the top position overall in Category A\n• Incentives provided under SASCI 2025-26 scheme"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• खान मंत्रालय द्वारा प्रकाशित\n• पहला संस्करण 2025 में प्रस्तुत किया गया\n• मध्य प्रदेश ने श्रेणी ए में कुल मिलाकर शीर्ष स्थान हासिल किया\n• एसएएससीआई 2025-26 योजना के तहत प्रोत्साहन प्रदान किए जाते हैं"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich states topped Category A in the State Mining Readiness Index (SMRI) 2025–26?\n1) Goa, UP, Assam\n2) Madhya Pradesh, Rajasthan, Gujarat\n3) Uttarakhand, Punjab, Tripura\n4) Maharashtra, Bihar, Odisha\n\nAnswer: Madhya Pradesh, Rajasthan, Gujarat"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nराज्य खनन तैयारी सूचकांक (एसएमआरआई) 2025-26 में किस राज्य ने श्रेणी ए में शीर्ष स्थान प्राप्त किया?\n1) गोवा, यूपी, असम\n2) मध्य प्रदेश, राजस्थान, गुजरात\n3) उत्तराखंड, पंजाब, त्रिपुरा\n4) महाराष्ट्र, बिहार, ओडिशा\n\nउत्तर: मध्य प्रदेश, राजस्थान, गुजरात"
     }
   ]
 }

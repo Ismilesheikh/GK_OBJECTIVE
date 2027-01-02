@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "f02063670d74e755",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "हुरुन इंडिया फिलॉanthropy लिस्ट 2025",
+      "by": "एडेलगिव हुरुन",
+      "first": "शिव नाडर और परिवार",
+      "india": "प्रथम रैंक (शिव नाडर और परिवार)"
+    },
+    "key": "f02063670d74e755"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Hurun India Philanthropy List 2025",
+      "heading": "Hurun India Philanthropy List 2025\nहुरुन इंडिया फिलॉanthropy लिस्ट 2025",
       "right": "2025",
       "left": "EdelGive Hurun"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "EdelGive Hurun"
+          "Released by / जारीकर्ता",
+          "EdelGive Hurun\nएडेलगिव हुरुन"
         ],
         [
-          "India’s rank",
-          "1 (Shiv Nadar & family)"
+          "India’s rank / भारत की रैंक",
+          "1 (Shiv Nadar & family)\nप्रथम रैंक (शिव नाडर और परिवार)"
         ],
         [
-          "1st rank",
-          "Shiv Nadar & family"
+          "1st rank / प्रथम स्थान",
+          "Shiv Nadar & family\nशिव नाडर और परिवार"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe EdelGive Hurun India Philanthropy List 2025 was released on November 6, 2025, highlighting the most generous individuals in India. It featured 191 philanthropists with a collective donation reaching ₹10,380 crore, marking an 85 percent growth in three years. The index reflects India's rising philanthropic culture, focusing heavily on contributions toward education, healthcare, and social inclusion. Published annually by EdelGive and Hurun India, it serves as a crucial benchmark for tracking charitable giving and social impact in the country."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nएडेलगिव हुरुन इंडिया फिलॉanthropy लिस्ट 2025 को 6 नवंबर 2025 को जारी किया गया, जिसमें भारत के सबसे बड़े दानवीरों को उजागर किया गया। इस सूची में 191 परोपकारी शामिल थे जिनका कुल दान तीन वर्षों में 85 प्रतिशत की वृद्धि के साथ ₹10,380 करोड़ तक पहुंच गया। यह सूचकांक शिक्षा, स्वास्थ्य सेवा और सामाजिक समावेशन की ओर बढ़ते योगदान पर ध्यान केंद्रित करते हुए भारत की बढ़ती परोपकारी संस्कृति को दर्शाता है। एडेलगिव और हुरुन इंडिया द्वारा प्रतिवर्ष प्रकाशित यह सूची देश में दान और सामाजिक प्रभाव को ट्रैक करने के लिए एक महत्वपूर्ण पैमाना है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Measures the total financial donations and monetary contributions made by individuals for philanthropic causes.\n• Tracks charitable giving directed towards education, healthcare, and social inclusion sectors.\n• Evaluates the growth of organized philanthropy and corporate social responsibility trends in India."
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• परोपकारी उद्देश्यों के लिए व्यक्तियों द्वारा किए गए कुल वित्तीय दान और मौद्रिक योगदान को मापता है।\n• शिक्षा, स्वास्थ्य सेवा और सामाजिक समावेशन क्षेत्रों की ओर निर्देशित परोपकारी दान को ट्रैक करता है।\n• भारत में संगठित परोपकारी और कॉर्पोरेट सामाजिक जिम्मेदारी के रुझानों के विकास का मूल्यांकन करता है।"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Shiv Nadar and family topped the list with a massive donation of ₹2,708 crore, securing the first rank for the fourth time in five years.\n• Mukesh Ambani and family secured the second position in the overall philanthropic rankings.\n• The Bajaj family stood at the third position with a total donation of ₹446 crore.\n• Rohini Nilekani emerged as India's leading woman philanthropist with a contribution of ₹204 crore.\n• The top 10 donors collectively contributed ₹5,834 crore, accounting for more than half of the total giving."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• शिव नाडर और परिवार ने ₹2,708 करोड़ के भारी-भरकम दान के साथ सूची में शीर्ष स्थान प्राप्त किया, जो पांच वर्षों में उनका चौथा शीर्ष स्थान है।\n• मुकेश अंबानी और परिवार ने समग्र परोपकारी रैंकिंग में दूसरा स्थान हासिल किया।\n• ब Bajaj परिवार ₹446 करोड़ के कुल दान के साथ तीसरे स्थान पर रहा।\n• रोहिणी नीलेकणि ₹204 करोड़ के योगदान के साथ भारत की प्रमुख महिला परोपकारी के रूप में उभरीं।\n• शीर्ष 10 दानदाताओं ने सामूहिक रूप से ₹5,834 करोड़ का योगदान दिया, जो कुल दान का आधे से अधिक हिस्सा है।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• The index is published annually by EdelGive and Hurun India to map the philanthropic landscape.\n• The EdelGive Hurun India Philanthropy List 2025 featured a total of 191 philanthropists.\n• Collective donations in the 2025 edition reached ₹10,380 crore, showing an 85 percent growth over three years.\n• Shiv Nadar & family led the 2025 rankings with donations amounting to ₹2,708 crore.\n• Education, healthcare, and social inclusion remain the primary focus areas for donations in India."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• परोपकारी परिदृश्य को मैप करने के लिए यह सूचकांक एडेलगिव और हुरुन इंडिया द्वारा प्रतिवर्ष प्रकाशित किया जाता है।\n• एडेलगिव हुरुन इंडिया फिलॉanthropy लिस्ट 2025 में कुल 191 परोपकारी शामिल थे।\n• 2025 के संस्करण में सामूहिक दान ₹10,380 करोड़ तक पहुंच गया, जो तीन वर्षों में 85 प्रतिशत की वृद्धि दिखाता है।\n• शिव नाडर और परिवार ने ₹2,708 करोड़ के दान के साथ 2025 की रैंकिंग का नेतृत्व किया।\n• भारत में दान के लिए शिक्षा, स्वास्थ्य सेवा और सामाजिक समावेशन प्राथमिक फोकस क्षेत्र बने हुए हैं।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWho topped the EdelGive Hurun India Philanthropy List 2025?\n1) Mukesh Ambani & family\n2) Shiv Nadar & family\n3) Bajaj family\n4) Anand Mahindra\n\nAnswer: Shiv Nadar & family"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nएडेलगिव हुरुन इंडिया फिलॉanthropy लिस्ट 2025 में किसने शीर्ष स्थान प्राप्त किया?\n1) मुकेश अंबानी और परिवार\n2) शिव नाडर और परिवार\n3) बजाज परिवार\n4) आनंद महिंद्रा\n\nउत्तर: शिव नाडर और परिवार"
     }
   ]
 }

@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "a07380daad5683e5",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "ग्लोबल एआई वाइब्रेंसी इंडेक्स 2025",
+      "by": "स्टैनफोर्ड एचएआई",
+      "first": "संयुक्त राज्य अमेरिका",
+      "india": "तीसरा"
+    },
+    "key": "a07380daad5683e5"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Global AI Vibrancy Index 2025",
+      "heading": "Global AI Vibrancy Index 2025\nग्लोबल एआई वाइब्रेंसी इंडेक्स 2025",
       "right": "2025",
       "left": "Stanford HAI"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Stanford HAI"
+          "Released by / जारीकर्ता",
+          "Stanford HAI\nस्टैनफोर्ड एचएआई"
         ],
         [
-          "India’s rank",
-          "3"
+          "India’s rank / भारत की रैंक",
+          "3\nतीसरा"
         ],
         [
-          "1st rank",
-          "United States"
+          "1st rank / प्रथम स्थान",
+          "United States\nसंयुक्त राज्य अमेरिका"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe Global AI Vibrancy Index 2025 was released by Stanford HAI to evaluate the strength of national artificial intelligence ecosystems worldwide. It measures countries across multiple critical pillars including research, talent, infrastructure, and governance. In this edition, India achieved a remarkable milestone by securing the 3rd rank globally, reflecting its rapid growth in research output, startups, and skilled talent."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nग्लोबल एआई वाइब्रेंसी इंडेक्स 2025 को स्टैनफोर्ड एचएआई द्वारा दुनिया भर में राष्ट्रीय कृत्रिम बुद्धिमत्ता पारिस्थितिकी तंत्र की ताकत का मूल्यांकन करने के लिए जारी किया गया था। यह अनुसंधान, प्रतिभा, बुनियादी ढांचा और शासन जैसे कई महत्वपूर्ण स्तंभों पर देशों को मापता है। इस संस्करण में, भारत ने वैश्विक स्तर पर तीसरा स्थान हासिल करके एक उल्लेखनीय मील का पत्थर हासिल किया, जो अनुसंधान आउटपुट, स्टार्टअप और कुशल प्रतिभा में इसकी तीव्र वृद्धि को दर्शाता है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Evaluates national artificial intelligence ecosystems worldwide\n• Assesses countries across seven key pillars such as Research and Development and Talent\n• Measures investments, infrastructure, and economic indicators related to AI\n• Examines policy, governance, responsible AI, and public opinion"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• दुनिया भर में राष्ट्रीय कृत्रिम बुद्धिमत्ता पारिस्थितिकी तंत्र का मूल्यांकन करता है\n• अनुसंधान और विकास और प्रतिभा जैसे सात प्रमुख स्तंभों पर देशों का आकलन करता है\n• एआई से संबंधित निवेश, बुनियादी ढांचे और आर्थिक संकेतकों को मापता है\n• नीति, शासन, जिम्मेदार एआई और जनमत की जांच करता है"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India secured the 3rd rank globally in the 2025 index, rising from 7th in 2023\n• Growth was strongly driven by high research output, a booming startup ecosystem, and expanding AI talent\n• Despite overall progress, the country experienced a slight decline in the policy and governance pillar"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• भारत ने 2023 के 7वें स्थान से ऊपर उठकर 2025 के सूचकांक में वैश्विक स्तर पर तीसरा स्थान हासिल किया\n• विकास को उच्च अनुसंधान आउटपुट, एक बढ़ते स्टार्टअप पारिस्थितिकी तंत्र और विस्तारित एआई प्रतिभा द्वारा मजबूती से संचालित किया गया था\n• समग्र प्रगति के बावजूद, देश को नीति और शासन स्तंभ में थोड़ी गिरावट का अनुभव हुआ"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• The index is published by Stanford HAI under the AI Index project\n• The United States holds the 1st rank in the 2025 index\n• Entering the top 3 reflects India's growing prominence as a global AI powerhouse"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• यह सूचकांक एआई इंडेक्स प्रोजेक्ट के तहत स्टैनफोर्ड एचएआई द्वारा प्रकाशित किया जाता है\n• संयुक्त राज्य अमेरिका ने 2025 के सूचकांक में पहला स्थान प्राप्त किया है\n• शीर्ष 3 में प्रवेश करना वैश्विक एआई महाशक्ति के रूप में भारत के बढ़ते महत्व को दर्शाता है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich organization released the Global AI Vibrancy Tool 2025?\n1) World Economic Forum\n2) OECD\n3) Stanford HAI\n4) MIT Media Lab\n\nAnswer: Stanford HAI"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nग्लोबल एआई वाइब्रेंसी टूल 2025 किस संगठन द्वारा जारी किया गया था?\n1) विश्व आर्थिक मंच\n2) ओईसीडी\n3) स्टैनफोर्ड एचएआई\n4) एमआईटी मीडिया लैब\n\nउत्तर: स्टैनफोर्ड एचएआई"
     }
   ]
 }

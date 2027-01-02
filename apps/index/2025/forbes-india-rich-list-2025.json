@@ -4,48 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "d74ec951abf63d0b",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "फोर्ब्स इंडिया अमीर सूची 2025",
+      "by": "फोर्ब्स इंडिया",
+      "first": "मुकेश अंबानी",
+      "india": "मुकेश अंबानी"
+    },
+    "key": "d74ec951abf63d0b"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Forbes India Rich List 2025",
+      "heading": "Forbes India Rich List 2025\nफोर्ब्स इंडिया अमीर सूची 2025",
       "right": "2025",
       "left": "Forbes India"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Forbes India"
+          "Released by / जारीकर्ता",
+          "Forbes India\nफोर्ब्स इंडिया"
         ],
         [
-          "India’s rank",
-          "1 (Mukesh Ambani)"
+          "India’s rank / भारत की रैंक",
+          "1 (Mukesh Ambani)\nमुकेश अंबानी"
         ],
         [
-          "1st rank",
-          "Mukesh Ambani"
+          "1st rank / प्रथम स्थान",
+          "Mukesh Ambani\nमुकेश अंबानी"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• Mukesh Ambani is ranked as India's richest person for the 15th consecutive year with a net worth of $105 billion.\n• Gautam Adani is placed second on the list with a net worth of approximately $92 billion.\n• Savitri Jindal is the richest woman in India with a net worth of $33 billion.\n• The combined wealth of India's top 100 billionaires decreased by 9% to $1 trillion."
+      "data": "Overview\n\nThe Forbes India Rich List 2025 ranks the wealthiest individuals in the country based on their net worth and financial assets. Published annually by Forbes India, this index highlights the shifting fortunes of the nation's elite business leaders. It serves as a crucial barometer of economic trends, corporate performance, and wealth concentration in India. The 2025 edition provides deep insights into how market volatility and currency fluctuations impact the country's top billionaires."
     },
     {
       "type": "text",
-      "data": "• मुकेश अंबानी 105 अरब डॉलर की कुल संपत्ति के साथ लगातार 15वें वर्ष भारत के सबसे अमीर व्यक्ति बने रहे हैं।\n• लगभग 92 अरब डॉलर की संपत्ति के साथ गौतम अडानी सूची में दूसरे स्थान पर हैं।\n• सावित्री जिंदल 33 अरब डॉलर की कुल संपत्ति के साथ भारत की सबसे अमीर महिला हैं।\n• भारत के शीर्ष 100 अरबपतियों की संयुक्त संपत्ति 9% घटकर 1 ट्रिलियन डॉलर रह गई है।"
+      "data": "परिचय\n\nफोर्ब्स इंडिया रिच लिस्ट 2025 देश के सबसे अमीर व्यक्तियों को उनकी कुल संपत्ति और वित्तीय परिसंपत्तियों के आधार पर रैंक करती है। फोर्ब्स इंडिया द्वारा प्रतिवर्ष प्रकाशित यह सूचकांक देश के विशिष्ट व्यावसायिक नेताओं के बदलते भाग्य को उजागर करता है। यह भारत में आर्थिक रुझानों, कॉर्पोरेट प्रदर्शन और धन संकेंद्रण के एक महत्वपूर्ण पैमाने के रूप में कार्य करता है। 2025 का संस्करण इस बात की गहरी अंतर्दृष्टि प्रदान करता है कि बाजार की अस्थ उतार-चढ़ाव देश के शीर्ष अरबपतियों को कैसे प्रभावित करते हैं।"
     },
     {
       "type": "text",
-      "data": "Who remained the richest woman in India according to Forbes India Rich List 2025?\nA) Roshni Nadar Malhotra\nB) Savitri Jindal\nC) Kiran Mazumdar-Shaw\nD) Falguni Nayar\n\nAnswer: Savitri Jindal"
+      "data": "What it measures\n\n• Evaluates the total net worth of individuals and families based on real-time asset valuations.\n• Tracks publicly traded and privately held shareholdings across various business ventures.\n• Considers market capitalization, stock price movements, and currency exchange rates.\n• Assesses financial performance and strategic investments of major corporate houses."
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• वास्तविक समय की संपत्ति के मूल्यांकन के आधार पर व्यक्तियों और परिवारों की कुल संपत्ति का मूल्यांकन करता है।\n• विभिन्न व्यावसायिक उद्यमों में सार्वजनिक रूप से कारोबार और निजी तौर पर आयोजित शेयरधारिता को ट्रैक करता है।\n• बाजार पूंजीकरण, शेयर मूल्य आंदोलनों और मुद्रा विनिमय दरों पर विचार करता है।\n• प्रमुख कॉर्पोरेट घरानों के वित्तीय प्रदर्शन और रणनीतिक निवेश का आकलन करता है।"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Mukesh Ambani was ranked as India's richest person for the 15th consecutive year.\n• Mukesh Ambani remained India's only centibillionaire with a net worth of $105 billion.\n• Gautam Adani secured the second position with an estimated net worth of $92 billion.\n• Savitri Jindal retained her status as the richest woman in India with $33 billion.\n• The combined wealth of India's top 100 billionaires decreased by 9% to total $1 trillion."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• मुकेश अंबानी को लगातार 15वें वर्ष भारत के सबसे अमीर व्यक्ति के रूप में स्थान दिया गया।\n• मुकेश अंबानी $105 बिलियन की कुल संपत्ति के साथ भारत के एकमात्र सेंटीबिलियनेयर बने रहे।\n• गौतम अडानी ने लगभग $92 बिलियन की कुल संपत्ति के साथ दूसरा स्थान हासिल किया।\n• सावित्री जिंदल ने $33 बिलियन के साथ भारत की सबसे अमीर महिला का दर्जा बरकरार रखा।\n• भारत के शीर्ष 100 अरबपतियों की संयुक्त संपत्ति 9% घटकर कुल $1 ट्रিলियन रह गई।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• The list reflects the impact of a weaker rupee and stock market dip on billionaire wealth.\n• Mukesh Ambani's wealth experienced a 12% decline compared to the previous year.\n• Strategic expansions into artificial intelligence and upcoming public listings indicate ongoing market dominance.\n• The index is a vital standard for questions related to Indian economy and business personalities in competitive exams."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• यह सूची अरबपतियों की संपत्ति पर कमजोर रुपये और शेयर बाजार की गिरावट के प्रभाव को दर्शाती है।\n• पिछले वर्ष की तुलना में मुकेश अंबानी की संपत्ति में 12% की गिरावट आई।\n• कृत्रिम बुद्धिमत्ता में रणनीतिक विस्तार और आगामी सार्वजनिक लिस्टिंग निरंतर बाजार प्रभुत्व का संकेत देती हैं।\n• यह सूचकांक प्रतियोगी परीक्षाओं में भारतीय अर्थव्यवस्था और व्यावसायिक व्यक्तित्वों से संबंधित प्रश्नों के लिए एक महत्वपूर्ण मानक है।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWho remained the richest woman in India according to Forbes India Rich List 2025?\n1) Roshni Nadar Malhotra\n2) Savitri Jindal\n3) Kiran Mazumdar-Shaw\n4) Falguni Nayar\n\nAnswer: Savitri Jindal"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nफोर्ब्स इंडिया रिच लिस्ट 2025 के अनुसार भारत में सबसे अमीर महिला कौन बनी रहीं?\n1) रोशनी नडार मल्होत्रा\n2) सावित्री जिंदल\n3) किरण मजूमदार-शॉ\n4) फाल्गुनी नायर\n\nउत्तर: सावित्री जिंदल"
     }
   ]
 }

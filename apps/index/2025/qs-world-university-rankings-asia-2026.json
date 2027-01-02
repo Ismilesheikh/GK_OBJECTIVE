@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "5226408e21c95473",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "क्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: एशिया 2026",
+      "by": "क्वाक्वेरेली साइमंड्स (क्यूएस)",
+      "first": "हांगकांग विश्वविद्यालय",
+      "india": "आईआईटी दिल्ली – 59"
+    },
+    "key": "5226408e21c95473"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "QS World University Rankings: Asia 2026",
+      "heading": "QS World University Rankings: Asia 2026\nक्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: एशिया 2026",
       "right": "2025",
       "left": "Quacquarelli Symonds (QS)"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Quacquarelli Symonds (QS)"
+          "Released by / जारीकर्ता",
+          "Quacquarelli Symonds (QS)\nक्वाक्वेरेली साइमंड्स (क्यूएस)"
         ],
         [
-          "India’s rank",
-          "IIT Delhi – 59"
+          "India’s rank / भारत की रैंक",
+          "IIT Delhi – 59\nआईआईटी दिल्ली – 59"
         ],
         [
-          "1st rank",
-          "University of Hong Kong"
+          "1st rank / प्रथम स्थान",
+          "University of Hong Kong\nहांगकांग विश्वविद्यालय"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe QS World University Rankings: Asia 2026 was released by Quacquarelli Symonds, evaluating over 1,500 institutions across 25 Asian countries. The University of Hong Kong secured the top spot globally in this edition. India demonstrated a strong academic presence with 294 universities ranked overall, second only to China. The index highlights Asia's growing influence and excellence in global higher education."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nक्यूएस वर्ल्ड यूनिवर्सिटी रैंकिंग: एशिया 2026 को क्वाक्वेरेली साइमंड्स द्वारा जारी किया गया, जिसमें 25 एशियाई देशों के 1,500 से अधिक संस्थानों का मूल्यांकन किया गया। इस संस्करण में हांगकांग विश्वविद्यालय ने वैश्विक स्तर पर शीर्ष स्थान हासिल किया। भारत ने कुल 294 रैंक वाले विश्वविद्यालयों के साथ अपनी मजबूत शैक्षणिक उपस्थिति का प्रदर्शन किया, जो चीन के बाद दूसरे स्थान पर है। यह सूचकांक वैश्विक उच्च शिक्षा में एशिया के बढ़ते प्रभाव और उत्कृष्टता को उजागर करता है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Academic reputation based on global surveys of academics\n• Employer reputation assessing graduate employability\n• Faculty-to-student ratio reflecting teaching commitment\n• Research output measured through citations and papers per faculty\n• Proportion of international faculty and international students"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• शिक्षाविदों के वैश्विक सर्वेक्षणों के आधार पर शैक्षणिक प्रतिष्ठा\n• स्नातक की रोजगार क्षमता का आकलन करने वाली नियोक्ता प्रतिष्ठा\n• शिक्षण प्रतिबद्धता को दर्शाने वाला संकाय-छात्र अनुपात\n• प्रतिक्रियाओं और प्रति संकाय पत्रों के माध्यम से मापा गया अनुसंधान आउटपुट\n• अंतर्राष्ट्रीय संकाय और अंतर्राष्ट्रीय छात्रों का अनुपात"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• IIT Delhi secured the 59th rank, leading Indian institutions\n• IISc Bengaluru was placed at the 64th rank\n• India had 294 universities ranked overall, placing second behind China\n• India stood out prominently for having the highest proportion of staff with PhDs"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• भारतीय संस्थानों का नेतृत्व करते हुए आईआईटी दिल्ली ने 59वां रैंक हासिल किया\n• आईआईएससी बेंगलुरु को 64वें रैंक पर रखा गया\n• भारत के कुल 294 विश्वविद्यालयों को रैंक किया गया, जो चीन के बाद दूसरे स्थान पर है\n• भारत पीएचडी धारक कर्मचारियों का उच्चतम अनुपात रखने के लिए प्रमुखता से उभरा"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published annually by Quacquarelli Symonds (QS)\n• Evaluates higher education institutions across Asian countries\n• Measures research impact, teaching quality, and internationalization\n• Serves as a key benchmark for students and institutions in Asia"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• क्वाक्वेरेली साइमंड्स (क्यूएस) द्वारा प्रतिवर्ष प्रकाशित किया जाता है\n• एशियाई देशों के उच्च शिक्षा संस्थानों का मूल्यांकन करता है\n• अनुसंधान प्रभाव, शिक्षण गुणवत्ता और अंतर्राष्ट्रीयकरण को मापता है\n• एशिया में छात्रों और संस्थानों के लिए एक प्रमुख बेंचमार्क के रूप में कार्य करता है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich country had the highest number of universities in the QS Asia 2026 rankings?\n1) Japan\n2) China\n3) India\n4) South Korea\n\nAnswer: China"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nक्यूएस एशिया 2026 रैंकिंग में किस देश के विश्वविद्यालयों की संख्या सबसे अधिक थी?\n1) जापान\n2) चीन\n3) भारत\n4) दक्षिण कोरिया\n\nउत्तर: चीन"
     }
   ]
 }

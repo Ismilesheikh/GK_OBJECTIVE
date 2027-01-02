@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "f78da16bbcda3178",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "टाइम आउट सिटी लाइफ इंडेक्स 2025",
+      "by": "टाइम आउट",
+      "first": "अबू धाबी",
+      "india": "मुंबई - एशिया का सबसे खुशहाल"
+    },
+    "key": "f78da16bbcda3178"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Time Out City Life Index 2025",
+      "heading": "Time Out City Life Index 2025\nटाइम आउट सिटी लाइफ इंडेक्स 2025",
       "right": "2025",
       "left": "Time Out"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Time Out"
+          "Released by / जारीकर्ता",
+          "Time Out\nटाइम आउट"
         ],
         [
-          "India’s rank",
-          "Mumbai – Asia’s happiest"
+          "India’s rank / भारत की रैंक",
+          "Mumbai – Asia’s happiest\nमुंबई - एशिया का सबसे खुशहाल"
         ],
         [
-          "1st rank",
-          "Abu Dhabi"
+          "1st rank / प्रथम स्थान",
+          "Abu Dhabi\nअबू धाबी"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe City Life Index 2025 was released by Time Out, surveying over 18,000 residents worldwide to evaluate urban living standards. It focuses on citizens' happiness, cultural richness, nightlife, food, and overall quality of life. Mumbai emerged as a major highlight, being recognized as Asia's happiest city. Globally, Abu Dhabi secured the top rank as the world's happiest city."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nटाइम आउट सिटी लाइफ इंडेक्स 2025 को टाइम आउट द्वारा जारी किया गया, जिसमें शहरी जीवन स्तर का मूल्यांकन करने के लिए दुनिया भर के 18,000 से अधिक निवासियों का सर्वेक्षण किया गया। यह नागरिकों की खुशी, सांस्कृतिक समृद्धि, नाइटलाइफ़, भोजन और जीवन की समग्र गुणवत्ता पर ध्यान केंद्रित करता है। मुंबई एक प्रमुख आकर्षण के रूप में उभरा, जिसे एशिया के सबसे खुशहाल शहर के रूप में मान्यता मिली। वैश्विक स्तर पर, अबू धाबी ने दुनिया के सबसे खुशहाल शहर के रूप में शीर्ष रैंक हासिल की।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Overall happiness levels of city residents\n• Local culture and food offerings\n• Nightlife and community spirit\n• Natural beauty and urban serenity"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• शहर के निवासियों का समग्र खुशी का स्तर\n• स्थानीय संस्कृति और खान-पान की पेशकश\n• नाइटलाइफ़ और सामुदायिक भावना\n• प्राकृतिक सौंदर्य और शहरी शांति"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Mumbai was ranked as Asia's happiest city in the 2025 index.\n• 94% of Mumbai residents reported high happiness levels, the highest in the continent."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• 2025 के सूचकांक में मुंबई को एशिया के सबसे खुशहाल शहर के रूप में स्थान दिया गया।\n• मुंबई के 94% निवासियों ने उच्च स्तर की खुशी दर्ज की, जो महाद्वीप में सबसे अधिक है।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• The index is published annually by the UK-based media group Time Out.\n• Abu Dhabi secured the 1st rank globally as the world's happiest city.\n• The survey includes feedback from more than 18,000 urban residents worldwide.\n• It helps in urban studies by highlighting citizen positivity and lifestyle quality."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• यह सूचकांक यूके स्थित मीडिया समूह टाइम आउट द्वारा प्रतिवर्ष प्रकाशित किया जाता है।\n• अबू धाबी ने दुनिया के सबसे खुशहाल शहर के रूप में वैश्विक स्तर पर पहला स्थान हासिल किया।\n• सर्वेक्षण में दुनिया भर के 18,000 से अधिक शहरी निवासियों की प्रतिक्रिया शामिल है।\n• यह नागरिक सकारात्मकता और जीवन शैली की गुणवत्ता को उजागर करके शहरी अध्ययन में मदद करता है।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich Indian city emerged as Asia's happiest city in the City Life Index 2025?\n1) Mumbai\n2) Delhi\n3) Bengaluru\n4) Hyderabad\n\nAnswer: Mumbai"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nसिटी लाइफ इंडेक्स 2025 में कौन सा भारतीय शहर एशिया के सबसे खुशहाल शहर के रूप में उभरा?\n1) मुंबई\n2) दिल्ली\n3) बेंगलुरु\n4) हैदराबाद\n\nउत्तर: मुंबई"
     }
   ]
 }

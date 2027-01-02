@@ -4,36 +4,83 @@
       "Index",
       "2025"
     ],
-    "key": "46b804aedc38be71",
-    "pending": true
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "कमिटमेंट टू डेवलपमेंट इंडेक्स 2025",
+      "by": "सेंटर फॉर ग्लोबल डेवलपमेंट",
+      "first": "स्वीडन",
+      "india": "36वां"
+    },
+    "key": "46b804aedc38be71"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Commitment to Development Index 2025",
+      "heading": "Commitment to Development Index 2025\nकमिटमेंट टू डेवलपमेंट इंडेक्स 2025",
       "right": "2025",
       "left": "Centre for Global Development"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Centre for Global Development"
+          "Released by / जारीकर्ता",
+          "Centre for Global Development\nसेंटर फॉर ग्लोबल डेवलपमेंट"
         ],
         [
-          "India’s rank",
-          "36"
+          "India’s rank / भारत की रैंक",
+          "36\n36वां"
         ],
         [
-          "1st rank",
-          "Sweden"
+          "1st rank / प्रथम स्थान",
+          "Sweden\nस्वीडन"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe Commitment to Development Index 2025, released by the Centre for Global Development, ranks global economies on policies affecting international prosperity and development. It evaluates rich and emerging nations across multiple policy pillars to understand their broader impact on the developing world. In the 2025 edition, India secured the 36th position globally among the evaluated economies. The report highlights critical trends such as a reduction in foreign aid by wealthy nations, making policy alignment crucial for global stability."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nसेंटर फॉर ग्लोबल डेवलपमेंट द्वारा जारी कमिटमेंट टू डेवलपमेंट इंडेक्स 2025 वैश्विक अर्थव्यवस्थाओं को उनकी उन नीतियों के आधार पर रैंक करता है जो अंतरराष्ट्रीय समृद्धि और विकास को प्रभावित करती हैं। यह सूचकांक विकसित और उभरते हुए राष्ट्रों का विकासशील दुनिया पर पड़ने वाले प्रभाव का आकलन करता है। 2025 के संस्करण में, भारत ने मूल्यांकन की गई अर्थव्यवस्थाओं में वैश्विक स्तर पर 36वां स्थान प्राप्त किया है। यह रिपोर्ट धनी देशों द्वारा विदेशी सहायता में कमी जैसे महत्वपूर्ण रुझानों पर प्रकाश डालती है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Measures government policies affecting global development across eight distinct areas.\n• Covers core areas including development finance, international trade, and migration policies.\n• Evaluates global engagement in environment, public health, international security, and technology transfer."
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• आठ अलग-अलग क्षेत्रों में वैश्विक विकास को प्रभावित करने वाली सरकारी नीतियों को मापता है।\n• इसमें विकास वित्त, अंतरराष्ट्रीय व्यापार और प्रवासन नीतियों जैसे प्रमुख क्षेत्र शामिल हैं।\n• पर्यावरण, सार्वजनिक स्वास्थ्य, अंतरराष्ट्रीय सुरक्षा और प्रौद्योगिकी हस्तांतरण में वैश्विक भागीदारी का मूल्यांकन करता है।"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India achieved the 36th overall rank in the Commitment to Development Index 2025.\n• Demonstrated strong performance in the Environment category, securing a position in the Top 10.\n• Identified areas for improvement, particularly highlighting weaknesses in Development Finance and Trade."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• भारत ने कमिटमेंट टू डेवलपमेंट इंडेक्स 2025 में कुल मिलाकर 36वां स्थान हासिल किया।\n• पर्यावरण श्रेणी में बेहतरीन प्रदर्शन करते हुए शीर्ष 10 में अपनी जगह बनाई।\n• विकास वित्त और व्यापार के क्षेत्र में कमजोरियों को उजागर करते हुए सुधार के क्षेत्रों की पहचान की।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• The index is published by the Centre for Global Development.\n• Sweden secured the 1st rank in the 2025 edition of the index.\n• Major economies like the US and China were ranked 28th and 34th respectively."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• यह सूचकांक सेंटर फॉर ग्लोबल डेवलपमेंट द्वारा प्रकाशित किया जाता है।\n• इस सूचकांक के 2025 संस्करण में स्वीडन ने पहला स्थान हासिल किया।\n• अमेरिका और चीन जैसी प्रमुख अर्थव्यवस्थाएं क्रमशः 28वें और 34वें स्थान पर रहीं।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhat was India’s overall position in the Commitment to Development Index (CDI) 2025?\n1) 28th\n2) 30th\n3) 34th\n4) 36th\n\nAnswer: 36th"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nकमिटमेंट टू डेवलपमेंट इंडेक्स (CDI) 2025 में भारत की समग्र स्थिति क्या थी?\n1) 28वां\n2) 30वां\n3) 34वां\n4) 36वां\n\nउत्तर: 36वां"
     }
   ]
 }

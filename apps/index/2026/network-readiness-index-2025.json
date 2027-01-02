@@ -4,48 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "Network Readiness Index 2025|https://currentaffairs.bankexamstoday.com/2026/02/network-readiness-index-2025-usa-tops.html|45th (Score: 54.43)|USA",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "नेटवर्क रीडनेस इंडेक्स 2025",
+      "by": "पोर्टुलान्स इंस्टीट्यूट",
+      "first": "संयुक्त राज्य अमेरिका",
+      "india": "45वां (स्कोर: 54.43)"
+    },
+    "key": "77489ed97ae0b8d3"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Network Readiness Index 2025",
+      "heading": "Network Readiness Index 2025\nनेटवर्क रीडनेस इंडेक्स 2025",
       "right": "2026",
       "left": "Portulans Institute"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Portulans Institute"
+          "Released by / जारीकर्ता",
+          "Portulans Institute\nपोर्टुलान्स इंस्टीट्यूट"
         ],
         [
-          "India’s rank",
-          "45th (Score: 54.43)"
+          "India’s rank / भारत की रैंक",
+          "45th (Score: 54.43)\n45वां (स्कोर: 54.43)"
         ],
         [
-          "1st rank",
-          "USA"
+          "1st rank / प्रथम स्थान",
+          "USA\nसंयुक्त राज्य अमेरिका"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• The Portulans Institute released the Network Readiness Index 2025 on 4 February 2026.\n• The USA topped the list, followed by Finland, Denmark, and Sweden.\n• India ranked 45th among 127 economies, improving by 4 places from its 2024 rank with a score of 54.43/100.\n• India excelled in telecom investment, AI publications, ICT services exports, and e-commerce legislation.\n• India lagged in privacy (101st), gender divide (96th), and governance indicators."
+      "data": "Overview\n\nThe Network Readiness Index 2025, released by the Portulans Institute, evaluates how well economies leverage Information and Communication Technology (ICT) for sustainable development and competitiveness. The index assesses performance across multiple pillars, including technology, people, governance, and impact. Published annually, it serves as a crucial benchmark for policymakers to understand digital maturity and bridge technology gaps globally. In the 2025 edition, a total of 127 economies were ranked based on their digital ecosystems."
     },
     {
       "type": "text",
-      "data": "• पोर्टुलान्स इंस्टीट्यूट ने 4 फरवरी 2026 को नेटवर्क रेडीनेस इंडेक्स 2025 जारी किया।\n• इस सूची में अमेरिका शीर्ष पर रहा, जिसके बाद फिनलैंड, डेनमार्क और स्वीडन का स्थान है।\n• भारत 127 अर्थव्यवस्थाओं में 45वें स्थान पर रहा, जो 54.43/100 के स्कोर के साथ 2024 से 4 स्थान ऊपर है।\n• भारत ने दूरसंचार निवेश, एआई प्रकाशनों, आईसीटी सेवा निर्यात और ई-कॉमर्स कानून में उत्कृष्ट प्रदर्शन किया।\n• भारत गोपनीयता (101वें), लैंगिक विभाजन (96वें) और शासन संकेतकों में पीछे रहा।"
+      "data": "परिचय\n\nपोर्टुलान्स इंस्टीट्यूट द्वारा जारी नेटवर्क रीडनेस इंडेक्स 2025, यह मूल्यांकन करता है कि अर्थव्यवस्थाएं सतत विकास और प्रतिस्पर्धा के लिए सूचना और संचार प्रौद्योगिकी (आईसीटी) का कितना अच्छा उपयोग करती हैं। यह सूचकांक प्रौद्योगिकी, लोग, शासन और प्रभाव सहित कई स्तंभों पर प्रदर्शन का आकलन करता है। प्रतिवर्ष प्रकाशित होने वाला यह सूचकांक नीति निर्माताओं के लिए डिजिटल परिपक्वता को समझने और वैश्विक स्तर पर प्रौद्योगिकी अंतर को पाटने का एक महत्वपूर्ण पैमाना है। 2025 के संस्करण में, कुल 127 अर्थव्यवस्थाओं को उनके डिजिटल पारिस्थितिक तंत्र के आधार पर रैंक किया गया था।"
     },
     {
       "type": "text",
-      "data": "What is India’s rank in the Network Readiness Index 2025 among 127 economies?\nA) a) 40th\nB) b) 42nd\nC) c) 45th\nD) d) 48th\n\nAnswer: c) 45th"
+      "data": "What it measures\n\n• Evaluates the preparedness of countries in utilizing ICT for competitiveness and well-being.\n• Assesses four core pillars: Technology, People, Governance, and Impact.\n• Measures indicators such as access to digital infrastructure, affordability, and digital skills.\n• Analyzes the adoption of advanced technologies like AI and e-commerce legislation by governments and businesses.\n• Measures socio-economic impacts including Sustainable Development Goals and inclusion."
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• प्रतिस्पर्धात्मकता और कल्याण के लिए आईसीटी का उपयोग करने में देशों की तैयारी का मूल्यांकन करता है।\n• चार मुख्य स्तंभों का आकलन करता है: प्रौद्योगिकी, लोग, शासन और प्रभाव।\n• डिजिटल बुनियादी ढांचे तक पहुंच, सामर्थ्य और डिजिटल कौशल जैसे संकेतकों को मापता है।\n• सरकारों और व्यवसायों द्वारा एआई और ई-कॉमर्स कानूनों जैसी उन्नत प्रौद्योगिकियों को अपनाने का विश्लेषण करता है।\n• सतत विकास लक्ष्यों और समावेशन सहित सामाजिक-आर्थिक प्रभावों को मापता है।"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India ranked 45th out of 127 economies globally with a score of 54.43 out of 100.\n• The country climbed 4 places compared to its ranking in the previous year.\n• India excelled globally in areas such as telecom investment, AI publications, and ICT services exports.\n• The nation demonstrated strong performance in digital infrastructure, e-commerce legislation, and innovation capacity.\n• Significant challenges remain, notably in privacy ranking 101st and gender divide ranking 96th."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• भारत 100 में से 54.43 के स्कोर के साथ वैश्विक स्तर पर 127 अर्थव्यवस्थाओं में 45वें स्थान पर रहा।\n• देश ने पिछले वर्ष की अपनी रैंकिंग की तुलना में 4 स्थानों की छलांग लगाई।\n• भारत ने दूरसंचार निवेश, एआई प्रकाशनों और आईसीटी सेवाओं के निर्यात जैसे क्षेत्रों में वैश्विक स्तर पर उत्कृष्ट प्रदर्शन किया।\n• राष्ट्र ने डिजिटल बुनियादी ढांचे, ई-कॉमर्स कानून और नवाचार क्षमता में मजबूत प्रदर्शन का प्रदर्शन किया।\n• गोपनीयता में 101वें और लिंग विभाजन में 96वें स्थान पर रहने के साथ, महत्वपूर्ण चुनौतियां अभी भी बनी हुई हैं।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• The index is published annually by the Portulans Institute.\n• The USA secured the 1st rank in the 2025 edition, showcasing a robust digital ecosystem.\n• India's rank improved to 45th position among 127 economies.\n• India's key strengths lie in telecom investment, AI publications, and ICT services exports.\n• India's notable weaknesses include lower rankings in privacy and the gender divide."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• यह सूचकांक प्रतिवर्ष पोर्टुलान्स इंस्टीट्यूट द्वारा प्रकाशित किया जाता है।\n• संयुक्त राज्य अमेरिका ने 2025 के संस्करण में पहला स्थान हासिल किया, जो एक मजबूत डिजिटल पारिस्थितिक तंत्र को दर्शाता है।\n• 127 अर्थव्यवस्थाओं में भारत की रैंक सुधरकर 45वें स्थान पर पहुंच गई।\n• भारत की मुख्य ताकतें दूरसंचार निवेश, एआई प्रकाशन और आईसीटी सेवा निर्यात में हैं।\n• भारत की उल्लेखनीय कमजोरियों में गोपनीयता और लिंग विभाजन में कम रैंकिंग शामिल हैं।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nIndia’s rank in the Network Readiness Index 2025 among 127 economies is:\n1) 40th\n2) 42nd\n3) 45th\n4) 48th\n\nAnswer: 45th"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\n127 अर्थव्यवस्थाओं में नेटवर्क रीडनेस इंडेक्स 2025 में भारत की रैंक क्या है?\n1) 40वीं\n2) 42वीं\n3) 45वीं\n4) 48वीं\n\nउत्तर: 45वीं"
     }
   ]
 }

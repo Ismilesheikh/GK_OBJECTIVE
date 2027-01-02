@@ -4,48 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "Henley Passport Index 2026|https://currentaffairs.bankexamstoday.com/2026/01/india-ranks-80th-in-worlds-strongest.html|80th|Singapore",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "हेनले पासपोर्ट सूचकांक 2026",
+      "by": "हेनले एंड पार्टनरर्स",
+      "first": "सिंगापुर",
+      "india": "80वां"
+    },
+    "key": "7d157d4639c38281"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Henley Passport Index 2026",
+      "heading": "Henley Passport Index 2026\nहेनले पासपोर्ट सूचकांक 2026",
       "right": "2026",
       "left": "Henley & Partners"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Henley & Partners"
+          "Released by / जारीकर्ता",
+          "Henley & Partners\nहेनले एंड पार्टनरर्स"
         ],
         [
-          "India’s rank",
-          "80th"
+          "India’s rank / भारत की रैंक",
+          "80th\n80वां"
         ],
         [
-          "1st rank",
-          "Singapore"
+          "1st rank / प्रथम स्थान",
+          "Singapore\nसिंगापुर"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• India climbed five spots to secure the 80th rank in the Henley Passport Index 2026.\n• Indian passport holders have visa-free or visa-on-arrival access to 55 destinations.\n• Singapore retained the top spot globally for the third consecutive year with access to 192 destinations.\n• India shares its 80th rank with Algeria and Niger."
+      "data": "Overview\n\nThe Henley Passport Index 2026, released by Henley & Partners, evaluates global passports based on the number of destinations their holders can access without a prior visa. Singapore secured the top position globally for the third consecutive year, offering visa-free or visa-on-arrival entry to 192 destinations. India climbed five spots to achieve the 80th rank, sharing it with Algeria and Niger with access to 55 destinations. This index is published regularly to provide a comprehensive view of global mobility and international diplomatic ties."
     },
     {
       "type": "text",
-      "data": "• हेनले पासपोर्ट इंडेक्स 2026 में भारत पांच स्थान चढ़कर 80वें स्थान पर पहुंच गया है।\n• भारतीय पासपोर्ट धारक 55 गंतव्यों की यात्रा बिना पूर्व वीजा के कर सकते हैं।\n• सिंगापुर ने 192 गंतव्यों के साथ लगातार तीसरे वर्ष वैश्विक स्तर पर शीर्ष स्थान बरकरार रखा।\n• भारत अल्जीरिया और नाइजर के साथ अपना 80वां स्थान साझा करता है।"
+      "data": "परिचय\n\nहेनले एंड पार्टनरर्स द्वारा जारी हेनले पासपोर्ट सूचकांक 2026 वैश्विक पासपोर्टों का मूल्यांकन उन गंतव्यों की संख्या के आधार पर करता है जहाँ उनके धारक बिना पूर्व वीज़ा के जा सकते हैं। सिंगापुर ने 192 गंतव्यों तक वीज़ा-मुक्त पहुँच के साथ लगातार तीसरे वर्ष वैश्विक स्तर पर शीर्ष स्थान हासिल किया। भारत पांच स्थान चढ़कर 80वें स्थान पर पहुंच गया और अल्जीरिया तथा नाइजर के साथ 55 गंतव्यों की पहुँच के साथ इस रैंक को साझा करता है। यह सूचकांक वैश्विक गतिशीलता और अंतरराष्ट्रीय राजनयिक संबंधों का व्यापक दृष्टिकोण प्रदान करने के लिए प्रकाशित किया जाता है।"
     },
     {
       "type": "text",
-      "data": "What rank did India secure in the Henley Passport Index 2026?\nA) a) 75th\nB) b) 78th\nC) c) 80th\nD) d) 85th\n\nAnswer: c) 80th"
+      "data": "What it measures\n\n• Measures global passport strength based on visa-free and visa-on-arrival access\n• Evaluates international travel freedom for citizens of various countries\n• Reflects the strength of diplomatic relations between nations\n• Tracks historical changes in global mobility over time"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• वीज़ा-मुक्त और आगमन पर वीज़ा पहुँच के आधार पर वैश्विक पासपोर्ट शक्ति को मापता है\n• विभिन्न देशों के नागरिकों के लिए अंतरराष्ट्रीय यात्रा की स्वतंत्रता का मूल्यांकन करता है\n• राष्ट्रों के बीच राजनयिक संबंधों की मजबूती को दर्शाता है\n• समय के साथ वैश्विक गतिशीलता में ऐतिहासिक परिवर्तनों को ट्रैक करता है"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India secured the 80th rank in the Henley Passport Index 2026, improving from 85th in 2025\n• Indian passport holders currently have visa-free or visa-on-arrival access to 55 destinations\n• India shares its 80th position with Algeria and Niger\n• The improvement in rank reflects stronger diplomatic ties and gradual growth in global mobility"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• भारत ने हेनले पासपोर्ट सूचकांक 2026 में 80वां स्थान प्राप्त किया, जो 2025 में 85वें स्थान से सुधार है\n• भारतीय पासपोर्ट धारकों को वर्तमान में 55 गंतव्यों तक वीज़ा-मुक्त या आगमन पर वीज़ा पहुँच प्राप्त है\n• भारत अपनी 80वीं रैंक अल्जीरिया और नाइजर के साथ साझा करता है\n• रैंक में सुधार मजबूत राजनयिक संबंधों और वैश्विक गतिशीलता में क्रमिक वृद्धि को दर्शाता है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• The index is published by Henley & Partners\n• Singapore ranked 1st globally with access to 192 destinations\n• India's rank in 2026 is 80th with 55 accessible destinations\n• The index highlights the dominance of Asian nations among the strongest passports"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• यह सूचकांक हेनले एंड पार्टनरर्स द्वारा प्रकाशित किया जाता है\n• सिंगापुर 192 गंतव्यों तक पहुँच के साथ वैश्विक स्तर पर पहले स्थान पर रहा\n• 2026 में भारत की रैंक 55 सुलभ गंतव्यों के साथ 80वीं है\n• यह सूचकांक सबसे मजबूत पासपोर्टों में एशियाई देशों के वर्चस्व को उजागर करता है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhat rank did India secure in the Henley Passport Index 2026?\n1) 75th\n2) 78th\n3) 80th\n4) 85th\n\nAnswer: 80th"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nहेनले पासपोर्ट सूचकांक 2026 में भारत ने कौन सा स्थान प्राप्त किया?\n1) 75वां\n2) 78वां\n3) 80वां\n4) 85वां\n\nउत्तर: 80वां"
     }
   ]
 }

@@ -4,48 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "QS Best Student Cities 2026 (Affordability)|https://currentaffairs.bankexamstoday.com/2026/02/delhi-most-affordable-city-for.html|— (Delhi ranked 1st city)|Delhi (India)",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "QS बेस्ट स्टूडेंट सिटीज 2026 (किफायतीपन)",
+      "by": "क्वाक्वेरेली साइमंड्स",
+      "first": "दिल्ली",
+      "india": "दिल्ली (शीर्ष स्थान)"
+    },
+    "key": "5ed73091f62ef159"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "QS Best Student Cities 2026 (Affordability)",
+      "heading": "QS Best Student Cities 2026 (Affordability)\nQS बेस्ट स्टूडेंट सिटीज 2026 (किफायतीपन)",
       "right": "2026",
       "left": "Quacquarelli Symonds (with partners)"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Quacquarelli Symonds (with partners)"
+          "Released by / जारीकर्ता",
+          "Quacquarelli Symonds (with partners)\nक्वाक्वेरेली साइमंड्स"
         ],
         [
-          "India’s rank",
-          "— (Delhi ranked 1st city)"
+          "India’s rank / भारत की रैंक",
+          "— (Delhi ranked 1st city)\nदिल्ली (शीर्ष स्थान)"
         ],
         [
-          "1st rank",
-          "Delhi (India)"
+          "1st rank / प्रथम स्थान",
+          "Delhi (India)\nदिल्ली"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• The 'India’s 155 Million Student Mandate' report was released on 4 February 2026 by Knight Frank, Deloitte India, and QS.\n• Delhi ranked #1 globally in affordability for international students under the QS Best Student Cities 2026 index.\n• Mumbai ranked #11 and Bengaluru ranked #15 globally for affordability.\n• The report highlights India's advantage in low tuition fees, cheaper housing, and favorable living costs."
+      "data": "Overview\n\nThe QS Best Student Cities index evaluates global educational hubs based on affordability, desirability, and student voice. Published annually, it helps international students identify study destinations offering the best balance of living costs and academic quality. In the 2026 rankings, Indian cities made a remarkable mark in affordability due to low tuition fees and favorable living expenses. This highlights India's emergence as a cost-effective and globally accessible higher education destination."
     },
     {
       "type": "text",
-      "data": "• 4 फरवरी 2026 को नाइट फ्रैंक, डेलोइट इंडिया और क्यूएस द्वारा 'इंडियाज 155 मिलियन स्टूडेंट मैंडेट' रिपोर्ट जारी की गई।\n• क्यूएस बेस्ट स्टूडेंट सिटीज 2026 इंडेक्स के तहत अंतरराष्ट्रीय छात्रों के लिए वहनीयता (affordability) में दिल्ली को वैश्विक स्तर पर #1 स्थान मिला।\n• मुंबई को #11 और बेंगलुरु को #15 स्थान मिला।\n• रिपोर्ट में कम ट्यूशन फीस, सस्ते आवास और अनुकूल रहने की लागत में भारत के लाभ पर प्रकाश डाला गया है।"
+      "data": "परिचय\n\nQS बेस्ट स्टूडेंट सिटीज इंडेक्स किफायतीपन, आकर्षण और छात्रों की राय के आधार पर वैश्विक शैक्षणिक केंद्रों का मूल्यांकन करता है। यह प्रतिवर्ष प्रकाशित होता है और अंतरराष्ट्रीय छात्रों को रहने के खर्च और शैक्षणिक गुणवत्ता के बेहतरीन संतुलन वाले गंतव्य चुनने में मदद करता है। 2026 की रैंकिंग में, कम ट्यूशन फीस और अनुकूल रहने के खर्च के कारण भारतीय शहरों ने किफायतीपन में उल्लेखनीय स्थान प्राप्त किया। यह किफायती और वैश्विक स्तर पर सुलभ उच्च शिक्षा गंतव्य के रूप में भारत के उभरने को रेखांकित करता है।"
     },
     {
       "type": "text",
-      "data": "According to the QS Best Student Cities 2026 index, which city ranked #1 globally for affordability for international students?\nA) a) Bengaluru\nB) b) Mumbai\nC) c) Delhi\nD) d) Hyderabad\n\nAnswer: c"
+      "data": "What it measures\n\n• Measures affordability including tuition fees and living costs for students\n• Evaluates desirability based on safety, pollution, and quality of living\n• Considers the student mix, diversity, and friendliness of the host city\n• Incorporates student voice reflecting the direct feedback of current students"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• छात्रों के लिए ट्यूशन फीस और रहने की लागत सहित किफायतीपन को मापता है\n• सुरक्षा, प्रदूषण और जीवन की गुणवत्ता के आधार पर आकर्षण का मूल्यांकन करता है\n• मेजबान शहर के छात्र मिश्रण, विविधता और मित्रता पर विचार करता है\n• वर्तमान छात्रों की प्रत्यक्ष प्रतिक्रिया को दर्शाने वाले छात्र विचारों को शामिल करता है"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Delhi secured the 1st rank globally in affordability for international students\n• Mumbai secured the 11th rank in the affordability index globally\n• Bengaluru secured the 15th rank, showing a strong presence of Indian cities"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• अंतरराष्ट्रीय छात्रों के लिए किफायतीपन के मामले में दिल्ली ने वैश्विक स्तर पर पहला रैंक हासिल किया\n• मुंबई ने वैश्विक स्तर पर किफायतीपन सूचकांक में 11वां रैंक हासिल किया\n• बेंगलुरु ने 15वां रैंक हासिल किया, जो भारतीय शहरों की मजबूत उपस्थिति को दर्शाता है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by Quacquarelli Symonds evaluating global student cities annually\n• Delhi ranked 1st globally in affordability for international students in the 2026 index\n• Indian cities excel globally due to low tuition fees and cheaper housing compared to Western nations"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• वैश्विक छात्र शहरों का वार्षिक मूल्यांकन करने वाले क्वाक्वेरेली साइमंड्स द्वारा प्रकाशित\n• 2026 सूचकांक में अंतरराष्ट्रीय छात्रों के लिए किफायतीपन के मामले में दिल्ली वैश्विक स्तर पर पहले स्थान पर रही\n• पश्चिमी देशों की तुलना में कम ट्यूशन फीस और सस्ते आवास के कारण भारतीय शहर वैश्विक स्तर पर आगे हैं"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nAccording to the QS Best Student Cities 2026 index, which city ranked #1 globally for affordability for international students?\n1) Bengaluru\n2) Mumbai\n3) Delhi\n4) Hyderabad\n\nAnswer: Delhi"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nQS बेस्ट स्टूडेंट सिटीज 2026 इंडेक्स के अनुसार, अंतरराष्ट्रीय छात्रों के लिए किफायतीपन के मामले में किस शहर ने वैश्विक स्तर पर पहला स्थान प्राप्त किया?\n1) बेंगलुरु\n2) मुंबई\n3) दिल्ली\n4) हैदराबाद\n\nउत्तर: दिल्ली"
     }
   ]
 }

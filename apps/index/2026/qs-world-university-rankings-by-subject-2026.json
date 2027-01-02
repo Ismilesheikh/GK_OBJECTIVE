@@ -4,48 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "QS World University Rankings by Subject 2026|https://currentaffairs.bankexamstoday.com/2026/03/qs-world-university-rankings-by-subject.html|4th|University of Oxford UK",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "QS विश्व विश्वविद्यालय विषय रैंकिंग 2026",
+      "by": "QS क्वाक्वेरelli साइमंड्स",
+      "first": "ऑक्सफोर्ड विश्वविद्यालय यूके",
+      "india": "चौथा"
+    },
+    "key": "a55cf193cc7ab112"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "QS World University Rankings by Subject 2026",
+      "heading": "QS World University Rankings by Subject 2026\nQS विश्व विश्वविद्यालय विषय रैंकिंग 2026",
       "right": "2026",
       "left": "QS Quacquarelli Symonds"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "QS Quacquarelli Symonds"
+          "Released by / जारीकर्ता",
+          "QS Quacquarelli Symonds\nQS क्वाक्वेरelli साइमंड्स"
         ],
         [
-          "India’s rank",
-          "4th"
+          "India’s rank / भारत की रैंक",
+          "4th\nचौथा"
         ],
         [
-          "1st rank",
-          "University of Oxford UK"
+          "1st rank / प्रथम स्थान",
+          "University of Oxford UK\nऑक्सफोर्ड विश्वविद्यालय यूके"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• QS Quacquarelli Symonds released the QS World University Rankings by Subject 2026 on 25 March 2026.\n• India recorded the highest improvement rate globally with 44% of entries climbing, emerging as the 4th largest system with 99 institutions.\n• IIM Ahmedabad ranked 21st in Business & Marketing, while JGU achieved 35th in Law, the best ever for an Indian law school."
+      "data": "Overview\n\nThe QS World University Rankings by Subject 2026 evaluates the performance of top global institutions across multiple disciplines. Released annually by QS Quacquarelli Symonds, it helps students and academics identify leading centres of learning worldwide. The index measures academic reputation, employer reputation, and research impact using detailed bibliometric indicators. This year, Indian institutions showcased a remarkable surge, particularly in STEM and business subjects."
     },
     {
       "type": "text",
-      "data": "• QS क्वाक्वेरेली साइमंड्स ने 25 मार्च 2026 को QS विश्व विश्वविद्यालय विषय रैंकिंग 2026 जारी की।\n• भारत ने वैश्विक स्तर पर सबसे अधिक सुधार दर दर्ज की, जिसमें 44% प्रविष्टियां ऊपर गईं और यह 99 संस्थानों के साथ चौथा सबसे बड़ा सिस्टम बनकर उभरा।\n• IIM अहमदाबाद बिजनेस एंड मार्केटिंग में 21वें स्थान पर रहा, जबकि JGU कानून में 35वें स्थान पर रहा, जो किसी भारतीय लॉ स्कूल के लिए अब तक का सर्वश्रेष्ठ प्रदर्शन है।"
+      "data": "परिचय\n\nQS विश्व विश्वविद्यालय विषय रैंकिंग 2026 कई विषयों में शीर्ष वैश्विक संस्थानों के प्रदर्शन का मूल्यांकन करती है। QS क्वाक्वेरelli साइमंड्स द्वारा प्रतिवर्ष जारी की जाने वाली यह रैंकिंग छात्रों और विद्वानों को दुनिया भर के प्रमुख शिक्षण केंद्रों की पहचान करने में मदद करती है। यह सूचकांक विस्तृत ग्रंथ सूची संकेतकों का उपयोग करके अकादमिक प्रतिष्ठा, नियोक्ता प्रतिष्ठा और अनुसंधान प्रभाव को मापता है। इस वर्ष, भारतीय संस्थानों ने विशेष रूप से STEM और व्यावसायिक विषयों में उल्लेखनीय वृद्धि प्रदर्शित की।"
     },
     {
       "type": "text",
-      "data": "Which university led Social Sciences & Management globally in QS Rankings 2026?\nA) MIT\nB) Harvard University\nC) Oxford University\nD) Yale University\n\nAnswer: Harvard University"
+      "data": "What it measures\n\n• Academic reputation based on global survey responses\n• Employer reputation assessing graduate employability\n• Research citations per paper reflecting impact\n• H-index measuring the productivity and citation impact of publications\n• International research network strength across borders"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• वैश्विक सर्वेक्षण प्रतिक्रियाओं के आधार पर अकादमिक प्रतिष्ठा\n• स्नातक रोजगार क्षमता का आकलन करने वाली नियोक्ता प्रतिष्ठा\n• प्रभाव को दर्शाने वाले प्रति शोध पत्र उद्धरण\n• प्रकाशनों की उत्पादकता और उद्धरण प्रभाव को मापने वाला एच-इंडेक्स\n• सीमा पार अंतरराष्ट्रीय अनुसंधान नेटवर्क की ताकत"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Ranked 4th globally with 99 institutions and 599 entries\n• Recorded the highest improvement rate worldwide with 44% of entries climbing\n• IIM Ahmedabad secured 21st rank in Business and Marketing\n• IIT Delhi entered the Top 50 in five different engineering subjects\n• JGU achieved 35th rank in Law, marking the best ever for an Indian law school"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• 99 संस्थानों और 599 प्रविष्टियों के साथ वैश्विक स्तर पर चौथा स्थान प्राप्त किया\n• 44% प्रविष्टियों के ऊपर चढ़ने के साथ दुनिया भर में सबसे अधिक सुधार दर दर्ज की\n• IIM अहमदाबाद ने बिजनेस और मार्केटिंग में 21वां स्थान हासिल किया\n• IIT दिल्ली ने पांच अलग-अलग इंजीनियरिंग विषयों में शीर्ष 50 में प्रवेश किया\n• JGU ने कानून में 35वां स्थान हासिल किया, जो किसी भारतीय लॉ स्कूल के लिए अब तक का सर्वश्रेष्ठ है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by QS Quacquarelli Symonds every year\n• Oxford University UK secured the first rank globally\n• India demonstrated strong growth in science, technology, and management fields\n• Private Indian universities like BITS Pilani also showed rising global competitiveness"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• हर साल QS क्वाक्वेरelli साइमंड्स द्वारा प्रकाशित किया जाता है\n• ऑक्सफोर्ड विश्वविद्यालय यूके ने वैश्विक स्तर पर पहला स्थान हासिल किया\n• भारत ने विज्ञान, प्रौद्योगिकी और प्रबंधन क्षेत्रों में मजबूत वृद्धि का प्रदर्शन किया\n• बिट्स पिलानी जैसे निजी भारतीय विश्वविद्यालयों ने भी बढ़ती वैश्विक प्रतिस्पर्धात्मकता दिखाई"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich university led Social Sciences & Management globally in QS Rankings 2026?\n1) MIT\n2) Harvard University\n3) Oxford University\n4) Yale University\n\nAnswer: Harvard University"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nQS रैंकिंग 2026 में किस विश्वविद्यालय ने वैश्विक स्तर पर सामाजिक विज्ञान और प्रबंधन का नेतृत्व किया?\n1) एमआईटी\n2) हार्वर्ड विश्वविद्यालय\n3) ऑक्सफोर्ड विश्वविद्यालय\n4) येल विश्वविद्यालय\n\nउत्तर: हार्वर्ड विश्वविद्यालय"
     }
   ]
 }

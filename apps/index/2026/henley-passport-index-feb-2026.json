@@ -4,48 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "Henley Passport Index (Feb 2026)|https://currentaffairs.bankexamstoday.com/2026/02/henley-passport-index-february-2026.html|75th|Singapore",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "हेनले पासपोर्ट सूचकांक",
+      "by": "हेनले एंड पार्टनरर्स",
+      "first": "सिंगापुर",
+      "india": "75वां"
+    },
+    "key": "0b89efdb56019695"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Henley Passport Index (Feb 2026)",
+      "heading": "Henley Passport Index (Feb 2026)\nहेनले पासपोर्ट सूचकांक",
       "right": "2026",
       "left": "Henley & Partners"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Henley & Partners"
+          "Released by / जारीकर्ता",
+          "Henley & Partners\nहेनले एंड पार्टनरर्स"
         ],
         [
-          "India’s rank",
-          "75th"
+          "India’s rank / भारत की रैंक",
+          "75th\n75वां"
         ],
         [
-          "1st rank",
-          "Singapore"
+          "1st rank / प्रथम स्थान",
+          "Singapore\nसिंगापुर"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• The Henley Passport Index February 2026 edition was released by Henley & Partners using IATA data.\n• India climbed 10 spots to secure the 75th position, despite a slight decline in visa-free access to 56 destinations.\n• Singapore retained the top spot globally with access to 192 destinations.\n• Japan and South Korea shared the second position with access to 187 destinations."
+      "data": "Overview\n\nThe Henley Passport Index for February 2026 was released by Henley & Partners using data from the International Air Transport Association. It measures global passport strength based on the number of destinations citizens can visit without a prior visa. Published periodically, it serves as a crucial benchmark for global mobility and international travel freedom. The latest edition highlights shifting trends in diplomatic relations and passport power worldwide."
     },
     {
       "type": "text",
-      "data": "• हेनले एंड पार्टनर द्वारा IATA डेटा का उपयोग करके हेनले पासपोर्ट इंडेक्स फरवरी 2026 संस्करण जारी किया गया।\n• 56 गंतव्यों तक वीजा-मुक्त पहुंच में मामूली गिरावट के बावजूद, भारत 10 स्थान चढ़कर 75वें स्थान पर पहुंच गया।\n• सिंगापुर 192 गंतव्यों तक पहुंच के साथ वैश्विक स्तर पर शीर्ष स्थान पर बरकरार रहा।\n• जापान और दक्षिण कोरिया ने 187 गंतव्यों तक पहुंच के साथ दूसरा स्थान साझा किया।"
+      "data": "परिचय\n\nहेनले एंड पार्टनरर्स द्वारा फरवरी 2026 का हेनले पासपोर्ट सूचकांक अंतर्राष्ट्रीय हवाई परिवहन संघ के आंकड़ों का उपयोग करके जारी किया गया। यह इस बात के आधार पर वैश्विक पासपोर्ट ताकत को मापता है कि नागरिक बिना पूर्व वीजा के कितने गंतव्यों की यात्रा कर सकते हैं। समय-समय पर प्रकाशित होने वाला यह सूचकांक वैश्विक गतिशीलता और अंतर्राष्ट्रीय यात्रा स्वतंत्रता के लिए एक महत्वपूर्ण मानक के रूप में कार्य करता है। नवीनतम संस्करण दुनिया भर में राजनयिक संबंधों और पासपोर्ट शक्ति में बदलते रुझानों को उजागर करता है।"
     },
     {
       "type": "text",
-      "data": "In the February 2026 edition of the Henley Passport Index, what position did India secure?\nA) 75th\nB) 72nd\nC) 73rd\nD) 80th\n\nAnswer: 75th"
+      "data": "What it measures\n\n• Measures the number of global destinations accessible without a prior visa.\n• Utilizes exclusive data provided by the International Air Transport Association.\n• Evaluates the overall travel freedom and mobility of ordinary passport holders.\n• Ranks 199 different passports across the world based on visa regulations."
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• बिना पूर्व वीजा के सुलभ वैश्विक गंतव्यों की संख्या को मापता है।\n• अंतर्राष्ट्रीय हवाई परिवहन संघ द्वारा प्रदान किए गए विशेष डेटा का उपयोग करता है।\n• सामान्य पासपोर्ट धारकों की समग्र यात्रा स्वतंत्रता और गतिशीलता का मूल्यांकन करता है।\n• वीज़ा नियमों के आधार पर दुनिया भर के 199 अलग-अलग पासपोर्टों को रैंक करता है।"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India secured the 75th rank in the February 2026 edition.\n• This represents a jump of 10 spots compared to the 85th position in 2025.\n• India provides visa-free or visa-on-arrival access to 56 destinations.\n• India's relative standing improved because other countries experienced sharper score drops."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• भारत ने फरवरी 2026 के संस्करण में 75वां स्थान हासिल किया।\n• यह 2025 में 85वें स्थान की तुलना में 10 स्थानों की छलांग को दर्शाता है।\n• भारत 56 गंतव्यों के लिए वीजा-मुक्त या आगमन पर वीजा पहुंच प्रदान करता है।\n• भारत की सापेक्ष स्थिति में सुधार हुआ क्योंकि अन्य देशों के स्कोर में अधिक तेजी से गिरावट आई।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by Henley & Partners using IATA data.\n• Singapore attained the 1st rank with access to 192 destinations.\n• Japan and South Korea shared the 2nd rank with 187 destinations.\n• Traditional powers like the US and UK witnessed further declines in their rankings."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• आईएटीए डेटा का उपयोग करके हेनले एंड पार्टनरर्स द्वारा प्रकाशित किया जाता है।\n• सिंगापुर ने 192 गंतव्यों तक पहुंच के साथ पहला स्थान प्राप्त किया।\n• जापान और दक्षिण कोरिया ने 187 गंतव्यों के साथ दूसरा स्थान साझा किया।\n• अमेरिका और ब्रिटेन जैसी पारंपरिक शक्तियों की रैंकिंग में और गिरावट देखी गई।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nIn the February 2026 edition, what position did India secure in the global passport rankings?\n1) 75th\n2) 72nd\n3) 73rd\n4) 80th\n\nAnswer: 75th"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nफरवरी 2026 के संस्करण में, भारत ने वैश्विक पासपोर्ट रैंकिंग में कौन सा स्थान हासिल किया?\n1) 75वां\n2) 72वां\n3) 73वां\n4) 80वां\n\nउत्तर: 75वां"
     }
   ]
 }

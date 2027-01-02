@@ -4,48 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "CPI Inflation (Dec 2025)|https://currentaffairs.bankexamstoday.com/2026/01/indias-retail-inflation-increased-to.html|1.33% inflation|Below Reserve Bank of India lower limit (2%)",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "सीपीआई मुद्रास्फीति (दिसंबर 2025)",
+      "by": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय",
+      "first": "भारतीय रिजर्व बैंक की निचली सीमा (2%) से नीचे",
+      "india": "1.33% मुद्रास्फीति"
+    },
+    "key": "c8ee923a57ddd44b"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "CPI Inflation (Dec 2025)",
+      "heading": "CPI Inflation (Dec 2025)\nसीपीआई मुद्रास्फीति (दिसंबर 2025)",
       "right": "2026",
       "left": "Ministry of Statistics and Programme Implementation"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Ministry of Statistics and Programme Implementation"
+          "Released by / जारीकर्ता",
+          "Ministry of Statistics and Programme Implementation\nसांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय"
         ],
         [
-          "India’s rank",
-          "1.33% inflation"
+          "India’s rank / भारत की रैंक",
+          "1.33% inflation\n1.33% मुद्रास्फीति"
         ],
         [
-          "1st rank",
-          "Below Reserve Bank of India lower limit (2%)"
+          "1st rank / प्रथम स्थान",
+          "Below Reserve Bank of India lower limit (2%)\nभारतीय रिजर्व बैंक की निचली सीमा (2%) से नीचे"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• India's retail inflation (CPI) rose to 1.33% in December 2025, according to the MoSPI report.\n• This is the fourth consecutive month inflation remained below the RBI's lower tolerance limit of 2%.\n• Consumer Food Price Index (CFPI) stayed negative at -2.71%.\n• Core inflation reached a 28-month high of 4.8%, largely driven by rising gold and silver prices.\n• Kerala recorded the highest state-wise inflation at 9.49%."
+      "data": "Overview\n\nThe Consumer Price Index (CPI) measures retail inflation by tracking changes in the price level of a basket of consumer goods and services purchased by households. Published monthly by the Ministry of Statistics and Programme Implementation, it is a crucial economic indicator used by policymakers to gauge price stability and guide monetary policy. In December 2025, India's retail inflation stood at 1.33%, remaining below the Reserve Bank of India's lower tolerance limit for the fourth consecutive month. This trend provides important insights into domestic consumption, purchasing power, and macroeconomic health."
     },
     {
       "type": "text",
-      "data": "• MoSPI रिपोर्ट के अनुसार दिसंबर 2025 में भारत की खुदरा मुद्रास्फीति (CPI) बढ़कर 1.33% हो गई।\n• यह लगातार चौथा महीना है जब मुद्रास्फीति RBI की 2% की निचली सहनशीलता सीमा से नीचे रही।\n• खाद्य मूल्य सूचकांक (CFPI) नकारात्मक रूप से -2.71% पर रहा।\n• मुख्य मुद्रास्फीति (कोर इन्फ्लेशन) सोने और चांदी की कीमतों में तेजी के कारण 28 महीने के उच्चतम स्तर 4.8% पर पहुंच गई।\n• केरल ने 9.49% पर सबसे अधिक राज्य-वार मुद्रास्फीति दर्ज की।"
+      "data": "परिचय\n\nउपभोक्ता मूल्य सूचकांक (सीपीआई) परिवारों द्वारा खरीदे जाने वाले उपभोक्ता सामानों और सेवाओं की एक टोकरी के मूल्य स्तर में बदलाव को ट्रैक करके खुदरा मुद्रास्फीति को मापता है। सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय द्वारा मासिक रूप से प्रकाशित, यह मूल्य स्थिरता का आकलन करने और मौद्रिक नीति का मार्गदर्शन करने के लिए नीति निर्माताओं द्वारा उपयोग किया जाने वाला एक महत्वपूर्ण आर्थिक संकेतक है। दिसंबर 2025 में, भारत की खुदरा मुद्रास्फीति 1.33% रही, जो लगातार चौथे महीने भारतीय रिजर्व बैंक की निचली सीमा से नीचे बनी रही। यह प्रवृत्ति घरेलू खपत, क्रय शक्ति और व्यापक आर्थिक स्वास्थ्य में महत्वपूर्ण अंतर्दृष्टि प्रदान करती है।"
     },
     {
       "type": "text",
-      "data": "India’s retail inflation based on CPI in December 2025 stood at which of the following?\nA) 2.03%\nB) 1.33%\nC) 0.76%\nD) 4.80%\n\nAnswer: 1.33%"
+      "data": "What it measures\n\n• Changes in retail prices of a comprehensive basket of consumer goods and services\n• Consumer Food Price Index tracking price movements in essential food items\n• Rural and urban price variations across different geographical segments\n• Core inflation trends reflecting changes excluding volatile items like food and energy"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• उपभोक्ता वस्तुओं और सेवाओं की एक व्यापक टोकरी के खुदरा मूल्यों में परिवर्तन\n• आवश्यक खाद्य वस्तुओं में मूल्य आंदोलनों को ट्रैक करने वाला उपभोक्ता खाद्य मूल्य सूचकांक\n• विभिन्न भौगोलिक खंडों में ग्रामीण और शहरी मूल्य भिन्नताएं\n• खाद्य और ऊर्जा जैसी अस्थिर वस्तुओं को छोड़कर परिवर्तन को दर्शाने वाली कोर मुद्रास्फीति प्रवृत्तियाँ"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India's headline retail inflation measured by CPI reached 1.33% in December 2025\n• Consumer Food Price Index remained negative at negative 2.71% during the same period\n• Rural retail inflation was recorded at 0.76% while urban inflation stood higher at 2.03%\n• Core inflation touched a 28-month high of 4.8% largely driven by rising gold and silver prices"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• दिसंबर 2025 में सीपीआई द्वारा मापी गई भारत की मुख्य खुदरा मुद्रास्फीति 1.33% तक पहुंच गई\n• समान अवधि के दौरान उपभोक्ता खाद्य मूल्य सूचकांक नकारात्मक 2.71% पर नकारात्मक बना रहा\n• ग्रामीण खुदरा मुद्रास्फीति 0.76% दर्ज की गई जबकि शहरी मुद्रास्फीति अधिक 2.03% रही\n• मुख्य रूप से सोने और चांदी की बढ़ती कीमतों के कारण कोर मुद्रास्फीति 28 महीने के उच्चतम स्तर 4.8% पर पहुंच गई"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• CPI inflation data in India is officially released by the Ministry of Statistics and Programme Implementation\n• The Reserve Bank of India utilizes retail inflation metrics to formulate its bi-monthly monetary policy\n• The lower tolerance limit for retail inflation set by the central bank framework is 2%\n• State-wise data showed Kerala recording the highest retail inflation rate significantly above the national average"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• भारत में सीपीआई मुद्रास्फीति डेटा आधिकारिक तौर पर सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय द्वारा जारी किया जाता है\n• भारतीय रिजर्व बैंक अपनी द्वि-मासिक मौद्रिक नीति तैयार करने के लिए खुदरा मुद्रास्फीति मेट्रिक्स का उपयोग करता है\n• केंद्रीय बैंक के ढांचे द्वारा निर्धारित खुदरा मुद्रास्फीति की निचली सहनशीलता सीमा 2% है\n• राज्यवार आंकड़ों से पता चला है कि केरल में राष्ट्रीय औसत से काफी ऊपर सबसे अधिक खुदरा मुद्रास्फीति दर दर्ज की गई है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nIndia’s retail inflation in December 2025 stood at:\n1) 2.03%\n2) 1.33%\n3) 0.76%\n4) 4.80%\n\nAnswer: 1.33%"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nदिसंबर 2025 में भारत की खुदरा मुद्रास्फीति कितनी थी?\n1) 2.03%\n2) 1.33%\n3) 0.76%\n4) 4.80%\n\nउत्तर: 1.33%"
     }
   ]
 }

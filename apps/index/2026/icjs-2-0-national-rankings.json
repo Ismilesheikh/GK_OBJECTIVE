@@ -4,48 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "ICJS 2.0 National Rankings|https://currentaffairs.bankexamstoday.com/2026/01/uttarakhand-police-ranks-first-in-icjs.html|— (state index)|Uttarakhand",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "आईसीऔआसअस 2.0 रसीणतीशनल रैंकह",
+      "by": "रषीघीत अपराध रेकॉर्ड्स ब्यूरो",
+      "first": "उत्राउवरण्ड",
+      "india": "लागू नहीं"
+    },
+    "key": "1e384ed39db9e774"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "ICJS 2.0 National Rankings",
+      "heading": "ICJS 2.0 National Rankings\nआईसीऔआसअस 2.0 रसीणतीशनल रैंकह",
       "right": "2026",
       "left": "National Crime Records Bureau"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "National Crime Records Bureau"
+          "Released by / जारीकर्ता",
+          "National Crime Records Bureau\nरषीघीत अपराध रेकॉर्ड्स ब्यूरो"
         ],
         [
-          "India’s rank",
-          "— (state index)"
+          "India’s rank / भारत की रैंक",
+          "— (state index)\nलागू नहीं"
         ],
         [
-          "1st rank",
-          "Uttarakhand"
+          "1st rank / प्रथम स्थान",
+          "Uttarakhand\nउत्राउवरण्ड"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• NCRB released the ICJS 2.0 National Rankings on 8 January 2026.\n• Uttarakhand Police secured the first position with a score of 93.46.\n• Haryana and Assam secured the second and third positions respectively.\n• The rankings assess the adoption of the Inter-Operable Criminal Justice System 2.0 by state police forces."
+      "data": "Overview\n\nThe ICJS 2.0 National Rankings evaluate the adoption and integration of the Inter-Operable Criminal Justice System across Indian state police forces. Released by the National Crime Records Bureau, this index measures how effectively digital platforms connect police, courts, prisons, and forensic labs. Uttarakhand topped the 2026 rankings with a score of 93.46, showcasing excellence in technology-driven policing. This initiative strengthens transparency, speeds up case tracking, and modernizes the overall criminal justice delivery mechanism in the country."
     },
     {
       "type": "text",
-      "data": "• एनसीआरबी ने 8 जनवरी 2026 को आईसीजेएस 2.0 राष्ट्रीय रैंकिंग जारी की।\n• उत्तराखंड पुलिस ने 93.46 अंकों के साथ पहला स्थान हासिल किया।\n• हरियाणा और असम ने क्रमशः दूसरा और तीसरा स्थान हासिल किया।\n• यह रैंकिंग राज्य पुलिस बलों द्वारा इंटर-ऑपरेबल क्रिमिनल जस्टिस सिस्टम 2.0 को अपनाने का आकलन करती है।"
+      "data": "परिचय\n\nआईसीऔआसअस 2.0 नेशनल रैंकिंग भारतीय राज्यों में अंतर-संचालनयोग्य अपराध न्याय प्रणाली के अपनाने का मूल्यांकन करती है। राष्ट्रीय अपराध रेकॉर्ड्स ब्यूरो द्वारा जारी यह सूचक भुलिस, अदललों, जेलों और फॉरेनिक लैबों को जोड़ने की प्रगति मापता है। उत्तराखंड ने 93.46 अंकों के साथ पहला स्थान हलसिक किया। यह पर्णाव न्याय ववस्था में बहुत सुधार करता है।"
     },
     {
       "type": "text",
-      "data": "Which state police force topped the NCRB's ICJS 2.0 National Rankings for January 2026?\nA) Haryana\nB) Assam\nC) Uttarakhand\nD) Gujarat\n\nAnswer: Uttarakhand"
+      "data": "What it measures\n\n• Integration of police, courts, prisons, and forensic laboratories\n• Speed and accuracy of criminal case tracking\n• Adoption of technology-driven policing reforms by state agencies\n• Effectiveness of digital justice delivery mechanisms"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• पुलिस, अदलतों, जेलों और फॉरेनिक लैबोरटरी का एकीकरण\n• अपराध मामलों की ट्रैकिंग में गति और सटईकता\n• राज्य एजेनसियों द्वारा तकनीक-आधारित पुलिस सुधारों का अपनाया जाना\n• डिजिटल न्याय वितरण प्रणाली की प्रभावशीता"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Uttarakhand secured the first position with a score of 93.46\n• Haryana followed closely in the second position with a score of 93.41\n• Assam secured the third position with a score of 93.16\n• The rankings establish a benchmark for other states to adopt digital policing reforms"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• उत्तराखंड ने 93.46 अंकों के साथ पहला स्यान प्राप्त किया\n• हरयाणा 93.41 अंकों के साथ दूसरे सियान पर रहा\n• असम ने 93.16 अंकों का साथ तीसरा स्यान प्राप्त किया\n• यह रैंकिंग अन्य राज्यों को डिजिटल पुलिसिंग अपनाने के लिए प्रेरित करती है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by the National Crime Records Bureau\n• Assesses the Inter-Operable Criminal Justice System 2.0\n• Uttarakhand secured the top rank in the January 2026 index\n• Aims to promote smart, transparent criminal justice delivery in India"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• राष्ट्रीय अपराध रेकॉर्ड्स ब्यूरो द्वारा जारी\n• आईसीऔआसअस 2.0 प्रणाली का मूल्यांकन करता है\n• जनवरी 2026 में उत्तराखंड ने पहला स्थान प्राप्त किया\n• भारत में स्मार्ट और परदश्री न्याय वितरण को बढ़ावा देना"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich state police force topped the NCRB's ICJS 2.0 National Rankings for January 2026?\n1) Haryana\n2) Assam\n3) Uttarakhand\n4) Gujarat\n\nAnswer: Uttarakhand"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nजनवरी 2026 के लिए NCRB की ICJS 2.0 नेशनल रैंकिंग में किस राज्य की पुलिस ने पहला स्थान प्राप्त किया?\n1) हरयाणा\n2) असम\n3) उत्तराखंड\n4) गुजरात\n\nउत्तर: उत्तराखंड"
     }
   ]
 }

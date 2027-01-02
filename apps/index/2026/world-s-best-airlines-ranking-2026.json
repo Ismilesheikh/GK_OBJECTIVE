@@ -4,36 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "World’s Best Airlines ranking 2026|https://currentaffairs.bankexamstoday.com/2026/03/current-affairs-one-liner-24th-march.html||Qatar Airways",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "दुनिया की सर्वश्रेष्ठ एयरलाइंस रैंकिंग 2026",
+      "by": "एयरलाइन रेटिंग्स",
+      "first": "कतर एयरवेज",
+      "india": "लागू नहीं"
+    },
+    "key": "286baa10c8628e6f"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "World’s Best Airlines ranking 2026",
+      "heading": "World’s Best Airlines ranking 2026\nदुनिया की सर्वश्रेष्ठ एयरलाइंस रैंकिंग 2026",
       "right": "2026",
       "left": "AirlineRatings.com"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "AirlineRatings.com"
+          "Released by / जारीकर्ता",
+          "AirlineRatings.com\nएयरलाइन रेटिंग्स"
         ],
         [
-          "India’s rank",
-          "–"
+          "India’s rank / भारत की रैंक",
+          "\nलागू नहीं"
         ],
         [
-          "1st rank",
-          "Qatar Airways"
+          "1st rank / प्रथम स्थान",
+          "Qatar Airways\nकतर एयरवेज"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe World's Best Airlines ranking evaluates top global carriers based on rigorous safety and product criteria. Released annually, it helps travelers identify the most reliable and comfortable airlines in the aviation industry. The 2026 edition highlights carriers that excel in passenger experience and operational excellence. Qatar Airways secured the prestigious top position in this year's assessment."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nदुनिया की सर्वश्रेष्ठ एयरलाइंस रैंकिंग कड़े सुरक्षा और उत्पाद मानदंडों के आधार पर शीर्ष वैश्विक वाहकों का मूल्यांकन करती है। सालाना जारी होने वाली यह सूची यात्रियों को विमानन उद्योग में सबसे विश्वसनीय और आरामदायक एयरलाइंस की पहचान करने में मदद करती है। 2026 का संस्करण उन वाहकों को उजागर करता है जो यात्री अनुभव और परिचालन उत्कृष्टता में उत्कृष्ट हैं। कतर एयरवेज ने इस वर्ष के मूल्यांकन में प्रतिष्ठित शीर्ष स्थान हासिल किया है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Passenger comfort and cabin innovations\n• Comprehensive safety and operational audits\n• Fleet age and modernization of aircraft\n• Staff service quality and passenger feedback"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• यात्री आराम और केबिन नवाचार\n• व्यापक सुरक्षा और परिचालन ऑडिट\n• बेड़े की आयु और विमान का आधुनिकीकरण\n• स्टाफ सेवा की गुणवत्ता और यात्री प्रतिक्रिया"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Official rank for Indian carriers was not disclosed in the 2026 release.\n• Indian aviation sector continues to expand rapidly with new fleet additions.\n• Focus on passenger safety remains a top priority for domestic airlines."
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• 2026 की विज्ञप्ति में भारतीय वाहकों के लिए आधिकारिक रैंक का खुलासा नहीं किया गया था।\n• नए बेड़े के जुड़ने के साथ भारतीय विमानन क्षेत्र तेजी से विस्तार कर रहा है।\n• घरेलू एयरलाइंस के लिए यात्री सुरक्षा पर ध्यान केंद्रित करना सर्वोच्च प्राथमिकता बना हुआ है।"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Qatar Airways achieved the number one rank in the 2026 index.\n• The ranking serves as a key benchmark for global airline standards.\n• Safety ratings are a primary pillar evaluated by industry experts."
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• कतर एयरवेज ने 2026 की सूची में नंबर एक रैंक हासिल की।\n• यह रैंकिंग वैश्विक एयरलाइन मानकों के लिए एक प्रमुख बेंचमार्क के रूप में कार्य करती है।\n• सुरक्षा रेटिंग उद्योग विशेषज्ञों द्वारा मूल्यांकन किया जाने वाला एक प्राथमिक स्तंभ है।"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich airline secured the 1st rank in the World's Best Airlines ranking 2026?\n1) Emirates\n2) Qatar Airways\n3) Singapore Airlines\n4) Air New Zealand\n\nAnswer: Qatar Airways"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nदुनिया की सर्वश्रेष्ठ एयरलाइंस रैंकिंग 2026 में किस एयरलाइन ने पहला स्थान प्राप्त किया?\n1) अमीरात\n2) कतर एयरवेज\n3) सिंगापुर एयरलाइंस\n4) एयर न्यूजीलैंड\n\nउत्तर: कतर एयरवेज"
     }
   ]
 }

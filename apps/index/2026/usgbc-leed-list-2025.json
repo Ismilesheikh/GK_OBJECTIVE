@@ -4,48 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "USGBC LEED List 2025|https://currentaffairs.bankexamstoday.com/2026/02/usgbc-leed-list-2025-china-topped-list.html|2nd|China",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "यूएसजीबीसी लीड सूची २०२५",
+      "by": "यूएस ग्रीन बिल्डिंग काउंसिल और जीबीसीआई",
+      "first": "चीन",
+      "india": "दूसरा"
+    },
+    "key": "199d7af6c2dea07e"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "USGBC LEED List 2025",
+      "heading": "USGBC LEED List 2025\nयूएसजीबीसी लीड सूची २०२५",
       "right": "2026",
       "left": "U.S. Green Building Council & GBCI"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "U.S. Green Building Council & GBCI"
+          "Released by / जारीकर्ता",
+          "U.S. Green Building Council & GBCI\nयूएस ग्रीन बिल्डिंग काउंसिल और जीबीसीआई"
         ],
         [
-          "India’s rank",
-          "2nd"
+          "India’s rank / भारत की रैंक",
+          "2nd\nदूसरा"
         ],
         [
-          "1st rank",
-          "China"
+          "1st rank / प्रथम स्थान",
+          "China\nचीन"
         ]
       ]
     },
     {
       "type": "text",
-      "data": "• The USGBC LEED List 2025 was released by the U.S. Green Building Council in February 2026.\n• China secured the 1st position in the 2025 LEED-certified green buildings ranking.\n• India rose to the 2nd position, reflecting strong growth in sustainable construction.\n• Canada ranked 3rd, and Vietnam entered the Top 10 for the first time at 8th position."
+      "data": "Overview\n\nThe USGBC LEED List evaluates countries and regions outside the United States for their adoption of Leadership in Energy and Environmental Design certified green buildings. Released annually by the U.S. Green Building Council and Green Business Certification Inc., it highlights global advancements in sustainable and energy-efficient construction. In the latest ranking based on 2025 data, China secured the first position while India achieved the second rank. This index matters significantly as it tracks the global transition toward decarbonization, climate resilience, and eco-friendly urban infrastructure."
     },
     {
       "type": "text",
-      "data": "• USGBC LEED सूची 2025 को फरवरी 2026 में यू.एस. ग्रीन बिल्डिंग काउंसिल द्वारा जारी किया गया था।\n• 2025 की LEED-प्रमाणित हरित इमारतों की रैंकिंग में चीन ने पहला स्थान हासिल किया।\n• भारत दूसरे स्थान पर पहुंच गया, जो टिकाऊ निर्माण में मजबूत वृद्धि को दर्शाता है।\n• कनाडा तीसरे स्थान पर रहा, और वियतनाम पहली बार आठवें स्थान पर शीर्ष 10 में शामिल हुआ।"
+      "data": "परिचय\n\nयूएसजीबीसी लीड सूची संयुक्त राज्य अमेरिका के बाहर उन देशों और क्षेत्रों का मूल्यांकन करती है जो लीड (एनर्जी एंड एनवायरनमेंटल डिज़ाइन में लीडरशिप) प्रमाणित हरित इमारतों को अपनाते हैं। यूएस ग्रीन बिल्डिंग काउंसिल और ग्रीन बिजनेस सर्टिफिकेशन इंक. द्वारा प्रतिवर्ष जारी यह सूची टिकाऊ और ऊर्जा-कुशल निर्माण में वैश्विक प्रगति को उजागर करती है। २०२५ के डेटा पर आधारित नवीनतम रैंकिंग में चीन ने पहला स्थान हासिल किया जबकि भारत ने दूसरा स्थान प्राप्त किया। यह सूचकांक बहुत महत्वपूर्ण है क्योंकि यह डीकार्बोनाइजेशन, जलवायु लचीलेपन और पर्यावरण के अनुकूल शहरी बुनियादी ढांचे की ओर वैश्विक बदलाव पर नजर रखता है।"
     },
     {
       "type": "text",
-      "data": "What position did India achieve in the Top 10 Countries and Regions for LEED 2025 ranking?\nA) First\nB) Second\nC) Third\nD) Fourth\n\nAnswer: Second"
+      "data": "What it measures\n\n• Adoption of LEED certified green building projects outside the United States\n• Total square meters of space achieving LEED certification annually\n• Energy efficiency and carbon emission reduction in modern construction\n• Implementation of sustainable and eco-friendly urban development practices"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• संयुक्त राज्य अमेरिका के बाहर लीड प्रमाणित हरित भवन परियोजनाओं को अपनाना\n• प्रतिवर्ष लीड प्रमाणन प्राप्त करने वाले कुल वर्ग मीटर क्षेत्र\n• आधुनिक निर्माण में ऊर्जा दक्षता और कार्बन उत्सर्जन में कमी\n• टिकाऊ और पर्यावरण के अनुकूल शहरी विकास प्रथाओं का कार्यान्वयन"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Secured the 2nd position in the Top 10 Countries and Regions for LEED 2025 ranking\n• Demonstrated strong and continuous growth in sustainable construction and green buildings\n• Reflected a major commitment to reducing carbon footprints and promoting energy efficiency"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• लीड २०२५ रैंकिंग के शीर्ष १० देशों और क्षेत्रों में दूसरा स्थान हासिल किया\n• टिकाऊ निर्माण और हरित इमारतों में मजबूत और निरंतर विकास प्रदर्शित किया\n• कार्बन पदचिह्न को कम करने और ऊर्जा दक्षता को बढ़ावा देने के लिए एक बड़ी प्रतिबद्धता को दर्शाया"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by the U.S. Green Building Council in collaboration with GBCI\n• China ranked 1st and India secured the 2nd position in the 2025 data list\n• Canada placed 3rd and Vietnam entered the Top 10 for the first time at 8th rank\n• Over 7,500 projects worldwide achieved LEED certification in 2025 covering 147 million square meters"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• जीबीसीआई के सहयोग से यूएस ग्रीन बिल्डिंग काउंसिल द्वारा प्रकाशित\n• २०२५ डेटा सूची में चीन पहले स्थान पर रहा और भारत ने दूसरा स्थान प्राप्त किया\n• कनाडा तीसरे स्थान पर रहा और वियतनाम पहली बार ८वें स्थान पर शीर्ष १० में शामिल हुआ\n• २०२५ में दुनिया भर में १४७ मिलियन वर्ग मीटर क्षेत्र को कवर करते हुए ७,५०० से अधिक परियोजनाओं ने लीड प्रमाणन प्राप्त किया"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhat position did India achieve in the Top 10 Countries and Regions for Leadership in Energy and Environmental Design 2025 ranking?\n1) First\n2) Second\n3) Third\n4) Fourth\n\nAnswer: Second"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nलीडरशिप इन एनर्जी एंड एनवायरनमेंटल डिज़ाइन (लीड) २०२५ रैंकिंग के शीर्ष १० देशों और क्षेत्रों में भारत ने कौन सा स्थान प्राप्त किया?\n1) पहला\n2) दूसरा\n3) तीसरा\n4) चौथा\n\nउत्तर: दूसरा"
     }
   ]
 }

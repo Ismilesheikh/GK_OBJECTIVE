@@ -4,36 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "Asia Manufacturing Index 2026|https://currentaffairs.bankexamstoday.com/2026/01/current-affairs-one-liner-18th-19th.html|6th|China",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "एशिया विनिर्माण सूचकांक 2026",
+      "by": "डेजान शिरा एंड एसोसिएट्स",
+      "first": "चीन",
+      "india": "छठा"
+    },
+    "key": "45cfa4cb13e91fc5"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Asia Manufacturing Index 2026",
+      "heading": "Asia Manufacturing Index 2026\nएशिया विनिर्माण सूचकांक 2026",
       "right": "2026",
       "left": "Dezan Shira & Associates"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "Dezan Shira & Associates"
+          "Released by / जारीकर्ता",
+          "Dezan Shira & Associates\nडेजान शिरा एंड एसोसिएट्स"
         ],
         [
-          "India’s rank",
-          "6th"
+          "India’s rank / भारत की रैंक",
+          "6th\nछठा"
         ],
         [
-          "1st rank",
-          "China"
+          "1st rank / प्रथम स्थान",
+          "China\nचीन"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe Asia Manufacturing Index 2026, released by Dezan Shira & Associates, evaluates the economic potential and manufacturing readiness of various Asian nations. It serves as a crucial benchmark for global investors looking to diversify supply chains and establish production bases across Asia. The index assesses multiple pillars including labor costs, infrastructure development, ease of doing business, and regulatory frameworks. India secures the 6th position in this year's rankings, highlighting its growing prominence as a global manufacturing hub."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nडेजान शिरा एंड एसोसिएट्स द्वारा जारी एशिया विनिर्माण सूचकांक 2026, विभिन्न एशियाई देशों की आर्थिक क्षमता और विनिर्माण तैयारियों का मूल्यांकन करता है। यह वैश्विक निवेशकों के लिए आपूर्ति श्रृंखलाओं में विविधता लाने और एशिया भर में उत्पादन आधार स्थापित करने हेतु एक महत्वपूर्ण बेंचमार्क के रूप में कार्य करता है। यह सूचकांक श्रम लागत, बुनियादी ढांचा विकास, व्यापार में सुगमता और विनियामक ढांचों सहित कई स्तंभों का आकलन करता है। भारत इस वर्ष की रैंकिंग में छठा स्थान प्राप्त करता है, जो एक वैश्विक विनिर्माण केंद्र के रूप में इसकी बढ़ती प्रमुखता को उजागर करता है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Labor costs and availability of skilled workforce\n• Quality of infrastructure and logistics networks\n• Ease of doing business and regulatory environment\n• Macroeconomic stability and market size"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• श्रम लागत और कुशल कार्यबल की उपलब्धता\n• बुनियादी ढांचे और लॉजिस्टिक्स नेटवर्क की गुणवत्ता\n• व्यापार में सुगमता और विनियामक वातावरण\n• मक्रोध्वनि स्थिरता और बाजार का आकार"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• Ranked 6th in the Asia Manufacturing Index 2026\n• Demonstrates strong potential as an alternative manufacturing destination\n• Benefits from government initiatives like Make in India and PLI schemes"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• एशिया विनिर्माण सूचकांक 2026 में छठा स्थान प्राप्त किया\n• एक वैकल्पिक विनिर्माण गंतव्य के रूप में मजबूत क्षमता का प्रदर्शन करता है\n• मेक इन इंडिया और पीएलआई योजनाओं जैसी सरकारी पहलों से लाभान्वित होता है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Released by Dezan Shira & Associates\n• China holds the 1st rank in the 2026 index\n• India is positioned at the 6th rank\n• Focuses on supply chain relocation and manufacturing competitiveness in Asia"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• डेजान शिरा एंड एसोसिएट्स द्वारा जारी किया गया\n• 2026 के सूचकांक में चीन का पहला स्थान है\n• भारत छठे स्थान पर है\n• एशिया में आपूर्ति श्रृंखला के पुनर्स्थापना और विनिर्माण प्रतिस्पर्धा पर केंद्रित है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhat is India's rank in the Asia Manufacturing Index 2026?\n1) 4th\n2) 5th\n3) 6th\n4) 7th\n\nAnswer: 6th"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nएशिया विनिर्माण सूचकांक 2026 में भारत का रैंक क्या है?\n1) चौथा\n2) पाँचवाँ\n3) छठा\n4) सातवाँ\n\nउत्तर: छठा"
     }
   ]
 }

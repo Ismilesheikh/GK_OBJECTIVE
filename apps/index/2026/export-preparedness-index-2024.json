@@ -4,36 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "Export Preparedness Index 2024|https://currentaffairs.bankexamstoday.com/2026/01/current-affairs-one-liner-14th-january.html|— (state index)|Maharashtra (Large), Uttarakhand (Small)",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "निर्यात तैयारी सूचकांक 2024",
+      "by": "नीति आयोग",
+      "first": "महाराष्ट्र (बड़े राज्य), उत्तराखंड (छोटे राज्य)",
+      "india": "लागू नहीं"
+    },
+    "key": "f16cda3ca7ba5ba8"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Export Preparedness Index 2024",
+      "heading": "Export Preparedness Index 2024\nनिर्यात तैयारी सूचकांक 2024",
       "right": "2026",
       "left": "NITI Aayog"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
-          "NITI Aayog"
+          "Released by / जारीकर्ता",
+          "NITI Aayog\nनीति आयोग"
         ],
         [
-          "India’s rank",
-          "— (state index)"
+          "India’s rank / भारत की रैंक",
+          "— (state index)\nलागू नहीं"
         ],
         [
-          "1st rank",
-          "Maharashtra (Large), Uttarakhand (Small)"
+          "1st rank / प्रथम स्थान",
+          "Maharashtra (Large), Uttarakhand (Small)\nमहाराष्ट्र (बड़े राज्य), उत्तराखंड (छोटे राज्य)"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe Export Preparedness Index is released by NITI Aayog to evaluate the export readiness and performance of Indian states and union territories. It assesses various macroeconomic and microeconomic factors that influence a region's export potential and global market integration. The index aims to foster healthy competition among states to improve their export infrastructure and policies. By identifying structural strengths and weaknesses, it helps policymakers formulate targeted interventions for economic growth."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nनिर्यात तैयारी सूचकांक नीति आयोग द्वारा भारतीय राज्यों और केंद्र शासित प्रदेशों की निर्यात तैयारी और प्रदर्शन का मूल्यांकन करने के लिए जारी किया जाता है। यह विभिन्न व्यापक आर्थिक और सूक्ष्म आर्थिक कारकों का आकलन करता है जो किसी क्षेत्र की निर्यात क्षमता और वैश्विक बाजार एकीकरण को प्रभावित करते हैं। इस सूचकांक का उद्देश्य राज्यों के बीच अपने निर्यात बुनियादी ढांचे और नीतियों में सुधार करने के लिए स्वस्थ प्रतिस्पर्धा को बढ़ावा देना है। संरचनात्मक ताकत और कमजोरियों की पहचान करके, यह नीति निर्माताओं को आर्थिक विकास के लिए लक्षित हस्तक्षेप तैयार करने में मदद करता है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Export performance across states\n• Policy framework and business environment\n• Business ecosystem and infrastructure\n• Export finance and availability of credit"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• राज्यों में निर्यात प्रदर्शन\n• नीतिगत ढांचा और व्यापार माहौल\n• व्यापार पारिस्थितिकी तंत्र और बुनियादी ढांचा\n• निर्यात वित्त और ऋण की उपलब्धता"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• This is a sub-national state-level index evaluating regional export readiness\n• It ranks states based on large and small categories rather than providing an overall national rank in this edition\n• States are encouraged to strengthen logistics and transport networks\n• The index highlights best practices adopted by leading states to inspire others"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• यह क्षेत्रीय निर्यात तैयारी का मूल्यांकन करने वाला एक उप-राष्ट्रीय राज्य-स्तरीय सूचकांक है\n• यह इस संस्करण में समग्र राष्ट्रीय रैंक प्रदान करने के बजाय बड़े और छोटे श्रेणियों के आधार पर राज्यों को रैंक करता है\n• राज्यों को लॉजिस्टिक्स और परिवहन नेटवर्क को मजबूत करने के लिए प्रोत्साहित किया जाता है\n• यह सूचकांक अन्य राज्यों को प्रेरित करने के लिए अग्रणी राज्यों द्वारा अपनाई गई सर्वोत्तम प्रथाओं को उजागर करता है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by NITI Aayog\n• Top rank in Large States category: Maharashtra\n• Top rank in Small/Hilly States category: Uttarakhand\n• Focuses on strengthening cooperative federalism through competitive parameters"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• नीति आयोग द्वारा प्रकाशित\n• बड़े राज्यों की श्रेणी में शीर्ष रैंक: महाराष्ट्र\n• छोटे/पहाड़ी राज्यों की श्रेणी में शीर्ष रैंक: उत्तराखंड\n• प्रतिस्पर्धी मापदंडों के माध्यम से सहकारी संघवाद को मजबूत करने पर केंद्रित"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhich organization releases the Export Preparedness Index in India?\n1) Reserve Bank of India\n2) NITI Aayog\n3) Ministry of Commerce and Industry\n4) Export Import Bank of India\n\nAnswer: NITI Aayog"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nभारत में निर्यात तैयारी सूचकांक कौन सा संगठन जारी करता है?\n1) भारतीय रिजर्व बैंक\n2) नीति आयोग\n3) वाणिज्य और उद्योग मंत्रालय\n4) भारतीय निर्यात-आयात बैंक\n\nउत्तर: नीति आयोग"
     }
   ]
 }

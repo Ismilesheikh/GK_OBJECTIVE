@@ -4,36 +4,83 @@
       "Index",
       "2026"
     ],
-    "key": "Corruption Perceptions Index 2025|https://currentaffairs.bankexamstoday.com/2026/02/current-affairs-one-liner-12th-february.html|91st|Denmark",
-    "pending": false
+    "version": 2,
+    "pending": false,
+    "hi": {
+      "title": "भ्रष्टाचार बोध सूचकांक 2025",
+      "by": "Transparency International",
+      "first": "डेनमार्क",
+      "india": "91वां"
+    },
+    "key": "9a9dfc81d80cf1cc"
   },
   "content": [
     {
       "type": "heading",
-      "heading": "Corruption Perceptions Index 2025",
+      "heading": "Corruption Perceptions Index 2025\nभ्रष्टाचार बोध सूचकांक 2025",
       "right": "2026",
       "left": "Transparency International"
     },
     {
       "type": "table",
       "headers": [
-        "Point",
-        "Detail"
+        "Point / बिंदु",
+        "Detail / विवरण"
       ],
       "rows": [
         [
-          "Released by",
+          "Released by / जारीकर्ता",
           "Transparency International"
         ],
         [
-          "India’s rank",
-          "91st"
+          "India’s rank / भारत की रैंक",
+          "91st\n91वां"
         ],
         [
-          "1st rank",
-          "Denmark"
+          "1st rank / प्रथम स्थान",
+          "Denmark\nडेनमार्क"
         ]
       ]
+    },
+    {
+      "type": "text",
+      "data": "Overview\n\nThe Corruption Perceptions Index evaluates countries and territories based on how corrupt their public sector is perceived to be by experts and business executives. Published annually, the index relies on data from various independent institutions specializing in governance and business climate analysis. It provides a comparative global mapping that helps governments, researchers, and citizens track public sector integrity over time. The 2026 release highlights critical disparities in anti-corruption efforts across different regions."
+    },
+    {
+      "type": "text",
+      "data": "परिचय\n\nभ्रष्टाचार बोध सूचकांक विशेषज्ञों और व्यापारिक अधिकारियों द्वारा सार्वजनिक क्षेत्र में माने जाने वाले भ्रष्टाचार के आधार पर देशों और क्षेत्रों का मूल्यांकन करता है। सालाना जारी होने वाला यह सूचकांक शासन और व्यापार माहौल के विश्लेषण में विशेषज्ञता रखने वाले विभिन्न स्वतंत्र संस्थानों के आंकड़ों पर निर्भर करता है। यह एक तुलनात्मक वैश्विक मानचित्रण प्रदान करता है जो सरकारों, शोधकर्ताओं और नागरिकों को समय के साथ सार्वजनिक क्षेत्र की ईमानदारी पर नज़र रखने में मदद करता है। 2026 का संस्करण विभिन्न क्षेत्रों में भ्रष्टाचार विरोधी प्रयासों में महत्वपूर्ण असमानताओं को उजागर करता है।"
+    },
+    {
+      "type": "text",
+      "data": "What it measures\n\n• Perception of public sector corruption among experts and business leaders\n• Bribery and diversion of public funds\n• Use of public office for private gain without facing consequences\n• Effective protection for whistleblowers and investigative journalists"
+    },
+    {
+      "type": "text",
+      "data": "यह क्या मापता है\n\n• विशेषज्ञों और व्यापारिक नेताओं के बीच सार्वजनिक क्षेत्र के भ्रष्टाचार की धारणा\n• रिश्वतखोरी और सार्वजनिक धन का दुरुपयोग\n• बिना परिणामों का सामना किए व्यक्तिगत लाभ के लिए सार्वजनिक पद का उपयोग\n• व्हिसलब्लोअर और खोजी पत्रकारों के लिए प्रभावी सुरक्षा"
+    },
+    {
+      "type": "text",
+      "data": "India\n\n• India is ranked 91st in the Corruption Perceptions Index 2025\n• The ranking reflects ongoing challenges and reforms within the public sector\n• It serves as a benchmark for evaluating administrative transparency in the country"
+    },
+    {
+      "type": "text",
+      "data": "भारत\n\n• भ्रष्टाचार बोध सूचकांक 2025 में भारत 91वें स्थान पर है\n• यह रैंकिंग सार्वजनिक क्षेत्र के भीतर चल रही चुनौतियों और सुधारों को दर्शाती है\n• यह देश में प्रशासनिक पारदर्शिता का मूल्यांकन करने के लिए एक मानक के रूप में कार्य करता है"
+    },
+    {
+      "type": "text",
+      "data": "Exam points\n\n• Published by Transparency International\n• Ranks Denmark as the 1st place nation globally\n• Measures perceived levels of public sector corruption\n• Released on an annual basis for global comparison"
+    },
+    {
+      "type": "text",
+      "data": "परीक्षा बिंदु\n\n• Transparency International द्वारा प्रकाशित किया जाता है\n• वैश्विक स्तर पर डेनमार्क को पहले स्थान पर रखता है\n• सार्वजनिक क्षेत्र के भ्रष्टाचार के कथित स्तर को मापता है\n• वैश्विक तुलना के लिए वार्षिक आधार पर जारी किया जाता है"
+    },
+    {
+      "type": "text",
+      "data": "Question\n\nWhat is India's rank in the Corruption Perceptions Index 2025?\n1) 85th\n2) 91st\n3) 95th\n4) 101st\n\nAnswer: 91st"
+    },
+    {
+      "type": "text",
+      "data": "प्रश्न\n\nभ्रष्टाचार बोध सूचकांक 2025 में भारत की रैंक क्या है?\n1) 85वां\n2) 91वां\n3) 95वां\n4) 101वां\n\nउत्तर: 91वां"
     }
   ]
 }

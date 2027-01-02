@@ -1,0 +1,715 @@
+[
+  {
+    "title_en": "RBI Announces Enhanced Security and Durability Upgrades for 10, 20, and 100 Rupee Banknotes",
+    "title_hi": "आरबीआई ने 10, 20 और 100 रुपये के बैंकनोटों के लिए बेहतर सुरक्षा और स्थायित्व उन्नयन की घोषणा की",
+    "category": "Economy",
+    "summary_en": [
+      "The Reserve Bank of India announced modifications to 10, 20, and 100 rupee banknotes on 31st Dec 2026 to enhance security and longevity.",
+      "New 10 and 20 rupee notes will feature improved watermarks, three-coloured UV fluorescent security fibres, and slightly thicker paper without altering their design.",
+      "The 100 rupee note will receive a transparent over-print varnish coating to protect against moisture, dirt, and weather extremes while extending its lifespan.",
+      "Older versions of 10, 20, and 100 rupee notes will remain completely valid as legal tender alongside the newly issued notes."
+    ],
+    "summary_hi": [
+      "भारतीय रिजर्व बैंक ने सुरक्षा और दीर्घायु बढ़ाने के लिए 31st Dec 2026 को 10, 20 और 100 रुपये के बैंकनोटों में संशोधन की घोषणा की।",
+      "नए 10 और 20 रुपये के नोटों में उनके डिजाइन को बदले बिना बेहतर वॉटरमार्क, तीन-रंग के यूवी फ्लोरोसेंट सुरक्षा फाइबर और थोड़ा मोटा कागज होगा।",
+      "100 रुपये के नोट की जीवनकाल बढ़ाने और इसे नमी, गंदगी और अत्यधिक मौसम से बचाने के लिए इस पर एक पारदर्शी ओवर-प्रिंट वार्निश कोटिंग लगाई जाएगी।",
+      "10, 20 और 100 रुपये के पुराने संस्करण नए जारी किए गए नोटों के साथ कानूनी निविदा के रूप में पूरी तरह से वैध बने रहेंगे।"
+    ],
+    "mcq_question_en": "Which specific modification was announced by the RBI for the 100 rupee banknote?",
+    "mcq_options_en": [
+      "Three-coloured UV fluorescent security fibres",
+      "Transparent over-print varnish coating",
+      "Polymer-based plastic material",
+      "Thicker paper material"
+    ],
+    "mcq_question_hi": "आरबीआई द्वारा 100 रुपये के बैंकनोट के लिए कौन सा विशिष्ट संशोधन घोषित किया गया था?",
+    "mcq_options_hi": [
+      "तीन-रंग के यूवी फ्लोरोसेंट सुरक्षा फाइबर",
+      "पारदर्शी ओवर-प्रिंट वार्निश कोटिंग",
+      "पॉलिमर-आधारित प्लास्टिक सामग्री",
+      "मोटा कागज सामग्री"
+    ],
+    "mcq_answer": "Transparent over-print varnish coating",
+    "id": "fa9fdc74062559d9",
+    "date": "2027-01-01",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "पारदर्शी ओवर-प्रिंट वार्निश कोटिंग"
+  },
+  {
+    "title_en": "India Experiences Hottest Year on Record in 2026",
+    "title_hi": "भारत में 2026 सबसे गर्म वर्ष दर्ज किया गया",
+    "category": "National",
+    "summary_en": [
+      "The India Meteorological Department reported that 2026 was India's warmest year since records began in 1901.",
+      "The mean land surface air temperature for the year stood 0.67°C higher than the Long Period Average, surpassing the previous peak set in 2024.",
+      "Overall annual rainfall reached 86 percent of the Long Period Average, influenced by a strengthening El Niño phase.",
+      "Extreme weather events across the country resulted in a total of 1,778 fatalities during 2026, with thunderstorms and lightning causing the highest share."
+    ],
+    "summary_hi": [
+      "भारतीय मौसम विज्ञान विभाग ने बताया कि 1901 से रिकॉर्ड रखे जाने के बाद से 2026 भारत का सबसे गर्म वर्ष रहा।",
+      "वर्ष का औसत भू-सतह वायु तापमान दीर्घकालिक औसत से 0.67°C अधिक दर्ज किया गया, जिसने 2024 के पिछले रिकॉर्ड को पीछे छोड़ दिया.",
+      "मजबूत होते अल नीनो के प्रभाव के कारण कुल वार्षिक वर्षा दीर्घकालिक औसत का 86 प्रतिशत रही।",
+      "वर्ष 2026 के दौरान देश भर में चरम मौसम की घटनाओं के कारण कुल 1,778 लोगों की मौत हुई, जिसमें आंधी और बिजली गिरने से सबसे अधिक मौतें हुईं।"
+    ],
+    "mcq_question_en": "What was the annual mean land surface air temperature anomaly in India for the year 2026 compared to the Long Period Average?",
+    "mcq_options_en": [
+      "0.65°C above LPA",
+      "0.67°C above LPA",
+      "0.76°C above LPA",
+      "0.86°C above LPA"
+    ],
+    "mcq_question_hi": "दीर्घकालिक औसत (LPA) की तुलना में वर्ष 2026 के लिए भारत में वार्षिक औसत भू-सतह वायु तापमान विचलन कितना था?",
+    "mcq_options_hi": [
+      "LPA से 0.65°C ऊपर",
+      "LPA से 0.67°C ऊपर",
+      "LPA से 0.76°C ऊपर",
+      "LPA से 0.86°C ऊपर"
+    ],
+    "mcq_answer": "0.67°C above LPA",
+    "id": "8653a3e542aa091a",
+    "date": "2027-01-01",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "LPA से 0.67°C ऊपर"
+  },
+  {
+    "title_en": "Ministry of Defence Clears Development Blueprint for Mission Sudarshan Chakra",
+    "title_hi": "रक्षा मंत्रालय ने मिशन सुदर्शन चक्र के विकास खाके को मंजूरी दी",
+    "category": "National",
+    "summary_en": [
+      "The Ministry of Defence greenlit the development blueprint for Mission Sudarshan Chakra in December 2026, following a feasibility assessment by an expert panel led by former DRDO chairman Dr. Samir V. Kamat.",
+      "Prime Minister Narendra Modi initially declared this indigenous multi-layered air and ballistic missile defence initiative on August 15, 2025, during his Independence Day address at the Red Fort in New Delhi.",
+      "Targeting complete security coverage by the year 2035, the initiative aims to safeguard vital economic installations, military sites, and civilian populations against various aerial threats.",
+      "Upcoming validation tests for the project's critical interceptors, including the AD-1 as well as the M-2 and M-3 variants of Project Kusha, are scheduled to take place from February 2027 onward."
+    ],
+    "summary_hi": [
+      "रक्षा मंत्रालय ने पूर्व डीआरडीओ अध्यक्ष डॉ. समीर वी. कामत की अगुवाई वाली विशेषज्ञ समिति के औचित्य अध्ययन के बाद दिसंबर 2026 में मिशन सुदर्शन चक्र के विकास खाके को मंजूरी दे दी।",
+      "प्रधानमंत्री नरेंद्र मोदी ने मूल रूप से 15 अगस्त 2025 को नई दिल्ली के लाल किले से अपने स्वतंत्रता दिवस संबोधन के दौरान इस स्वदेशी बहु-स्तरीय वायु और बैलिस्टिक मिसाइल रक्षा पहल की घोषणा की थी।",
+      "वर्ष 2035 तक पूर्ण सुरक्षा कवरेज का लक्ष्य रखते हुए, इस पहल का उद्देश्य महत्वपूर्ण आर्थिक प्रतिष्ठानों, सैन्य स्थलों और नागरिक आबादी को विभिन्न हवाई खतरों से बचाना है।",
+      "फरवरी 2027 से शुरू होने वाले इस परियोजना के महत्वपूर्ण इंटरसेप्टर, जिनमें एडी-1 के साथ-साथ प्रोजेक्ट कुशा के एम-2 और एम-3 संस्करण शामिल हैं, के आगामी परीक्षण निर्धारित हैं।"
+    ],
+    "mcq_question_en": "Who led the expert committee that conducted the feasibility study for Mission Sudarshan Chakra?",
+    "mcq_options_en": [
+      "Dr. Samir V. Kamat",
+      "Narendra Modi",
+      "A. P. J. Abdul Kalam",
+      "G. Satheesh Reddy"
+    ],
+    "mcq_question_hi": "मिशन सुदर्शन चक्र के लिए औचित्य अध्ययन करने वाली विशेषज्ञ समिति का नेतृत्व किसने किया था?",
+    "mcq_options_hi": [
+      "डॉ. समीर वी. कामत",
+      "नरेंद्र मोदी",
+      "ए. पी. जे. अब्दुल कलाम",
+      "जी. सतीश रेड्डी"
+    ],
+    "mcq_answer": "Dr. Samir V. Kamat",
+    "id": "701764fd1a836a65",
+    "date": "2027-01-01",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "डॉ. समीर वी. कामत"
+  },
+  {
+    "title_en": "Massive Avalanche Strikes Gurez Valley in Jammu and Kashmir",
+    "title_hi": "जम्मू और कश्मीर की गुरेज घाटी में भारी हिमस्खलन",
+    "category": "National",
+    "summary_en": [
+      "A massive avalanche struck the village of Gund Gul Sheik in the Gurez sector of Bandipora district on December 27, 2026, though information reached the administration by December 31, 2026.",
+      "According to the Indian Army's Chinar Corps report on January 1, 2027, approximately 163 people were in the affected area, with 107 rescued, 30 bodies recovered, and 26 missing.",
+      "The rescue mission faced severe delays due to heavy snowfall, blocked roads, non-working mobile networks, and the risk of further avalanches.",
+      "The Indian Army deployed 8 teams who trekked for 10 hours through snow, while the Indian Air Force provided air support for evacuation.",
+      "Gurez Valley is located in northern Jammu and Kashmir at an elevation of about 2,400 meters, traversed by the Kishanganga River and connected by the Razdan Pass."
+    ],
+    "summary_hi": [
+      "27 दिसंबर 2026 को बांदीपोरा जिले के गुरेज सेक्टर में गुंड गुल शेक गांव में एक भारी हिमस्खलन आया, हालांकि इसकी जानकारी 31 दिसंबर 2026 को प्रशासन तक पहुंची।",
+      "1 जनवरी 2027 की भारतीय सेना की चिनार कॉर्प्स की रिपोर्ट के अनुसार, प्रभावित क्षेत्र में लगभग 163 लोग थे, जिनमें से 107 को बचाया गया, 30 शव बरामद किए गए और 26 लापता हैं।",
+      "भारी बर्फबारी, अवरुद्ध सड़कों, काम न करने वाले मोबाइल नेटवर्क और अतिरिक्त हिमस्खलन के खतरे के कारण बचाव अभियान में भारी देरी हुई।",
+      "भारतीय सेना ने 8 टीमें तैनात कीं जिन्होंने बर्फ में 10 घंटे तक ट्रेक किया, जबकि भारतीय वायु सेना ने निकासी के लिए हवाई सहायता प्रदान की।",
+      "गुरेज घाटी उत्तरी जम्मू और कश्मीर में लगभग 2,400 मीटर की ऊंचाई पर स्थित है, जहाँ किशनगंगा नदी बहती है और राजदान दर्रा इसे जोड़ता है।"
+    ],
+    "mcq_question_en": "How many teams were sent by the Indian Army to reach the avalanche-hit Gund Gul Sheik village?",
+    "mcq_options_en": [
+      "5 teams",
+      "8 teams",
+      "10 teams",
+      "12 teams"
+    ],
+    "mcq_question_hi": "हिमस्खलन से प्रभावित गुंड गुल शेक गांव तक पहुंचने के लिए भारतीय सेना द्वारा कितनी टीमें भेजी गईं?",
+    "mcq_options_hi": [
+      "5 टीमें",
+      "8 टीमें",
+      "10 टीमें",
+      "12 टीमें"
+    ],
+    "mcq_answer": "8 teams",
+    "id": "9f6907eae9629fee",
+    "date": "2027-01-01",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "8 टीमें"
+  },
+  {
+    "title_en": "President Gives Assent to Three GST Amendment Bills on December 31, 2026",
+    "title_hi": "राष्ट्रपति ने 31 दिसंबर 2026 को तीन जीएसटी संशोधन विधेयकों को दी मंजूरी",
+    "category": "Economy",
+    "summary_en": [
+      "President Droupadi Murmu approved the CGST, IGST, and UTGST Amendment Bills on December 31, 2026.",
+      "The amendments remove the arrest powers of tax officials and raise the prosecution threshold from 1 crore rupees to 5 crore rupees.",
+      "The general GST penalty for procedural lapses is reduced from 25,000 rupees to 10,000 rupees, and no notice will be issued for amounts below 10,000 rupees.",
+      "Small businesses with a turnover of up to 5 crore rupees in the preceding financial year will face no late fee on Section 39(1) returns if filed by the due month's last day."
+    ],
+    "summary_hi": [
+      "राष्ट्रपति द्रौपदी मुर्मू ने 31 दिसंबर 2026 को सीजीएसटी, आईजीएसटी और यूटीजीएसटी संशोधन विधेयकों को मंजूरी दी।",
+      "इन संशोधनों से कर अधिकारियों की गिरफ्तारी की शक्तियां समाप्त हो जाती हैं और अभियोजन सीमा 1 करोड़ रुपये से बढ़ाकर 5 करोड़ रुपये कर दी जाती है।",
+      "प्रक्रियागत चूकों के लिए सामान्य जीएसटी जुर्माना 25,000 रुपये से घटाकर 10,000 रुपये कर दिया गया है, और 10,000 रुपये से कम राशि के लिए कोई नोटिस जारी नहीं किया जाएगा।",
+      "पिछले वित्तीय वर्ष में 5 करोड़ रुपये तक के टर्नओवर वाले छोटे व्यवसायों को धारा 39(1) के तहत रिटर्न पर कोई विलंब शुल्क नहीं देना होगा यदि वे नियत महीने के अंतिम दिन तक फाइल करते हैं।"
+    ],
+    "mcq_question_en": "What is the new proposed threshold for criminal prosecution under Section 132 of the CGST Act?",
+    "mcq_options_en": [
+      "Rs. 1 crore",
+      "Rs. 5 crore",
+      "Rs. 10 crore",
+      "Rs. 25,000"
+    ],
+    "mcq_question_hi": "सीजीएसटी अधिनियम की धारा 132 के तहत आपराधिक अभियोजन के लिए नई प्रस्तावित सीमा क्या है?",
+    "mcq_options_hi": [
+      "1 करोड़ रुपये",
+      "5 करोड़ रुपये",
+      "10 करोड़ रुपये",
+      "25,000 रुपये"
+    ],
+    "mcq_answer": "Rs. 5 crore",
+    "id": "3df33285a65a6bbb",
+    "date": "2027-01-01",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "5 करोड़ रुपये"
+  },
+  {
+    "title_en": "Pramod Chandra Mody Departs as Rajya Sabha Secretary-General",
+    "title_hi": "प्रमोद चंद्र मोदी ने राज्यसभा के महासचिव पद से विदाई ली",
+    "category": "National",
+    "summary_en": [
+      "Pramod Chandra Mody officially left the office of the Rajya Sabha Secretary-General on 31st December, 2026, after serving for over five years.",
+      "He assumed charge of this administrative position on 12th November, 2021, and holds the distinction of being the first 1982-batch IRS officer to head the Rajya Sabha Secretariat.",
+      "Before his tenure in the Rajya Sabha, he served as the Chairman of the Central Board of Direct Taxes (CBDT) from February 2019 to May 2021."
+    ],
+    "summary_hi": [
+      "प्रमोद चंद्र मोदी ने पांच वर्ष से अधिक समय तक सेवा देने के बाद 31 दिसंबर 2026 को आधिकारिक तौर पर राज्यसभा के महासचिव पद को छोड़ दिया।",
+      "उन्होंने 12 नवंबर 2021 को इस प्रशासनिक पद पर कार्यभार संभाला था और वे राज्यसभा सचिवालय का नेतृत्व करने वाले पहले 1982 बैच के आईआरएस अधिकारी हैं।",
+      "राज्यसभा में अपने कार्यकाल से पहले, उन्होंने फरवरी 2019 से मई 2021 तक केंद्रीय प्रत्यक्ष कर बोर्ड (CBDT) के अध्यक्ष के रूप में कार्य किया था।"
+    ],
+    "mcq_question_en": "When did P.C. Mody complete his tenure as the Secretary-General of the Rajya Sabha?",
+    "mcq_options_en": [
+      "12th November, 2021",
+      "May 2021",
+      "31st December, 2026",
+      "February 2019"
+    ],
+    "mcq_question_hi": "पी.सी. मोदी ने राज्यसभा के महासचिव के रूप में अपना कार्यकाल कब पूरा किया?",
+    "mcq_options_hi": [
+      "12 नवंबर, 2021",
+      "मई 2021",
+      "31 दिसंबर, 2026",
+      "फरवरी 2019"
+    ],
+    "mcq_answer": "31st December, 2026",
+    "id": "1c96f955a183969f",
+    "date": "2027-01-01",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "31 दिसंबर, 2026"
+  },
+  {
+    "title_en": "UPI Reaches Record 25.85 Billion Transactions in December 2026, NPCI Extends Market Share Cap Deadline",
+    "title_hi": "दिसंबर 2026 में यूपीआई ने 25.85 अरब लेनदेन के रिकॉर्ड स्तर को छुआ, एनपीसीआई ने बाजार हिस्सेदारी की सीमा की समय सीमा बढ़ाई",
+    "category": "Economy",
+    "summary_en": [
+      "India's Unified Payments Interface recorded its peak monthly performance in December 2026 with 25.85 billion transactions amounting to ₹32.37 lakh crore.",
+      "The National Payments Corporation of India stated on 1st January, 2027, that transaction volume grew by 20% and value by 16% year-on-year.",
+      "December figures surpassed the earlier record set in October 2026, which stood at 25.47 billion transactions valued at ₹31.53 lakh crore.",
+      "Throughout the full calendar year 2026, total UPI transactions reached 281.27 billion worth ₹356.66 Lakh Crore.",
+      "NPCI postponed the deadline for third-party application providers to comply with the 30% UPI market share limit to 31st December, 2027."
+    ],
+    "summary_hi": [
+      "दिसंबर 2026 में भारत के यूनिफाइड पेमेंट्स इंटरफेस ने 25.85 अरब लेनदेन के साथ अपना सर्वोच्च मासिक प्रदर्शन दर्ज किया, जिसकी कुल राशि ₹32.37 लाख करोड़ थी।",
+      "भारतीय राष्ट्रीय भुगतान निगम ने 1 जनवरी 2027 को घोषणा की कि लेनदेन की मात्रा में साल-दर-साल 20% और मूल्य में 16% की वृद्धि हुई है।",
+      "दिसंबर के आंकड़े अक्टूबर 2026 के पिछले रिकॉर्ड को पार कर गए, जो ₹31.53 लाख करोड़ मूल्य के 25.47 अरब लेनदेन पर था।",
+      "पूरे कैलेंडर वर्ष 2026 के दौरान, कुल यूपीआई लेनदेन ₹356.66 लाख करोड़ के मूल्य के साथ 281.27 अरब तक पहुंच गया।",
+      "एनपीसीआई ने तृतीय-पक्ष एप्लिकेशन प्रदाताओं के लिए 30% यूपीआई बाजार हिस्सेदारी सीमा का पालन करने की समय सीमा को 31 दिसंबर 2027 तक बढ़ा दिया है।"
+    ],
+    "mcq_question_en": "What was the total transaction volume of UPI in December 2026?",
+    "mcq_options_en": [
+      "24.72 billion",
+      "25.47 billion",
+      "25.85 billion",
+      "281.27 billion"
+    ],
+    "mcq_question_hi": "दिसंबर 2026 में यूपीआई की कुल लेनदेन मात्रा क्या थी?",
+    "mcq_options_hi": [
+      "24.72 अरब",
+      "25.47 अरब",
+      "25.85 अरब",
+      "281.27 अरब"
+    ],
+    "mcq_answer": "25.85 billion",
+    "id": "12b9add80d62e198",
+    "date": "2027-01-01",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "25.85 अरब"
+  },
+  {
+    "title_en": "India and Oman Decide to Expand Military Exercise Al Najah",
+    "title_hi": "भारत और ओमान ने सैन्य अभ्यास अल नाहज का दायरा बढ़ाने का निर्णय लिया",
+    "category": "International",
+    "summary_en": [
+      "India and Oman agreed to enhance the breadth and depth of the Joint Military Exercise Al Najah, utilizing operational insights from recent conflicts.",
+      "The 4th India-Oman Army-to-Army Staff Talks took place in Muscat from December 28 to 30, 2026, to boost collaboration and interoperability.",
+      "Exercise Al Najah is a biennial bilateral exercise between the Indian Army and the Royal Army of Oman, focusing primarily on counter-terrorism.",
+      "Oman remains the sole Gulf nation holding biennial joint drills with all three branches of the Indian Armed Forces."
+    ],
+    "summary_hi": [
+      "भारत और ओमान ने हालिया संघर्षों से मिले परिचालन अनुभवों के आधार पर संयुक्त सैन्य अभ्यास अल नाहज के दायरे और जटिलता को बढ़ाने पर सहमति व्यक्त की है।",
+      "चौथे भारत-ओमान सेना-से-सेना स्टाफ वार्ता 28 से 30 दिसंबर 2026 तक मस्कट में आयोजित की गई, जिसका उद्देश्य सहयोग और अंतरसंचालनीयता में सुधार करना था।",
+      "अभ्यास अल नाहज भारतीय सेना और रॉयल आर्मी ऑफ़ ओमान के बीच एक द्विपक्षीय द्विवार्षिक अभ्यास है, जिसका मुख्य ध्यान आतंकवाद-रोधी अभियानों पर है।",
+      "मस्कट में भारतीय दूतावास के अनुसार, ओमान एकमात्र ऐसा खाड़ी देश है जिसके साथ भारत के सशस्त्र बलों के सभी तीन अंग द्विवार्षिक संयुक्त अभ्यास करते हैं।"
+    ],
+    "mcq_question_en": "Where were the 4th India-Oman Army-to-Army Staff Talks held from 28 to 30 December, 2026?",
+    "mcq_options_en": [
+      "New Delhi",
+      "Salalah",
+      "Muscat",
+      "Rabkoot"
+    ],
+    "mcq_question_hi": "28 से 30 दिसंबर 2026 तक चौथी भारत-ओमान सेना-से-सेना स्टाफ वार्ता कहाँ आयोजित की गई थी?",
+    "mcq_options_hi": [
+      "नई दिल्ली",
+      "सलालाह",
+      "मस्कट",
+      "राबकूट"
+    ],
+    "mcq_answer": "Muscat",
+    "id": "3e0a2ad2b0ef28b9",
+    "date": "2027-01-01",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "मस्कट"
+  },
+  {
+    "title_en": "India Records Gross GST Revenue of ₹2.16 Lakh Crore in December 2026",
+    "title_hi": "दिसंबर 2026 में भारत का सकल जीएसटी संग्रह ₹2.16 लाख करोड़ दर्ज किया गया",
+    "category": "Economy",
+    "summary_en": [
+      "India's gross GST collection for December 2026 reached ₹2,16,363 crore, marking a 24 percent increase compared to the same month in the previous year.",
+      "The total cumulative gross GST revenue for the period between April and December in FY 2026-27 touched ₹19.10 lakh crore, reflecting a 15.8 percent growth.",
+      "During December 2026, domestic gross GST revenue stood at ₹1,44,476 crore, while import-related GST revenue rose to ₹71,887 crore.",
+      "Net GST collections after adjusting for refunds grew by 19.9 percent to ₹174,568 crore in December 2026.",
+      "Among major states, Punjab and Madhya Pradesh registered the highest year-on-year GST collection growth rates in December 2026 at 45 percent and 40 percent respectively."
+    ],
+    "summary_hi": [
+      "दिसंबर 2026 के लिए भारत का सकल जीएसटी संग्रह ₹2,16,363 करोड़ रहा, जो पिछले वर्ष के इसी महीने की तुलना में 24 प्रतिशत की वृद्धि दर्शाता है।",
+      "वित्त वर्ष 2026-27 में अप्रैल से दिसंबर की अवधि के लिए कुल संचयी सकल जीएसटी राजस्व ₹19.10 लाख करोड़ तक पहुंच गया, जिसमें 15.8 प्रतिशत की वृद्धि दर्ज की गई।",
+      "दिसंबर 2026 के दौरान घरेलू सकल जीएसटी राजस्व ₹1,44,476 करोड़ था, जबकि आयात-संबंधित जीएसटी राजस्व बढ़कर ₹71,887 करोड़ हो गया।",
+      "रिथंड को समायोजित करने के बाद शुद्ध जीएसटी संग्रह दिसंबर 2026 में 19.9 प्रतिशत बढ़कर ₹174,568 करोड़ हो गया।",
+      "प्रमुख राज्यों में, पंजाब और मध्य प्रदेश ने दिसंबर 2026 में क्रमशः 45 प्रतिशत और 40 प्रतिशत की दर से सबसे अधिक साल-दर-साल जीएसटी संग्रह वृद्धि दर्ज की।"
+    ],
+    "mcq_question_en": "What was India's gross GST collection in December 2026?",
+    "mcq_options_en": [
+      "₹1,74,550 crore",
+      "₹2,16,363 crore",
+      "₹19.10 lakh crore",
+      "₹1,44,476 crore"
+    ],
+    "mcq_question_hi": "दिसंबर 2026 में भारत का सकल जीएसटी संग्रह कितना था?",
+    "mcq_options_hi": [
+      "₹1,74,550 करोड़",
+      "₹2,16,363 करोड़",
+      "₹19.10 लाख करोड़",
+      "₹1,44,476 करोड़"
+    ],
+    "mcq_answer": "₹2,16,363 crore",
+    "id": "8f9f66e55626e8e4",
+    "date": "2027-01-01",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "₹2,16,363 करोड़"
+  },
+  {
+    "title_en": "Government Extends FAST-DS 2026 Deadline to January 31, 2027",
+    "title_hi": "सरकार ने FAST-DS 2026 की समय सीमा 31 जनवरी 2027 तक बढ़ाई",
+    "category": "Economy",
+    "summary_en": [
+      "The Central Government introduced the Foreign Assets of Small Taxpayers – Disclosure Scheme (FAST DS), 2026 to enable a one-time disclosure of previously unreported foreign assets and income.",
+      "Launched on August 16, 2026, and managed by the Income Tax Department, the scheme's filing deadline has been pushed from December 31, 2026, to January 31, 2027.",
+      "By December 29, 2026, over 36,000 declarations involving foreign assets worth more than ₹22,000 crore were filed.",
+      "The scheme features a relief threshold limit of ₹20 lakhs under the Black Money Act 2015 for excluding certain low-value foreign assets from prosecution and penalty."
+    ],
+    "summary_hi": [
+      "केंद्र सरकार ने छोटे करदाताओं के लिए विदेशी संपत्ति और आय के एकमुश्त प्रकटीकरण हेतु फॉरेन एसेट्स ऑफ स्मॉल टैक्सपेयर्स – डिस्क्लोजर स्कीम (FAST DS) 2026 की शुरुआत की है।",
+      "16 अगस्त 2026 को शुरू की गई और आयकर विभाग द्वारा प्रबंधित इस योजना की घोषणा की अंतिम तिथि 31 दिसंबर 2026 से बढ़ाकर 31 जनवरी 2027 कर दी गई है।",
+      "29 दिसंबर 2026 तक ₹22,000 करोड़ से अधिक मूल्य की विदेशी संपत्तियों को कवर करते हुए 36,000 से अधिक घोषणाएं प्राप्त हो चुकी थीं।",
+      "काला धन अधिनियम 2015 के तहत कुछ कम मूल्य की विदेशी संपत्तियों को अभियोजन और जुर्माने से बाहर रखने के लिए सीमा को ₹20 लाख किया गया है।"
+    ],
+    "mcq_question_en": "What is the revised deadline for making declarations under the FAST-DS 2026 scheme?",
+    "mcq_options_en": [
+      "31 December 2026",
+      "31 January 2027",
+      "16 August 2026",
+      "1 October 2024"
+    ],
+    "mcq_question_hi": "FAST-DS 2026 योजना के तहत घोषणा करने की संशोधित अंतिम तिथि क्या है?",
+    "mcq_options_hi": [
+      "31 दिसंबर 2026",
+      "31 जनवरी 2027",
+      "16 अगस्त 2026",
+      "1 अक्टूबर 2024"
+    ],
+    "mcq_answer": "31 January 2027",
+    "id": "92ecd177571d7717",
+    "date": "2027-01-01",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "31 जनवरी 2027"
+  },
+  {
+    "title_en": "Five Nations Elected to UN Security Council for 2027-2028 Term",
+    "title_hi": "वर्ष 2027-2028 के कार्यकाल के लिए पाँच देशों का संयुक्त राष्ट्र सुरक्षा परिषद में चयन",
+    "category": "International",
+    "summary_en": [
+      "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, and Zimbabwe were chosen as non-permanent members of the UN Security Council for the 2027-2028 term on 3rd June, 2026.",
+      "These five nations assumed their roles on 1st January, 2027, succeeding Denmark, Greece, Pakistan, Panama, and Somalia.",
+      "Kyrgyzstan secured its seat for the very first time representing the Asia-Pacific region, defeating the Philippines with a 142 to 49 vote margin after achieving a two-thirds majority.",
+      "The UN Security Council consists of 15 members in total, including 5 permanent members possessing veto power and 10 non-permanent members serving two-year terms."
+    ],
+    "summary_hi": [
+      "ऑस्ट्रिया, किर्गिस्तान, पुर्तगाल, त्रिनिदाद और टोबैगो तथा जिम्बाब्वे को 3 जून 2026 को 2027-2028 की अवधि के लिए संयुक्त राष्ट्र सुरक्षा परिषद के अस्थायी सदस्यों के रूप में चुना गया।",
+      "इन पाँचों देशों ने डेनमार्क, ग्रीस, पाकिस्तान, पनामा और सोमालिया का स्थान लेते हुए 1 जनवरी 2027 को अपना पदभार ग्रहण किया।",
+      "किर्गिस्तान ने एशिया-प्रशांत क्षेत्र का प्रतिनिधित्व करते हुए पहली बार अपना स्थान सुरक्षित किया और दो-तिहाई बहुमत प्राप्त करने के बाद फिलीपींस को 142 के मुकाबले 49 वोटों से हराया।",
+      "संयुक्त राष्ट्र सुरक्षा परिषद में कुल 15 सदस्य होते हैं, जिसमें वीटो अधिकार रखने वाले 5 स्थायी सदस्य और दो साल के कार्यकाल वाले 10 अस्थायी सदस्य शामिल हैं।"
+    ],
+    "mcq_question_en": "Which country secured a seat on the UN Security Council for the very first time for the 2027-2028 term?",
+    "mcq_options_en": [
+      "Austria",
+      "Kyrgyzstan",
+      "Portugal",
+      "Zimbabwe"
+    ],
+    "mcq_question_hi": "2027-2028 के कार्यकाल के लिए किस देश ने पहली बार संयुक्त राष्ट्र सुरक्षा परिषद में सीट हासिल की?",
+    "mcq_options_hi": [
+      "ऑस्ट्रिया",
+      "किर्गिस्तान",
+      "पुर्तगाल",
+      "जिम्बाब्वे"
+    ],
+    "mcq_answer": "Kyrgyzstan",
+    "id": "950f2987614f878b",
+    "date": "2027-01-01",
+    "category_hi": "अंतर्राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "किर्गिस्तान"
+  },
+  {
+    "title_en": "23rd Law Commission Submits 290th Report on Sentencing Policy",
+    "title_hi": "23वें विधि आयोग ने सेंटेंसिंग पॉलिसी पर अपनी 290वीं रिपोर्ट सौंपी",
+    "category": "National",
+    "summary_en": [
+      "The 23rd Law Commission of India submitted its 290th Report titled Sentencing Policy in India – principles, guidelines and institutional reforms to the Government on 30th December, 2026.",
+      "The report proposes 35 sentencing guidelines, a 10-stage decision-making methodology, and the establishment of a Statutory National Sentencing Council.",
+      "The recommendations aim to bring consistency, proportionality, and transparency to judicial punishments while preserving the independence of the judiciary.",
+      "The Supreme Court had earlier expressed concern over non-uniformity in sentencing in the Sunita Devi v. State of Bihar case on 17th May, 2024."
+    ],
+    "summary_hi": [
+      "भारत के 23वें विधि आयोग ने 30 दिसंबर 2026 को सरकार को भारत में सजा की नीति - सिद्धांत, दिशानिर्देश और संस्थागत सुधार शीर्षक से अपनी 290वीं रिपोर्ट सौंपी।",
+      "यह रिपोर्ट 35 सजा दिशानिर्देश, 10-चरण की निर्णय लेने की पद्धति और एक वैधानिक राष्ट्रीय सजा परिषद के गठन का प्रस्ताव करती है।",
+      "इन सिफारिशों का उद्देश्य न्यायपालिका की स्वतंत्रता को बनाए रखते हुए न्यायिक दंड में एकरूपता, आनुपातिकता और पारदर्शित लाना है।",
+      "सुप्रीम कोर्ट ने पहले 17 मई 2024 को सुनीता देवी बनाम बिहार राज्य मामले में सजा में एकरूपता की कमी पर चिंता व्यक्त की थी।"
+    ],
+    "mcq_question_en": "How many sentencing guidelines were suggested in the 290th Report of the Law Commission of India?",
+    "mcq_options_en": [
+      "25 guidelines",
+      "30 guidelines",
+      "35 guidelines",
+      "40 guidelines"
+    ],
+    "mcq_question_hi": "भारत के विधि आयोग की 290वीं रिपोर्ट में कितने सजा दिशानिर्देश सुझाए गए थे?",
+    "mcq_options_hi": [
+      "25 दिशानिर्देश",
+      "30 दिशानिर्देश",
+      "35 दिशानिर्देश",
+      "40 दिशानिर्देश"
+    ],
+    "mcq_answer": "35 guidelines",
+    "id": "8aba52aa276ad826",
+    "date": "2027-01-01",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "35 दिशानिर्देश"
+  },
+  {
+    "title_en": "India Targets 100 GW Nuclear Capacity by 2047 Under New Mission",
+    "title_hi": "भारत का नया मिशन: 2047 तक 100 गीगावॉट परमाणु क्षमता का लक्ष्य",
+    "category": "Science",
+    "summary_en": [
+      "India has launched the Nuclear Energy Mission (NEM) to elevate its nuclear power capacity to 100 GW by the year 2047.",
+      "The initiative was unveiled during the Union Budget 2025–26 and is spearheaded by the Department of Atomic Energy.",
+      "A financial allocation of ₹20,000 crore has been designated for Small Modular Reactors, targeting at least five operational indigenous units by 2033.",
+      "The strategy seeks to bolster energy security, decrease reliance on fossil fuels, and achieve net-zero emissions by 2070.",
+      "Major upcoming projects include Rawatbhata Unit 8 in Rajasthan by 2026–27 and Kudankulam Units 3–4 in Tamil Nadu by 2027–28."
+    ],
+    "summary_hi": [
+      "भारत ने वर्ष 2047 तक अपनी परमाणु ऊर्जा क्षमता को 100 गीगावॉट तक बढ़ाने के लिए परमाणु ऊर्जा मिशन शुरू किया है।",
+      "इस पहल का अनावरण केंद्रीय बजट 2025-26 के दौरान किया गया और इसका नेतृत्व परमाणु ऊर्जा विभाग कर रहा है।",
+      "छोटे मॉड्यूलर रिएक्टरों के अनुसंधान और विकास के लिए 20,000 करोड़ रुपये का वित्तीय आवंटन तय किया गया है, जिसके तहत 2033 तक कम से कम पांच स्वदेशी इकाइयां चालू करने का लक्ष्य है।",
+      "इस रणनीति का उद्देश्य ऊर्जा सुरक्षा को मजबूत करना, जीवाश्म ईंधन पर निर्भरता कम करना और 2070 तक शुद्ध-शून्य उत्सर्जन लक्ष्य को समर्थन देना है।",
+      "प्रमुख आगामी परियोजनाओं में 2026-27 तक राजस्थान में रावतभाटा यूनिट 8 और 2027-28 तक तमिलनाडु में कुडनकुलम यूनिट 3-4 शामिल हैं।"
+    ],
+    "mcq_question_en": "What is India's target for installed nuclear power generation capacity by 2047 under the Nuclear Energy Mission?",
+    "mcq_options_en": [
+      "50 GW",
+      "8.78 GW",
+      "100 GW",
+      "200 GW"
+    ],
+    "mcq_question_hi": "परमाणु ऊर्जा मिशन के तहत 2047 तक भारत की स्थापित परमाणु ऊर्जा उत्पादन क्षमता का लक्ष्य क्या है?",
+    "mcq_options_hi": [
+      "50 गीगावॉट",
+      "8.78 गीगावॉट",
+      "100 गीगावॉट",
+      "200 गीगावॉट"
+    ],
+    "mcq_answer": "100 GW",
+    "id": "e2f53bd9e36c7219",
+    "date": "2027-01-01",
+    "category_hi": "विज्ञान",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "100 गीगावॉट"
+  },
+  {
+    "title_en": "Union Finance Minister Releases Special My Stamp for ICAS Golden Jubilee",
+    "title_hi": "ICAS के स्वर्ण जयंती समारोह पर केंद्रीय वित्त मंत्री ने विशेष माई स्टाम्प जारी किया",
+    "category": "National",
+    "summary_en": [
+      "Union Finance Minister Nirmala Sitharaman launched a special My Stamp on December 31, 2026, marking five decades of the Indian Civil Accounts Service.",
+      "Established in 1976 based on the Yardi Committee suggestions, the ICAS operates under the Ministry of Finance and functions as a Group A central service.",
+      "The Controller General of Accounts acts as the cadre controlling authority for the service and serves as the principal accounting adviser to the central government.",
+      "Key digital systems managed by the service include PFMS, SNA-SPARSH, Treasury Single Account, BharatKosh, and Direct Benefit Transfer."
+    ],
+    "summary_hi": [
+      "भारतीय सिविल लेखा सेवा के पचास वर्ष पूरे होने के अवसर पर केंद्रीय वित्त मंत्री निर्मला सीतारमण ने 31 दिसंबर 2026 को एक विशेष माई स्टाम्प का विमोचन किया।",
+      "यार्डी समिति की सिफारिशों के आधार पर 1976 में गठित आईसीएएस वित्त मंत्रालय के अधीन कार्य करने वाली एक ग्रुप ए केंद्रीय सेवा है।",
+      "महा लेखा नियंत्रक इस सेवा का कैडर नियंत्रित करने वाला प्राधिकरण है और केंद्र सरकार का मुख्य लेखा सलाहकार होता है।",
+      "पीएफएमएस, एसएनए-स्पर्श, ट्रेजरी सिंगल अकाउंट, भारतकोश और प्रत्यक्ष लाभ अंतरण इस सेवा द्वारा संचालित प्रमुख डिजिटल प्रणालियां हैं।"
+    ],
+    "mcq_question_en": "In which year was the Indian Civil Accounts Service established following the Yardi Committee recommendations?",
+    "mcq_options_en": [
+      "1973",
+      "1976",
+      "1980",
+      "1991"
+    ],
+    "mcq_question_hi": "यार्डी समिति की सिफारिशों के बाद भारतीय सिविल लेखा सेवा की स्थापना किस वर्ष की गई थी?",
+    "mcq_options_hi": [
+      "1973",
+      "1976",
+      "1980",
+      "1991"
+    ],
+    "mcq_answer": "1976",
+    "id": "a20491cb2f25e082",
+    "date": "2027-01-01",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "1976"
+  },
+  {
+    "title_en": "Pradhan Mantri Matru Vandana Yojana Marks Ten Years",
+    "title_hi": "प्रधानमंत्री मातृ वंदना योजना ने दस वर्ष पूरे किए",
+    "category": "National",
+    "summary_en": [
+      "Pradhan Mantri Matru Vandana Yojana marked its decade milestone on December 31, 2026, distributing ₹22,148 crore to 4.76 crore recipients up to December 15, 2026.",
+      "This Centrally Sponsored Scheme offers conditional maternity support and traces its legal foundation to Section 4 of the National Food Security Act of 2013.",
+      "PMMVY 2.0 provides ₹5,000 for a first child in two parts and ₹6,000 for a second child if it is a girl.",
+      "Financial support is transferred directly through Aadhaar-linked accounts utilizing the PMMVYsoft Portal, facial authentication, and a due list mechanism."
+    ],
+    "summary_hi": [
+      "प्रधानमंत्री मातृ वंदना योजना ने 31 दिसंबर 2026 को अपने एक दशक का मील का पत्थर पूरा किया, और 15 दिसंबर 2026 तक 4.76 करोड़ लाभार्थियों को ₹22,148 करोड़ की वित्तीय सहायता वितरित की गई।",
+      "यह केंद्र प्रायोजित योजना गर्भवती महिलाओं और स्तनपान कराने वाली माताओं को सशर्त मातृत्व लाभ प्रदान करती है और इसका वैधानिक आधार राष्ट्रीय खाद्य सुरक्षा अधिनियम 2013 की धारा 4 है।",
+      "पीएमएमवीवाई 2.0 के तहत पहले बच्चे के लिए दो किस्तों में ₹5,000 और दूसरे बच्चे के लड़की होने पर ₹6,000 की सहायता दी जाती है।",
+      "वित्तीय सहायता आधार से जुड़े खातों में प्रत्यक्ष लाभ हस्तांतरण के माध्यम से, पीएमएमवीवाईसॉफ्ट पोर्टल, चेहरे के प्रमाणीकरण और देय सूची तंत्र का उपयोग करके भेजी जाती है।"
+    ],
+    "mcq_question_en": "How much financial assistance is provided under PMMVY 2.0 for a second child if it is a girl?",
+    "mcq_options_en": [
+      "₹3,000",
+      "₹5,000",
+      "₹6,000",
+      "₹10,000"
+    ],
+    "mcq_question_hi": "पीएमएमवीवाई 2.0 के तहत दूसरे बच्चे के लड़की होने पर कितनी वित्तीय सहायता प्रदान की जाती है?",
+    "mcq_options_hi": [
+      "₹3,000",
+      "₹5,000",
+      "₹6,000",
+      "₹10,000"
+    ],
+    "mcq_answer": "₹6,000",
+    "id": "892265e474d82513",
+    "date": "2027-01-01",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "₹6,000"
+  },
+  {
+    "title_en": "Lakhpati Didi Milestone: 4.19 Crore Women Empowered with Goal Revised to 6 Crore by 2029",
+    "title_hi": "लखपति दीदी मील का पत्थर: 4.19 करोड़ महिलाएं सशक्त, 2029 तक लक्ष्य बढ़ाकर 6 करोड़ किया गया",
+    "category": "Economy",
+    "summary_en": [
+      "The Ministry of Rural Development reports that 4.19 crore women have attained Lakhpati Didi status, with 53 individuals exceeding the ₹1 crore threshold.",
+      "The updated national goal aims to reach 6 crore beneficiaries by the year 2029.",
+      "The livelihood enhancement program was introduced on August 15, 2023, under the supervision of the Ministry of Rural Development and the Deendayal Antyodaya Yojana–National Rural Livelihoods Mission.",
+      "The initiative focuses on rural women within Self-Help Groups, requiring a household net annual income of at least ₹1 lakh.",
+      "Current figures for 2026 indicate 4.19 crore Lakhpati Didis, over 10 crore women organized into SHGs, cumulative bank loans surpassing ₹14 lakh crore, an NPA rate of 1.8 percent, and enterprise loans totaling ₹9,689 crore."
+    ],
+    "summary_hi": [
+      "ग्रामीण विकास मंत्रालय के अनुसार 4.19 करोड़ महिलाएं लखपति दीदी बन चुकी हैं, जिनमें से 53 महिलाओं की आय ₹1 करोड़ के आंकड़े को पार कर गई है।",
+      "वर्ष 2029 तक इस राष्ट्रीय लक्ष्य को बढ़ाकर 6 करोड़ कर दिया गया है।",
+      "इस आजीविका संवर्द्धन कार्यक्रम की घोषणा 15 अगस्त 2023 को ग्रामीण विकास मंत्रालय और दीनदयाल अंत्योदय योजना-राष्ट्रीय ग्रामीण आजीविका मिशन के तहत की गई थी।",
+      "यह योजना स्व-सहायता समूहों से जुड़ी ग्रामीण महिलाओं पर केंद्रित है, जिसके तहत परिवार की शुद्ध वार्षिक आय कम से कम ₹1 लाख होना आवश्यक है।",
+      "वर्ष 2026 के प्रमुख आंकड़ों के अनुसार 4.19 करोड़ लखपति दीदियां हैं, 10 करोड़ से अधिक महिलाएं स्व-सहायता समूहों से जुड़ी हैं, ₹14 लाख करोड़ से अधिक के संचयी बैंक ऋण दिए गए हैं, एनपीए 1.8 प्रतिशत है और ₹9,689 करोड़ के उद्यम ऋण स्वीकृत किए गए हैं।"
+    ],
+    "mcq_question_en": "What is the revised national target for the Lakhpati Didi initiative by the year 2029?",
+    "mcq_options_en": [
+      "4.19 crore",
+      "6 crore",
+      "10 crore",
+      "19 crore"
+    ],
+    "mcq_question_hi": "वर्ष 2029 तक लखपति दीदी पहल के लिए संशोधित राष्ट्रीय लक्ष्य क्या है?",
+    "mcq_options_hi": [
+      "4.19 करोड़",
+      "6 करोड़",
+      "10 करोड़",
+      "19 करोड़"
+    ],
+    "mcq_answer": "6 crore",
+    "id": "096c2a5692d92741",
+    "date": "2027-01-01",
+    "category_hi": "अर्थव्यवस्था",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "6 करोड़"
+  },
+  {
+    "title_en": "NIA Achieves Over 90 Percent Conviction Rate in 2026",
+    "title_hi": "एनआईए ने 2026 में 90 प्रतिशत से अधिक दोषसिद्धि दर हासिल की",
+    "category": "National",
+    "summary_en": [
+      "The National Investigation Agency crossed a 90 percent conviction rate in the year 2026.",
+      "During this period, the agency registered 92 cases, filed chargesheets against 537 individuals across 61 cases, and made 394 arrests.",
+      "Established in 2008 under the Ministry of Home Affairs, the agency has a nationwide and extraterritorial jurisdiction to handle national security threats.",
+      "The 2019 amendment expanded its mandate to include crimes like human trafficking, cyberterrorism, and fake currency.",
+      "The agency also issued 133 Look Out Circulars, 40 Interpol notices, and seized 40 properties under the UAPA in 2026."
+    ],
+    "summary_hi": [
+      "राष्ट्रीय जांच एजेंसी ने वर्ष 2026 में 90 प्रतिशत से अधिक की दोषसिद्धि दर को पार किया।",
+      "इस अवधि के दौरान, एजेंसी ने 92 मामले दर्ज किए, 61 मामलों में 537 व्यक्तियों के खिलाफ आरोपपत्र दाखिल किए और 394 गिरफ्तारियां कीं।",
+      "गृह मंत्रालय के तहत 2008 में स्थापित, इस एजेंसी के पास राष्ट्रीय सुरक्षा खतरों से निपटने के लिए देशव्यापी और अलौकिक क्षेत्राधिकार है।",
+      "वर्ष 2019 के संशोधन ने मानव तस्करी, साइबर आतंकवाद और फर्जी मुद्रा जैसे अपराधों को शामिल करने के लिए इसके अधिदेश का विस्तार किया।",
+      "एजेंसी ने 2026 में 133 लुक आउट सर्कुलर, 40 इंटरपोल नोटिस भी जारी किए और यूएपीए के तहत 40 संपत्तियों को कुर्क किया।"
+    ],
+    "mcq_question_en": "In which year was the National Investigation Agency established following the Mumbai terror attacks?",
+    "mcq_options_en": [
+      "2006",
+      "2008",
+      "2012",
+      "2019"
+    ],
+    "mcq_question_hi": "मुंबई आतंकवादी हमलों के बाद राष्ट्रीय जांच एजेंसी की स्थापना किस वर्ष की गई थी?",
+    "mcq_options_hi": [
+      "2006",
+      "2008",
+      "2012",
+      "2019"
+    ],
+    "mcq_answer": "2008",
+    "id": "80693b391db2b35d",
+    "date": "2027-01-01",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "2008"
+  },
+  {
+    "title_en": "MeitY Proposes New Guidelines for AI Safety and Synthetic Content",
+    "title_hi": "MeitY ने कृत्रिम बुद्धिमत्ता सुरक्षा और सिंथेटिक सामग्री के लिए नए दिशा-निर्देश प्रस्तावित किए",
+    "category": "Science",
+    "summary_en": [
+      "The Ministry of Electronics and Information Technology issued the Consultation Paper on Online Safety in India on December 24, 2026, targeting risks from artificial intelligence generated content.",
+      "The framework mandates compulsory labelling, traceability solutions, and strict liability for AI creators to counter deepfakes and manipulated digital media.",
+      "Google DeepMind created SynthID to embed hidden digital watermarks in artificial intelligence outputs, while C2PA focuses on open standards for tracking digital origins.",
+      "The Information Technology Amendment Rules, 2026 were officially notified on February 10, 2026, and implemented starting February 20, 2026.",
+      "The updated rules mandate proper labelling, traceable markers, and technical safeguards for Synthetically Generated Information by significant social media intermediaries."
+    ],
+    "summary_hi": [
+      "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय ने 24 दिसंबर 2026 को भारत में ऑनलाइन सुरक्षा पर परामर्श पत्र जारी किया, जिसका उद्देश्य कृत्रिम बुद्धिमत्ता जनित सामग्री से जुड़े जोखिमों से निपटना है।",
+      "यह ढांचा डीपफेक और हेरफेर किए गए डिजिटल मीडिया का मुकाबला करने के लिए कृत्रिम बुद्धिमत्ता निर्माताओं हेतु अनिवार्य लेबलिंग, ट्रैसेबिलिटी समाधान और सख्त जवाबदेही का निर्देश देता है।",
+      "गूगल डीपमाइंड ने कृत्रिम बुद्धिमत्ता आउटपुट में छिपे हुए डिजिटल वॉटरमार्क एम्बेड करने के लिए SynthID बनाया, जबकि C2PA डिजिटल मूल को ट्रैक करने के लिए खुले मानकों पर ध्यान केंद्रित करता है।",
+      "सूचना प्रौद्योगिकी संशोधन नियम, 2026 को आधिकारिक तौर पर 10 फरवरी 2026 को अधिसूचित किया गया था और 20 फरवरी 2026 से लागू किया गया।",
+      "अद्यतन नियम महत्वपूर्ण सोशल मीडिया मध्यस्थों द्वारा सिंथेटिक रूप से उत्पन्न जानकारी के लिए उचित लेबलिंग, ट्रैसेेबल मार्कर और तकनीकी सुरक्षा उपायों को अनिवार्य करते हैं।"
+    ],
+    "mcq_question_en": "When did the Information Technology Amendment Rules, 2026 come into force?",
+    "mcq_options_en": [
+      "December 24, 2026",
+      "February 10, 2026",
+      "February 20, 2026",
+      "January 1, 2026"
+    ],
+    "mcq_question_hi": "सूचना प्रौद्योगिकी संशोधन नियम, 2026 कब लागू हुए?",
+    "mcq_options_hi": [
+      "24 दिसंबर 2026",
+      "10 फरवरी 2026",
+      "20 फरवरी 2026",
+      "1 जनवरी 2026"
+    ],
+    "mcq_answer": "February 20, 2026",
+    "id": "7350a3392c7ab8b5",
+    "date": "2027-01-01",
+    "category_hi": "विज्ञान",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "20 फरवरी 2026"
+  },
+  {
+    "title_en": "InsightsIAS Launches Daily CSAT Test Series for Civil Services Aspirants",
+    "title_hi": "इंसाइट्स आईएएस ने सिविल सेवा अभ्यर्थियों के लिए दैनिक सीएसएटी परीक्षण श्रृंखला शुरू की",
+    "category": "National",
+    "summary_en": [
+      "InsightsIAS has introduced a daily aptitude testing initiative named Insta– DART (Daily Aptitude and Reasoning Test).",
+      "The program is designed to help students overcome the fear of the CSAT paper and prepare for the CSP-2021 exam.",
+      "Regular practice through this portal aims to help candidates comfortably achieve a score of 100+ in the CSAT section."
+    ],
+    "summary_hi": [
+      "इंसाइट्स आईएएस ने इंस्टा-डार्ट (डेली एप्टीट्यूड एंड रीजनिंग टेस्ट) नामक एक दैनिक योग्यता परीक्षण पहल शुरू की है।",
+      "यह कार्यक्रम छात्रों को सीएसएटी पेपर के डर को दूर करने और सीएसटी-2021 परीक्षा की तैयारी करने में मदद करने के लिए तैयार किया गया है।",
+      "इस पोर्टल के माध्यम से नियमित अभ्यास का उद्देश्य उम्मीदवारों को सीएसएटी खंड में आराम से 100+ अंक प्राप्त करने में मदद करना है।"
+    ],
+    "mcq_question_en": "What is the name of the daily aptitude and reasoning test initiative launched by InsightsIAS?",
+    "mcq_options_en": [
+      "Insta-DART",
+      "UPSC-CSAT Daily",
+      "Civil Services Aptitude Quiz",
+      "IAS DART Test"
+    ],
+    "mcq_question_hi": "इंसाइट्स आईएएस द्वारा शुरू की गई दैनिक योग्यता और तर्क परीक्षण पहल का नाम क्या है?",
+    "mcq_options_hi": [
+      "Insta-DART",
+      "UPSC-CSAT Daily",
+      "Civil Services Aptitude Quiz",
+      "IAS DART Test"
+    ],
+    "mcq_answer": "Insta-DART",
+    "id": "4e69a03b14899bd4",
+    "date": "2027-01-01",
+    "category_hi": "राष्ट्रीय",
+    "date_hi": "01 जनवरी 2027",
+    "mcq_answer_hi": "Insta-DART"
+  }
+]

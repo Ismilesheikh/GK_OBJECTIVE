@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-31 11:58:50",
+  "last_updated": "2027-01-02 09:24:06",
   "latest_month": "2026-12",
-  "total_files": 11,
+  "total_files": 15,
   "items": [
     {
       "month": "2026-12",
       "month_hi": "दिसंबर 2026",
       "file": "2026/12-2026.json",
-      "count": 23
+      "count": 78
     },
     {
       "month": "2026-11",
@@ -19,7 +19,31 @@
       "month": "2026-10",
       "month_hi": "अक्टूबर 2026",
       "file": "2026/10-2026.json",
-      "count": 21
+      "count": 53
+    },
+    {
+      "month": "2026-09",
+      "month_hi": "सितंबर 2026",
+      "file": "2026/09-2026.json",
+      "count": 41
+    },
+    {
+      "month": "2026-08",
+      "month_hi": "अगस्त 2026",
+      "file": "2026/08-2026.json",
+      "count": 53
+    },
+    {
+      "month": "2026-07",
+      "month_hi": "जुलाई 2026",
+      "file": "2026/07-2026.json",
+      "count": 54
+    },
+    {
+      "month": "2026-06",
+      "month_hi": "जून 2026",
+      "file": "2026/06-2026.json",
+      "count": 42
     },
     {
       "month": "2026-05",

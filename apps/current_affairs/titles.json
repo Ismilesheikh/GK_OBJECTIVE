@@ -3,13 +3,33 @@
   "title_hi": "करेंट अफेयर्स",
   "items": [
     {
+      "title": "02 January 2027",
+      "title_hi": "02 जनवरी 2027",
+      "type": "daily",
+      "date": "2027-01-02",
+      "count": 5,
+      "preview": "Appointment of Delimitation Commission Chairperson",
+      "preview_hi": "परिसीमन आयोग के अध्यक्ष की नियुक्ति",
+      "link": "2027/01/02-01-2027.json"
+    },
+    {
+      "title": "01 January 2027",
+      "title_hi": "01 जनवरी 2027",
+      "type": "daily",
+      "date": "2027-01-01",
+      "count": 19,
+      "preview": "RBI Announces Enhanced Security and Durability Upgrades for 10, 20, and 100 Rupee Banknotes",
+      "preview_hi": "आरबीआई ने 10, 20 और 100 रुपये के बैंकनोटों के लिए बेहतर सुरक्षा और स्थायित्व उन्नयन की घोषणा की",
+      "link": "2027/01/01-01-2027.json"
+    },
+    {
       "title": "31 December 2026",
       "title_hi": "31 दिसंबर 2026",
       "type": "daily",
       "date": "2026-12-31",
-      "count": 6,
-      "preview": "Launch of First Two Fast Patrol Vessels for Indian Coast Guard",
-      "preview_hi": "भारतीय तटरक्षक बल के लिए पहले दो गश्ती जहाजों का जलावतरण",
+      "count": 41,
+      "preview": "Articulus Surgical Introduces Domestic Pulsar Robotic Surgical Platform",
+      "preview_hi": "आर्टिकुलस सर्जिकल ने स्वदेशी पल्सर रोबोटिक सर्जिकल प्लेटफॉर्म पेश किया",
       "link": "2026/12/31-12-2026.json"
     },
     {
@@ -87,9 +107,9 @@
       "title_hi": "दिसंबर 2026",
       "type": "monthly",
       "date": "2026-12",
-      "count": 23,
-      "preview": "Ministry Approves 50 Extra Employment Days for Drought-Hit States Under VB-G RAM G",
-      "preview_hi": "मंत्रालय ने वीबी-जी आरएएम जी के तहत सूखा प्रभावित राज्यों के लिए 50 अतिरिक्त रोजगार दिवसों को मंजूरी दी",
+      "count": 78,
+      "preview": "Sixth India Internet Governance Forum 2026",
+      "preview_hi": "छठा भारत इंटरनेट गवर्नेंस फ़ोरम 2026",
       "link": "2026/12-2026.json"
     },
     {
@@ -107,10 +127,50 @@
       "title_hi": "अक्टूबर 2026",
       "type": "monthly",
       "date": "2026-10",
-      "count": 21,
-      "preview": "Historical Overview of the Buddhist Monuments at Sanchi",
-      "preview_hi": "सांची के बौद्ध स्मारकों का ऐतिहासिक विवरण",
+      "count": 53,
+      "preview": "CHIME Telescope Detects Hydrogen Glow",
+      "preview_hi": "चime टेलीस्कोप ने हाइड्रोजन की चमक का पता लगाया",
       "link": "2026/10-2026.json"
+    },
+    {
+      "title": "September 2026",
+      "title_hi": "सितंबर 2026",
+      "type": "monthly",
+      "date": "2026-09",
+      "count": 41,
+      "preview": "Integrated Fertilizer Management System Modernization",
+      "preview_hi": "एकीकृत उर्वरक प्रबंधन प्रणाली का आधुनिकीकरण",
+      "link": "2026/09-2026.json"
+    },
+    {
+      "title": "August 2026",
+      "title_hi": "अगस्त 2026",
+      "type": "monthly",
+      "date": "2026-08",
+      "count": 53,
+      "preview": "Asmita Dey Wins Historic Judo Gold at Commonwealth Games 2026",
+      "preview_hi": "अस्मिता डे ने राष्ट्रमंडल खेल 2026 में जीता ऐतिहासिक जूडो स्वर्ण",
+      "link": "2026/08-2026.json"
+    },
+    {
+      "title": "July 2026",
+      "title_hi": "जुलाई 2026",
+      "type": "monthly",
+      "date": "2026-07",
+      "count": 54,
+      "preview": "IndiaSkills Competition 2026–27 Launched",
+      "preview_hi": "इंडिया स्किल्स प्रतियोगिता 2026-27 का शुभारंभ",
+      "link": "2026/07-2026.json"
+    },
+    {
+      "title": "June 2026",
+      "title_hi": "जून 2026",
+      "type": "monthly",
+      "date": "2026-06",
+      "count": 42,
+      "preview": "Rare Albino Hog Deer Sighted in Kaziranga National Park",
+      "preview_hi": "काजीरंगा राष्ट्रीय उद्यान में दुर्लभ अल्बिनो हॉग डियर देखा गया",
+      "link": "2026/06-2026.json"
     },
     {
       "title": "May 2026",

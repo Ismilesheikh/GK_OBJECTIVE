@@ -1,0 +1,180 @@
+[
+  {
+    "type": "heading",
+    "heading": "IAF Agniveer Vayu 01/2028\nभारतीय वायु सेना अग्निवीर वायु 01/2028",
+    "left": "Intake 01/2028\nइंटेक 01/2028",
+    "right": "Updated 01 Jan\nअपडेट 01 जन"
+  },
+  {
+    "type": "banner",
+    "title": "Apply 12 Jan – 01 Feb 2027\nआवेदन 12 जन – 01 फर 2027",
+    "subtitle": "Exam: 27–30 Mar 2027 • Agnipath Scheme\nपरीक्षा: 27–30 मार्च 2027 • अग्निपथ योजना",
+    "color": "#6C5CE7",
+    "height": 140,
+    "url": "https://agnipathvayu.cdac.in/"
+  },
+  {
+    "type": "stats",
+    "items": [
+      {
+        "value": "17.5–22",
+        "label": "Age (Yrs)\nआयु (वर्ष)",
+        "color": "#6C5CE7"
+      },
+      {
+        "value": "₹550+GST",
+        "label": "Fee\nशुल्क",
+        "color": "#00B894"
+      },
+      {
+        "value": "₹11.71L",
+        "label": "Seva Nidhi\nसेवा निधि",
+        "color": "#E17055"
+      }
+    ]
+  },
+  {
+    "type": "chips",
+    "items": [
+      "10+2 / Diploma\n10+2 / डिप्लोमा",
+      "Height 152.5cm\nऊंचाई 152.5 सेमी",
+      "4-Yr Pay\n4 वर्ष वेतन",
+      "IAF Site\nआधिकारिक साइट"
+    ],
+    "urls": [
+      "",
+      "",
+      "",
+      "https://agnipathvayu.cdac.in/"
+    ]
+  },
+  {
+    "type": "note",
+    "style": "info",
+    "title": "Batch & DOB Info\nबैच व जन्मतिथि सूचना",
+    "data": "Eligible DOB: 01/01/2006 to 01/07/2010; up to 25% regular cadre enrollment & ₹48L LIC cover.\nपात्र जन्मतिथि: 01/01/2006 से 01/07/2010; 25% तक नियमित सेवा व ₹48 लाख बीमा।"
+  },
+  {
+    "type": "table",
+    "title": "Important Dates\nमहत्वपूर्ण तिथियां",
+    "headers": [
+      "Event\nइवेंट",
+      "Date / Status\nतिथि / स्थिति"
+    ],
+    "rows": [
+      [
+        "Application Begin\nआवेदन शुरू",
+        "12/01/2027"
+      ],
+      [
+        "Apply & Fee Last Date\nअंतिम तिथि",
+        "01/02/2027"
+      ],
+      [
+        "Exam Date\nपरीक्षा तिथि",
+        "27–30 March 2027\n27–30 मार्च 2027"
+      ],
+      [
+        "Exam City / Admit Card\nशहर व प्रवेश पत्र",
+        "As per schedule /\nBefore exam"
+      ],
+      [
+        "Answer Key / Result\nउत्तर कुंजी व परिणाम",
+        "As Per Schedule\nनिर्धारित अनुसार"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Application Fee\nआवेदन शुल्क",
+    "headers": [
+      "Category\nवर्ग",
+      "Fee\nशुल्क"
+    ],
+    "rows": [
+      [
+        "Gen / OBC / EWS /\nSC / ST\nसामान्य / आरक्षित",
+        "₹550 + GST"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Eligibility & Medical\nपात्रता व मानक",
+    "headers": [
+      "Criteria\nमापदंड",
+      "Requirement\nआवश्यकता"
+    ],
+    "rows": [
+      [
+        "Science Subjects\nविज्ञान विषय",
+        "10+2 (Maths, Physics,\nEnglish 50%) OR 3-Yr Engg\nDiploma OR 2-Yr Voc."
+      ],
+      [
+        "Other Than Science\nविज्ञान के अलावा",
+        "10+2 (50% agg. & Eng.)\nOR 2-Yr Voc. (50%)"
+      ],
+      [
+        "Medical Standard\nचिकित्सा मानक",
+        "Min Height: 152.5 cm\nChest Expansion: 5 cm"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "4-Year Pay Package\n4 वर्षीय वेतन पैकेज",
+    "headers": [
+      "Year\nवर्ष",
+      "Pkg / In-Hand / Corpus\nवेतन / इन-हैंड / कोष"
+    ],
+    "rows": [
+      [
+        "1st Year\nप्रथम वर्ष",
+        "₹30,000 | In-Hand: ₹21,000\nCorpus: ₹9,000"
+      ],
+      [
+        "2nd Year\nद्वितीय वर्ष",
+        "₹33,000 | In-Hand: ₹23,100\nCorpus: ₹9,900"
+      ],
+      [
+        "3rd Year\nतृतीय वर्ष",
+        "₹36,500 | In-Hand: ₹25,580\nCorpus: ₹10,950"
+      ],
+      [
+        "4th Year\nचतुर्थ वर्ष",
+        "₹40,000 | In-Hand: ₹28,000\nCorpus: ₹12,000"
+      ]
+    ]
+  },
+  {
+    "type": "bullets",
+    "title": "Benefits & Photo Rules\nलाभ व फोटो नियम",
+    "items": [
+      "30 days annual leave, sick leave, skill certificate & ₹11.71L Seva Nidhi\n30 दिन वार्षिक अवकाश, कौशल प्रमाण पत्र व ₹11.71 लाख सेवा निधि",
+      "Photo (10–50 KB): light BG, black slate with name & date in white chalk\nफोटो (10–50 KB): हल्की पृष्ठभूमि, स्लेट पर नाम व तिथि"
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Some Useful Important Links\nकुछ उपयोगी महत्वपूर्ण लिंक",
+    "headers": [
+      "Link\nलिंक",
+      "Status / Action\nस्थिति / लिंक"
+    ],
+    "rows": [
+      [
+        "Apply Online\nऑनलाइन आवेदन",
+        "Activates 12/01/2027\n12/01/2027 को सक्रिय होगा\nhttps://agnipathvayu.cdac.in/"
+      ],
+      [
+        "Download Notification\nअधिसूचना डाउनलोड करें",
+        "Check IAF Portal\nवायु सेना पोर्टल देखें"
+      ]
+    ]
+  },
+  {
+    "type": "button",
+    "label": "IAF Agniveer Official Site\nभारतीय वायु सेना आधिकारिक साइट",
+    "url": "https://agnipathvayu.cdac.in/"
+  }
+]

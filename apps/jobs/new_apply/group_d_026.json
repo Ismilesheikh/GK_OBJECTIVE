@@ -2,13 +2,13 @@
   {
     "type": "heading",
     "heading": "RRB Group-D Recruitment 2027\nआरआरबी ग्रुप-डी भर्ती 2027",
-    "left": "Level-1\nलेवल-1",
-    "right": "Approval Out\nस्वीकृति जारी"
+    "left": "CEN 10/2026\nसीईएन 10/2026",
+    "right": "Updated 28 Dec\nअपडेट 28 दिस"
   },
   {
     "type": "banner",
-    "title": "35,600 Group-D Posts Approved\n35,600 ग्रुप-डी पद स्वीकृत",
-    "subtitle": "CEN & Apply Dates Awaited • Verify on RRB\nसीईएन और आवेदन तिथियां प्रतीक्षित",
+    "title": "Apply 05 Jan – 03 Feb 2027\nआवेदन 05 जन – 03 फर 2027",
+    "subtitle": "35,600 Level-1 Posts • Verify on RRB Portal\n35,600 लेवल-1 पद • आरआरबी पोर्टल पर जांचें",
     "color": "#6C5CE7",
     "height": 140,
     "url": "https://rrb.indianrailways.gov.in/"
@@ -22,13 +22,13 @@
         "color": "#6C5CE7"
       },
       {
-        "value": "18-33",
+        "value": "18-36",
         "label": "Age (Tentative)\nआयु (अनुमानित)",
         "color": "#00B894"
       },
       {
-        "value": "CBT + PET",
-        "label": "Selection\nचयन प्रक्रिया",
+        "value": "₹500/₹250",
+        "label": "Fee\nशुल्क",
         "color": "#E17055"
       }
     ]
@@ -36,9 +36,9 @@
   {
     "type": "chips",
     "items": [
-      "Dates\nतिथियां",
-      "Fee\nशुल्क",
-      "Vacancy\nपद",
+      "05 Jan–03 Feb\n05 जन–03 फर",
+      "10th / ITI\n10वीं / आईटीआई",
+      "PET Rules\nशारीरिक नियम",
       "RRB Site\nआधिकारिक साइट"
     ],
     "urls": [
@@ -50,110 +50,105 @@
   },
   {
     "type": "note",
-    "style": "warning",
-    "title": "Portal Alert\nपोर्टल चेतावनी",
-    "data": "35,600 posts are approved (18 Dec 2026), but CEN & fees are awaited; CEN 09/2026 on RRB belongs to Isolated posts.\n35,600 पद स्वीकृत हैं, पर सीईएन व शुल्क प्रतीक्षित हैं; आरआरबी पर 09/2026 आइसोलेटेड पदों का है।"
+    "style": "info",
+    "title": "Notice Update\nसूचना अपडेट",
+    "data": "Updated to CEN 10/2026 with apply window 05/01/2027 to 03/02/2027 and tentative max age 36 years.\nसीईएन 10/2026 के अनुसार अपडेट; आवेदन 05/01/2027 से 03/02/2027 और अधिकतम आयु 36 वर्ष (अनुमानित)।"
   },
   {
     "type": "table",
     "title": "Important Dates\nमहत्वपूर्ण तिथियां",
     "headers": [
       "Event\nइवेंट",
-      "Status\nस्थिति"
+      "Date / Status\nतिथि / स्थिति"
     ],
     "rows": [
       [
-        "Apply Start\nआवेदन शुरू",
-        "Available Soon\nजल्द उपलब्ध"
+        "Application Begin\nआवेदन शुरू",
+        "05/01/2027\n05/01/2027"
       ],
       [
         "Apply Last Date\nअंतिम तिथि",
-        "Available Soon\nजल्द उपलब्ध"
+        "03/02/2027\n03/02/2027"
       ],
       [
-        "Fee Payment\nशुल्क भुगतान",
-        "Available Soon\nजल्द उपलब्ध"
+        "Fee Payment Last Date\nशुल्क भुगतान की अंतिम तिथि",
+        "03/02/2027\n03/02/2027"
       ],
       [
-        "CBT-I Exam\nसीबीटी-I परीक्षा",
-        "Notify Later\nबाद में सूचित"
+        "Exam Date\nपरीक्षा तिथि",
+        "As Per Schedule\nSCHEDULE के अनुसार"
       ],
       [
         "Admit Card\nप्रवेश पत्र",
         "Before Exam\nपरीक्षा से पहले"
-      ],
-      [
-        "Result\nपरिणाम",
-        "Updated Soon\nजल्द अपडेट"
       ]
     ]
   },
   {
     "type": "table",
-    "title": "Application Fee (Tentative)\nआवेदन शुल्क (अनुमानित)",
+    "title": "Application Fee & Refund\nआवेदन शुल्क व वापसी",
     "headers": [
       "Category\nवर्ग",
-      "Fee / Refund\nशुल्क / वापसी"
+      "Fee / CBT Refund\nशुल्क / सीबीटी वापसी"
     ],
     "rows": [
       [
-        "Gen / OBC\nसामान्य / ओबीसी",
-        "₹500 (Refund ₹400)\n₹500 (वापसी ₹400)"
+        "Gen / OBC / EWS\nसामान्य / ओबीसी / ईडब्ल्यूएस",
+        "₹500\nRefund: ₹400\nवापसी: ₹400"
       ],
       [
-        "SC/ST/EBC/Female/Trans\nआरक्षित / महिला / ट्रांस",
-        "₹250 (Refund ₹250)\n₹250 (वापसी ₹250)"
+        "SC / ST / PH / EBC\n/ All Female\nआरक्षित / महिला",
+        "₹250\nRefund: ₹250\nवापसी: ₹250"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Eligibility & PET\nपात्रता व शारीरिक दक्षता",
+    "headers": [
+      "Criteria\nमापदंड",
+      "Requirement\nआवश्यकता"
+    ],
+    "rows": [
+      [
+        "Education\nशैक्षणिक योग्यता",
+        "Class 10th / Matric\nOR ITI Certificate\n10वीं या आईटीआई"
+      ],
+      [
+        "Age (01/01/2027)\nआयु सीमा",
+        "18–36 Years (Tentative)\n18–36 वर्ष (अनुमानित)"
+      ],
+      [
+        "PET – Male\nपीईटी – पुरुष",
+        "35kg / 100m in 2 min;\n1000m run in 4m 15s\n(1 chance only)"
+      ],
+      [
+        "PET – Female\nपीईटी – महिला",
+        "20kg / 100m in 2 min;\n1000m run in 5m 40s\n(1 chance only)"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "title": "Zone-Wise Vacancy\nज़ोनवार रिक्तियां",
+    "headers": [
+      "Post",
+      "Details\nविवरण"
+    ],
+    "rows": [
+      [
+        "Railway Various Posts in Level 1 (Group D)",
+        "Gen/OBC/EWS/SC/ST:\nSoon\nTotal: 35,600"
       ]
     ]
   },
   {
     "type": "bullets",
-    "title": "Eligibility & Stages\nपात्रता व चरण",
+    "title": "How to Apply\nआवेदन कैसे करें",
     "items": [
-      "10th (NCVT/SCVT) or NAC (tentative)\n10वीं या एनएसी (अनुमानित)",
-      "CBT-1, PET, DV & Medical\nसीबीटी-1, पीईटी, डीवी व मेडिकल"
-    ]
-  },
-  {
-    "type": "table",
-    "title": "Post-Wise Vacancy\nपदवार रिक्तियां",
-    "headers": [
-      "Post",
-      "Posts\nपद"
-    ],
-    "rows": [
-      ["Track Maintainers", "14,000"],
-      ["Pointsman-B", "12,000"],
-      ["Assistant – S & T", "3,000"],
-      ["Assistant C & W", "1,300"],
-      ["Assistant Workshop", "1,300"],
-      [
-        "Assistant TL & AC /\nLoco Shed (Elect & DSL) /\nTRD / P-Way",
-        "500 each\nप्रत्येक 500"
-      ],
-      [
-        "Assistant Operations (Elect) /\nBridge",
-        "400 each\nप्रत्येक 400"
-      ],
-      [
-        "Assistant Track Machine /\nGeneral Assistant",
-        "300 each\nप्रत्येक 300"
-      ],
-      ["Office Assistant", "100"]
-    ]
-  },
-  {
-    "type": "faq",
-    "title": "Quick FAQs\nत्वरित प्रश्न",
-    "items": [
-      {
-        "title": "Is full notification out?\nक्या पूरी अधिसूचना जारी है?",
-        "data": "No, only vacancy approval is reported; confirm on RRB.\nनहीं, केवल पद स्वीकृति रिपोर्ट है; आरआरबी पर जांचें।"
-      },
-      {
-        "title": "Age cutoff (tentative)?\nअनुमानित आयु सीमा?",
-        "data": "18-33 yrs as on 01 Jan 2027 (subject to CEN).\n01 जन 2027 तक 18-33 वर्ष (सीईएन के अधीन)।"
-      }
+      "Read CEN 10/2026 notice & keep ID/address details ready\nसीईएन 10/2026 सूचना पढ़ें व पहचान/पता विवरण रखें",
+      "Upload photo, sign, thumb & proof scans\nफोटो, हस्ताक्षर, अंगूठा व प्रमाण पत्र अपलोड करें",
+      "Preview form, pay fee online (UPI/Card/Net Banking) & print\nप्रीव्यू जांचें, ऑनलाइन शुल्क भरें व प्रिंट लें"
     ]
   },
   {

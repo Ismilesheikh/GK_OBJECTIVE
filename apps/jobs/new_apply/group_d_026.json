@@ -152,6 +152,31 @@
     ]
   },
   {
+    "type": "table",
+    "title": "Some Useful Important Links\nकुछ उपयोगी महत्वपूर्ण लिंक",
+    "headers": [
+      "Link\nलिंक",
+      "Status / Action\nस्थिति / लिंक"
+    ],
+    "rows": [
+      [
+        "Apply Online\nऑनलाइन आवेदन",
+        "Link Will Be Activate\nOn 05/01/2027\n05/01/2027 को सक्रिय होगा"
+      ],
+      [
+        "Download Notification\nअधिसूचना डाउनलोड करें",
+        "Link Will Be Activate Soon\nजल्द सक्रिय होगा"
+      ],
+      [
+        "RRB Official Website\nआरआरबी आधिकारिक वेबसाइट",
+        {
+          "text": "Visit Site\nसाइट देखें",
+          "url": "https://rrb.indianrailways.gov.in/"
+        }
+      ]
+    ]
+  },
+  {
     "type": "button",
     "label": "RRB Official Website\nआरआरबी आधिकारिक वेबसाइट",
     "url": "https://rrb.indianrailways.gov.in/"

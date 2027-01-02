@@ -1,21 +1,24 @@
 [
   {
    "native":"2",
-    "update":[
+    "update":["RRB Isolated Categories City Slip 2027\nआरआरबी आइसोलेटेड कैटेगरी सिटी स्लिप 2027",
       "IAF Agniveer Vayu 01/2028\nभारतीय वायु सेना अग्निवीर वायु 01/2028",
       "LIC HFL Junior Assistant Recruitment 2027\nएलआईसी एचएफएल जूनियर असिस्टेंट भर्ती 2027",
       "Bihar BPSC AEDO Recruitment 2026\nबिहार बीपीएससी एईडीओ भर्ती 2026",
     "Railway RRB Group-D Recruitment 2027"],
-    "subtitle":["","",""],
-  "screen":["","",""],
-"link":["https://ismilesheikh.github.io/GK_OBJECTIVE/apps/jobs/new_apply/air_force_agniveer.json",
+    "subtitle":["","","","","",""],
+  "screen":["","","","","",""],
+"link":["https://ismilesheikh.github.io/GK_OBJECTIVE/apps/jobs/admits/rrb_isolated.json",
+  "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/jobs/new_apply/air_force_agniveer.json",
 "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/jobs/new_apply/lic_hfl.json",
 "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/jobs/new_apply/bpsc_aedo.json",
 "https://ismilesheikh.github.io/GK_OBJECTIVE/apps/jobs/new_apply/group_d_026.json"],
 
-"status":["new","new","","new"],
+"status":["new","new","new","","new"],
 
-"image":["","","https://bpsc.bihar.gov.in/wp-content/uploads/2025/01/cropped-QT3Rx6On_400x400.png",
+"image":["https://www.rrbapply.gov.in/assets/images/logo.png",
+"","",
+"https://bpsc.bihar.gov.in/wp-content/uploads/2025/01/cropped-QT3Rx6On_400x400.png",
 "https://www.rrbapply.gov.in/assets/images/logo.png",
 ""]
 }
